@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Тест A1: 700 слов и глаголы</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+  :root{--bg:#C3C4B1;--card:#F3EEDD;--text:#1E2A1F;--muted:#5E6656;--line:rgba(30,42,31,.12);
+        --pill:#D6DCC3;--olive:#46502F;--new:#D9D4C3;--prog:#E9C79A;--done:#46502F}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:var(--bg);color:var(--text);line-height:1.45;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:860px;margin:0 auto;padding:0 16px 40px}
+  header{padding:30px 0 16px}
+  header a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:700;letter-spacing:.06em}
+  h1{font-size:clamp(28px,6vw,38px);font-weight:800;letter-spacing:-.02em;margin-top:10px;line-height:1.1}
+  .sub{color:var(--muted);margin-top:6px}
+  .card{background:var(--card);border-radius:18px;padding:18px;margin-bottom:14px}
+  .tabs{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+  .tabs button,.filters button{border:0;background:var(--pill);color:var(--olive);padding:8px 14px;border-radius:999px;font:inherit;font-weight:600;cursor:pointer}
+  .tabs button.on,.filters button.on{background:var(--olive);color:#F3EEDD}
+  .filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+  .filters button{padding:5px 11px;font-size:14px}
+  input{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);font:inherit;background:#fff}
+  .dot{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:middle}
+  .s-new{background:var(--new)} .s-progress{background:var(--prog)} .s-learned{background:var(--done)}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+  .legend span{display:inline-flex;gap:6px;align-items:center}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  td,th{text-align:left;padding:7px 5px;border-top:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border-top:0}
+  td.c{text-align:center;white-space:nowrap;width:1%}
+  .cat td{background:var(--pill);font-weight:700;font-size:13px;color:var(--olive)}
+  .es{font-weight:600}
+  .ru{color:var(--muted)}
+  .wk{font-size:11px;color:var(--muted)}
+  details summary{cursor:pointer;font-weight:600}
+  .forms{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0 4px;font-size:14px}
+  .forms b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+  @media (max-width:560px){.forms{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="./">← К ТРЕКЕРУ</a>
+    <h1>Тест A1: 700 слов и глаголы</h1>
+    <p class="sub" id="rule"></p>
+  </header>
+
+  <div class="card">
+    <div class="tabs"><button data-t="words" class="on">Слова</button><button data-t="verbs">Глаголы</button></div>
+    <div class="legend"><span><i class="dot s-new"></i>не проверено</span><span><i class="dot s-progress"></i>в процессе (1–2 недели)</span><span><i class="dot s-learned"></i>выучено (3 недели)</span></div>
+    <div class="filters" id="filters"></div>
+    <input id="q" placeholder="Поиск по-испански или по-русски">
+  </div>
+
+  <div class="card"><table id="tbl"></table></div>
+</div>
+
+<script>
+const NEED=3, esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let W,V,P,tab="words",flt="all";
+const st=id=>{const it=P.items[id];return !it?"new":it.weeks.length>=NEED?"learned":"progress";};
+const cell=id=>{const it=P.items[id],s=st(id);return `<i class="dot s-${s}" title="${s}"></i>${it&&s!=="learned"?` <span class="wk">${it.weeks.length}/${NEED}</span>`:""}`;};
+const FL={all:"Все",new:"Не проверено",progress:"В процессе",learned:"Выучено"};
+function match(sts){return flt==="all"||sts.includes(flt);}
+function render(){
+  document.getElementById("filters").innerHTML=Object.entries(FL).map(([k,v])=>`<button data-f="${k}" class="${k===flt?"on":""}">${v}</button>`).join("");
+  const q=document.getElementById("q").value.trim().toLowerCase();
+  let h="";
+  if(tab==="words"){
+    h="<tr><th>Испанский</th><th>Русский</th><th class='c'>исп→рус</th><th class='c'>рус→исп</th></tr>";
+    let cat=null;
+    for(const w of W.words){
+      if(q&&!(w.es.toLowerCase().includes(q)||w.ru.toLowerCase().includes(q)))continue;
+      if(!match([st(w.id+":es"),st(w.id+":ru")]))continue;
+      if(w.cat!==cat){cat=w.cat;h+=`<tr class="cat"><td colspan="4">${esc(cat)}</td></tr>`;}
+      h+=`<tr><td class="es">${esc(w.es)}</td><td class="ru">${esc(w.ru)}</td><td class="c">${cell(w.id+":es")}</td><td class="c">${cell(w.id+":ru")}</td></tr>`;
+    }
+  }else{
+    h="<tr><th>Глагол</th><th class='c'>наст.</th><th class='c'>прош.</th><th class='c'>буд.</th></tr>";
+    for(const v of V.verbs){
+      if(q&&!(v.inf.includes(q)||v.ru.toLowerCase().includes(q)))continue;
+      const ts=["presente","perfecto","futuro"];
+      if(!match(ts.map(t=>st(v.id+":"+t))))continue;
+      const forms=ts.map(t=>`<div><b>${esc(V.tenses[t])}</b>${v[t].map(esc).join("<br>")}</div>`).join("");
+      h+=`<tr><td><details><summary>${esc(v.inf)} <span class="ru">${esc(v.ru)}</span></summary><div class="forms">${forms}</div>${v.note?`<div class="ru">${esc(v.note)}</div>`:""}</details></td>${ts.map(t=>`<td class="c">${cell(v.id+":"+t)}</td>`).join("")}</tr>`;
+    }
+  }
+  document.getElementById("tbl").innerHTML=h;
+}
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-t]"),f=e.target.closest("[data-f]");
+  if(t){tab=t.dataset.t;document.querySelectorAll("[data-t]").forEach(b=>b.classList.toggle("on",b===t));render();}
+  if(f){flt=f.dataset.f;render();}
+});
+document.getElementById("q").addEventListener("input",render);
+Promise.all(["words.json","verbs.json","progress.json"].map(f=>fetch(f,{cache:"no-store"}).then(r=>r.json()))).then(([w,v,p])=>{
+  W=w;V=v;P=p;
+  document.getElementById("rule").textContent="Выученным считается ответ без ошибок в 3 разные недели (один зачёт в неделю). Ошибка обнуляет серию. Глагол во времени засчитывается, если верны все 6 лиц.";
+  render();
+});
+</script>
+</body>
+</html>

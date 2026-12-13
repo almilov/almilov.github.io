@@ -58,6 +58,7 @@
   .sess .ty{display:inline-block;background:var(--pill);border-radius:999px;padding:1px 10px;font-size:12px;margin-left:8px;color:var(--olive)}
   .sess p{margin-top:4px}
   footer{color:var(--muted);font-size:13px;padding:10px 0 40px}
+  #a1test .lvl-head{display:block} #a1test small{display:block}
   @media (max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
@@ -69,6 +70,13 @@
     <p class="sub" id="updated"></p>
     <div class="stats" id="stats"></div>
   </header>
+
+  <section class="card">
+    <h2>Тест A1: 700 слов и глаголы</h2>
+    <p class="ru" style="margin-bottom:12px">Выучено = без ошибок в 3 разные недели. Ошибка обнуляет серию.</p>
+    <div id="a1test"></div>
+    <p style="margin-top:12px"><a href="a1.html" style="color:var(--olive);font-weight:700">Все слова и глаголы →</a></p>
+  </section>
 
   <section class="card">
     <h2>Прогресс по темам</h2>
@@ -132,6 +140,16 @@ fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
 
   document.getElementById("vocab").innerHTML=d.vocab.map(g=>`<div class="vg"><b>${esc(g.group)}</b>${esc(g.words)}</div>`).join("");
 }).catch(()=>{document.getElementById("updated").textContent="Не удалось загрузить данные.";});
+Promise.all(["words.json","verbs.json","progress.json"].map(f=>fetch(f,{cache:"no-store"}).then(r=>r.json()))).then(([w,v,p])=>{
+  const st=id=>{const it=p.items[id];return !it?0:it.weeks.length>=3?2:1;};
+  const rows=[["Испанский → русский",w.words.map(x=>x.id+":es")],["Русский → испанский",w.words.map(x=>x.id+":ru")],
+    ["Глаголы: настоящее",v.verbs.map(x=>x.id+":presente")],["Глаголы: прошедшее (he hecho)",v.verbs.map(x=>x.id+":perfecto")],["Глаголы: будущее (haré)",v.verbs.map(x=>x.id+":futuro")]];
+  document.getElementById("a1test").innerHTML=rows.map(([name,ids])=>{
+    const c=[0,0,0];ids.forEach(i=>c[st(i)]++);const n=ids.length,pl=100*c[2]/n,pp=100*c[1]/n;
+    return `<div class="lvl" style="margin-bottom:12px"><div class="lvl-head">${name}<small>выучено ${c[2]} из ${n} · в процессе ${c[1]}</small></div>
+      <div class="bar" style="display:flex"><i style="width:${pl}%;border-radius:0"></i><i style="width:${pp}%;background:var(--s1);border-radius:0"></i></div></div>`;
+  }).join("");
+}).catch(()=>{document.getElementById("a1test").textContent="Не удалось загрузить тест.";});
 </script>
 </body>
 </html>

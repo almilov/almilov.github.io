@@ -1,0 +1,4212 @@
+{
+"persons": [
+"yo",
+"tú",
+"él / ella / usted",
+"nosotros",
+"vosotros",
+"ellos / ustedes"
+],
+"words": [
+{
+"id": "w-hola",
+"es": "hola",
+"ru": "привет",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-adiós",
+"es": "adiós",
+"ru": "до свидания",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-buenos-días",
+"es": "buenos días",
+"ru": "доброе утро, добрый день",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-buenas-tardes",
+"es": "buenas tardes",
+"ru": "добрый день (после обеда)",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-buenas-noches",
+"es": "buenas noches",
+"ru": "добрый вечер, спокойной ночи",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-hasta-luego",
+"es": "hasta luego",
+"ru": "до встречи",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-hasta-mañana",
+"es": "hasta mañana",
+"ru": "до завтра",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-por-favor",
+"es": "por favor",
+"ru": "пожалуйста (просьба)",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-gracias",
+"es": "gracias",
+"ru": "спасибо",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-muchas-gracias",
+"es": "muchas gracias",
+"ru": "большое спасибо",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-de-nada",
+"es": "de nada",
+"ru": "не за что",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-perdón",
+"es": "perdón",
+"ru": "извините",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-lo-siento",
+"es": "lo siento",
+"ru": "мне жаль, простите",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-sí",
+"es": "sí",
+"ru": "да",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-no",
+"es": "no",
+"ru": "нет",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-vale",
+"es": "vale",
+"ru": "ладно, окей",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-claro",
+"es": "claro",
+"ru": "конечно",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-bienvenido",
+"es": "bienvenido",
+"ru": "добро пожаловать",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-qué-tal",
+"es": "¿qué tal?",
+"ru": "как дела?",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-bien",
+"es": "bien",
+"ru": "хорошо",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-mal",
+"es": "mal",
+"ru": "плохо",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-regular",
+"es": "regular",
+"ru": "так себе",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-encantado",
+"es": "encantado",
+"ru": "очень приятно",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-buen-provecho",
+"es": "¡buen provecho!",
+"ru": "приятного аппетита",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-salud",
+"es": "¡salud!",
+"ru": "будьте здоровы; за здоровье",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-yo",
+"es": "yo",
+"ru": "я",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-tú",
+"es": "tú",
+"ru": "ты",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-él",
+"es": "él",
+"ru": "он",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-ella",
+"es": "ella",
+"ru": "она",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-usted",
+"es": "usted",
+"ru": "вы (вежливо, один человек)",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-nosotros",
+"es": "nosotros",
+"ru": "мы",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-vosotros",
+"es": "vosotros",
+"ru": "вы (несколько человек)",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-ellos",
+"es": "ellos",
+"ru": "они",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-ustedes",
+"es": "ustedes",
+"ru": "вы (вежливо, несколько человек)",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-mi",
+"es": "mi",
+"ru": "мой",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-tu",
+"es": "tu",
+"ru": "твой",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-su",
+"es": "su",
+"ru": "его, её, их, ваш",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-nuestro",
+"es": "nuestro",
+"ru": "наш",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-este",
+"es": "este",
+"ru": "этот",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-ese",
+"es": "ese",
+"ru": "тот",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-aquí",
+"es": "aquí",
+"ru": "здесь",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-allí",
+"es": "allí",
+"ru": "там",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-qué",
+"es": "¿qué?",
+"ru": "что?",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-quién",
+"es": "¿quién?",
+"ru": "кто?",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-dónde",
+"es": "¿dónde?",
+"ru": "где?",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-adónde",
+"es": "¿adónde?",
+"ru": "куда?",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-cuándo",
+"es": "¿cuándo?",
+"ru": "когда?",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-cómo",
+"es": "¿cómo?",
+"ru": "как?",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-cuánto",
+"es": "¿cuánto?",
+"ru": "сколько?",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-por-qué",
+"es": "¿por qué?",
+"ru": "почему?",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-porque",
+"es": "porque",
+"ru": "потому что",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-cuál",
+"es": "¿cuál?",
+"ru": "какой (из)?",
+"cat": "Местоимения и вопросы"
+},
+{
+"id": "w-cero",
+"es": "cero",
+"ru": "ноль",
+"cat": "Числа"
+},
+{
+"id": "w-uno",
+"es": "uno",
+"ru": "один",
+"cat": "Числа"
+},
+{
+"id": "w-dos",
+"es": "dos",
+"ru": "два",
+"cat": "Числа"
+},
+{
+"id": "w-tres",
+"es": "tres",
+"ru": "три",
+"cat": "Числа"
+},
+{
+"id": "w-cuatro",
+"es": "cuatro",
+"ru": "четыре",
+"cat": "Числа"
+},
+{
+"id": "w-cinco",
+"es": "cinco",
+"ru": "пять",
+"cat": "Числа"
+},
+{
+"id": "w-seis",
+"es": "seis",
+"ru": "шесть",
+"cat": "Числа"
+},
+{
+"id": "w-siete",
+"es": "siete",
+"ru": "семь",
+"cat": "Числа"
+},
+{
+"id": "w-ocho",
+"es": "ocho",
+"ru": "восемь",
+"cat": "Числа"
+},
+{
+"id": "w-nueve",
+"es": "nueve",
+"ru": "девять",
+"cat": "Числа"
+},
+{
+"id": "w-diez",
+"es": "diez",
+"ru": "десять",
+"cat": "Числа"
+},
+{
+"id": "w-once",
+"es": "once",
+"ru": "одиннадцать",
+"cat": "Числа"
+},
+{
+"id": "w-doce",
+"es": "doce",
+"ru": "двенадцать",
+"cat": "Числа"
+},
+{
+"id": "w-trece",
+"es": "trece",
+"ru": "тринадцать",
+"cat": "Числа"
+},
+{
+"id": "w-catorce",
+"es": "catorce",
+"ru": "четырнадцать",
+"cat": "Числа"
+},
+{
+"id": "w-quince",
+"es": "quince",
+"ru": "пятнадцать",
+"cat": "Числа"
+},
+{
+"id": "w-veinte",
+"es": "veinte",
+"ru": "двадцать",
+"cat": "Числа"
+},
+{
+"id": "w-treinta",
+"es": "treinta",
+"ru": "тридцать",
+"cat": "Числа"
+},
+{
+"id": "w-cuarenta",
+"es": "cuarenta",
+"ru": "сорок",
+"cat": "Числа"
+},
+{
+"id": "w-cincuenta",
+"es": "cincuenta",
+"ru": "пятьдесят",
+"cat": "Числа"
+},
+{
+"id": "w-sesenta",
+"es": "sesenta",
+"ru": "шестьдесят",
+"cat": "Числа"
+},
+{
+"id": "w-setenta",
+"es": "setenta",
+"ru": "семьдесят",
+"cat": "Числа"
+},
+{
+"id": "w-ochenta",
+"es": "ochenta",
+"ru": "восемьдесят",
+"cat": "Числа"
+},
+{
+"id": "w-noventa",
+"es": "noventa",
+"ru": "девяносто",
+"cat": "Числа"
+},
+{
+"id": "w-cien",
+"es": "cien",
+"ru": "сто",
+"cat": "Числа"
+},
+{
+"id": "w-mil",
+"es": "mil",
+"ru": "тысяча",
+"cat": "Числа"
+},
+{
+"id": "w-un-millón",
+"es": "un millón",
+"ru": "миллион",
+"cat": "Числа"
+},
+{
+"id": "w-primero",
+"es": "primero",
+"ru": "первый",
+"cat": "Числа"
+},
+{
+"id": "w-segundo",
+"es": "segundo",
+"ru": "второй",
+"cat": "Числа"
+},
+{
+"id": "w-tercero",
+"es": "tercero",
+"ru": "третий",
+"cat": "Числа"
+},
+{
+"id": "w-último",
+"es": "último",
+"ru": "последний",
+"cat": "Числа"
+},
+{
+"id": "w-la-mitad",
+"es": "la mitad",
+"ru": "половина",
+"cat": "Числа"
+},
+{
+"id": "w-el-número",
+"es": "el número",
+"ru": "номер, число",
+"cat": "Числа"
+},
+{
+"id": "w-el-día",
+"es": "el día",
+"ru": "день",
+"cat": "Время и календарь"
+},
+{
+"id": "w-la-semana",
+"es": "la semana",
+"ru": "неделя",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-mes",
+"es": "el mes",
+"ru": "месяц",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-año",
+"es": "el año",
+"ru": "год",
+"cat": "Время и календарь"
+},
+{
+"id": "w-la-hora",
+"es": "la hora",
+"ru": "час",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-minuto",
+"es": "el minuto",
+"ru": "минута",
+"cat": "Время и календарь"
+},
+{
+"id": "w-la-mañana",
+"es": "la mañana",
+"ru": "утро",
+"cat": "Время и календарь"
+},
+{
+"id": "w-la-tarde",
+"es": "la tarde",
+"ru": "вторая половина дня, вечер",
+"cat": "Время и календарь"
+},
+{
+"id": "w-la-noche",
+"es": "la noche",
+"ru": "ночь, поздний вечер",
+"cat": "Время и календарь"
+},
+{
+"id": "w-hoy",
+"es": "hoy",
+"ru": "сегодня",
+"cat": "Время и календарь"
+},
+{
+"id": "w-ayer",
+"es": "ayer",
+"ru": "вчера",
+"cat": "Время и календарь"
+},
+{
+"id": "w-mañana",
+"es": "mañana",
+"ru": "завтра",
+"cat": "Время и календарь"
+},
+{
+"id": "w-ahora",
+"es": "ahora",
+"ru": "сейчас",
+"cat": "Время и календарь"
+},
+{
+"id": "w-después",
+"es": "después",
+"ru": "потом, после",
+"cat": "Время и календарь"
+},
+{
+"id": "w-antes",
+"es": "antes",
+"ru": "раньше, до",
+"cat": "Время и календарь"
+},
+{
+"id": "w-luego",
+"es": "luego",
+"ru": "затем",
+"cat": "Время и календарь"
+},
+{
+"id": "w-pronto",
+"es": "pronto",
+"ru": "скоро",
+"cat": "Время и календарь"
+},
+{
+"id": "w-tarde",
+"es": "tarde",
+"ru": "поздно",
+"cat": "Время и календарь"
+},
+{
+"id": "w-temprano",
+"es": "temprano",
+"ru": "рано",
+"cat": "Время и календарь"
+},
+{
+"id": "w-siempre",
+"es": "siempre",
+"ru": "всегда",
+"cat": "Время и календарь"
+},
+{
+"id": "w-nunca",
+"es": "nunca",
+"ru": "никогда",
+"cat": "Время и календарь"
+},
+{
+"id": "w-a-veces",
+"es": "a veces",
+"ru": "иногда",
+"cat": "Время и календарь"
+},
+{
+"id": "w-a-menudo",
+"es": "a menudo",
+"ru": "часто",
+"cat": "Время и календарь"
+},
+{
+"id": "w-ya",
+"es": "ya",
+"ru": "уже",
+"cat": "Время и календарь"
+},
+{
+"id": "w-todavía",
+"es": "todavía",
+"ru": "ещё, до сих пор",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-lunes",
+"es": "el lunes",
+"ru": "понедельник",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-martes",
+"es": "el martes",
+"ru": "вторник",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-miércoles",
+"es": "el miércoles",
+"ru": "среда",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-jueves",
+"es": "el jueves",
+"ru": "четверг",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-viernes",
+"es": "el viernes",
+"ru": "пятница",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-sábado",
+"es": "el sábado",
+"ru": "суббота",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-domingo",
+"es": "el domingo",
+"ru": "воскресенье",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-fin-de-semana",
+"es": "el fin de semana",
+"ru": "выходные",
+"cat": "Время и календарь"
+},
+{
+"id": "w-enero",
+"es": "enero",
+"ru": "январь",
+"cat": "Время и календарь"
+},
+{
+"id": "w-febrero",
+"es": "febrero",
+"ru": "февраль",
+"cat": "Время и календарь"
+},
+{
+"id": "w-marzo",
+"es": "marzo",
+"ru": "март",
+"cat": "Время и календарь"
+},
+{
+"id": "w-abril",
+"es": "abril",
+"ru": "апрель",
+"cat": "Время и календарь"
+},
+{
+"id": "w-mayo",
+"es": "mayo",
+"ru": "май",
+"cat": "Время и календарь"
+},
+{
+"id": "w-junio",
+"es": "junio",
+"ru": "июнь",
+"cat": "Время и календарь"
+},
+{
+"id": "w-julio",
+"es": "julio",
+"ru": "июль",
+"cat": "Время и календарь"
+},
+{
+"id": "w-agosto",
+"es": "agosto",
+"ru": "август",
+"cat": "Время и календарь"
+},
+{
+"id": "w-septiembre",
+"es": "septiembre",
+"ru": "сентябрь",
+"cat": "Время и календарь"
+},
+{
+"id": "w-octubre",
+"es": "octubre",
+"ru": "октябрь",
+"cat": "Время и календарь"
+},
+{
+"id": "w-noviembre",
+"es": "noviembre",
+"ru": "ноябрь",
+"cat": "Время и календарь"
+},
+{
+"id": "w-diciembre",
+"es": "diciembre",
+"ru": "декабрь",
+"cat": "Время и календарь"
+},
+{
+"id": "w-la-primavera",
+"es": "la primavera",
+"ru": "весна",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-verano",
+"es": "el verano",
+"ru": "лето",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-otoño",
+"es": "el otoño",
+"ru": "осень",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-invierno",
+"es": "el invierno",
+"ru": "зима",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-cumpleaños",
+"es": "el cumpleaños",
+"ru": "день рождения",
+"cat": "Время и календарь"
+},
+{
+"id": "w-la-fecha",
+"es": "la fecha",
+"ru": "дата",
+"cat": "Время и календарь"
+},
+{
+"id": "w-el-reloj",
+"es": "el reloj",
+"ru": "часы",
+"cat": "Время и календарь"
+},
+{
+"id": "w-la-familia",
+"es": "la familia",
+"ru": "семья",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-padre",
+"es": "el padre",
+"ru": "отец",
+"cat": "Семья и люди"
+},
+{
+"id": "w-la-madre",
+"es": "la madre",
+"ru": "мать",
+"cat": "Семья и люди"
+},
+{
+"id": "w-los-padres",
+"es": "los padres",
+"ru": "родители",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-hijo",
+"es": "el hijo",
+"ru": "сын",
+"cat": "Семья и люди"
+},
+{
+"id": "w-la-hija",
+"es": "la hija",
+"ru": "дочь",
+"cat": "Семья и люди"
+},
+{
+"id": "w-los-hijos",
+"es": "los hijos",
+"ru": "дети (сыновья и дочери)",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-hermano",
+"es": "el hermano",
+"ru": "брат",
+"cat": "Семья и люди"
+},
+{
+"id": "w-la-hermana",
+"es": "la hermana",
+"ru": "сестра",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-abuelo",
+"es": "el abuelo",
+"ru": "дедушка",
+"cat": "Семья и люди"
+},
+{
+"id": "w-la-abuela",
+"es": "la abuela",
+"ru": "бабушка",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-tío",
+"es": "el tío",
+"ru": "дядя",
+"cat": "Семья и люди"
+},
+{
+"id": "w-la-tía",
+"es": "la tía",
+"ru": "тётя",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-primo",
+"es": "el primo",
+"ru": "двоюродный брат",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-marido",
+"es": "el marido",
+"ru": "муж",
+"cat": "Семья и люди"
+},
+{
+"id": "w-la-mujer",
+"es": "la mujer",
+"ru": "женщина; жена",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-novio",
+"es": "el novio",
+"ru": "парень, жених",
+"cat": "Семья и люди"
+},
+{
+"id": "w-la-novia",
+"es": "la novia",
+"ru": "девушка, невеста",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-amigo",
+"es": "el amigo",
+"ru": "друг",
+"cat": "Семья и люди"
+},
+{
+"id": "w-la-amiga",
+"es": "la amiga",
+"ru": "подруга",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-hombre",
+"es": "el hombre",
+"ru": "мужчина, человек",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-niño",
+"es": "el niño",
+"ru": "ребёнок, мальчик",
+"cat": "Семья и люди"
+},
+{
+"id": "w-la-niña",
+"es": "la niña",
+"ru": "девочка",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-chico",
+"es": "el chico",
+"ru": "парень",
+"cat": "Семья и люди"
+},
+{
+"id": "w-la-chica",
+"es": "la chica",
+"ru": "девушка",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-bebé",
+"es": "el bebé",
+"ru": "младенец",
+"cat": "Семья и люди"
+},
+{
+"id": "w-la-persona",
+"es": "la persona",
+"ru": "человек",
+"cat": "Семья и люди"
+},
+{
+"id": "w-la-gente",
+"es": "la gente",
+"ru": "люди",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-señor",
+"es": "el señor",
+"ru": "господин",
+"cat": "Семья и люди"
+},
+{
+"id": "w-la-señora",
+"es": "la señora",
+"ru": "госпожа, дама",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-vecino",
+"es": "el vecino",
+"ru": "сосед",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-compañero",
+"es": "el compañero",
+"ru": "коллега, товарищ",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-cuerpo",
+"es": "el cuerpo",
+"ru": "тело",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-la-cabeza",
+"es": "la cabeza",
+"ru": "голова",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-la-cara",
+"es": "la cara",
+"ru": "лицо",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-el-ojo",
+"es": "el ojo",
+"ru": "глаз",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-la-oreja",
+"es": "la oreja",
+"ru": "ухо",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-la-nariz",
+"es": "la nariz",
+"ru": "нос",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-la-boca",
+"es": "la boca",
+"ru": "рот",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-el-diente",
+"es": "el diente",
+"ru": "зуб",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-el-pelo",
+"es": "el pelo",
+"ru": "волосы",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-la-espalda",
+"es": "la espalda",
+"ru": "спина",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-el-brazo",
+"es": "el brazo",
+"ru": "рука (от плеча)",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-la-mano",
+"es": "la mano",
+"ru": "кисть руки, рука",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-el-dedo",
+"es": "el dedo",
+"ru": "палец",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-la-pierna",
+"es": "la pierna",
+"ru": "нога",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-el-pie",
+"es": "el pie",
+"ru": "ступня",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-el-corazón",
+"es": "el corazón",
+"ru": "сердце",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-la-salud",
+"es": "la salud",
+"ru": "здоровье",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-el-médico",
+"es": "el médico",
+"ru": "врач",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-el-hospital",
+"es": "el hospital",
+"ru": "больница",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-la-farmacia",
+"es": "la farmacia",
+"ru": "аптека",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-la-medicina",
+"es": "la medicina",
+"ru": "лекарство",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-el-dolor",
+"es": "el dolor",
+"ru": "боль",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-enfermo",
+"es": "enfermo",
+"ru": "больной",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-sano",
+"es": "sano",
+"ru": "здоровый",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-cansado",
+"es": "cansado",
+"ru": "усталый",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-la-fiebre",
+"es": "la fiebre",
+"ru": "температура, жар",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-la-ropa",
+"es": "la ropa",
+"ru": "одежда",
+"cat": "Одежда"
+},
+{
+"id": "w-la-camisa",
+"es": "la camisa",
+"ru": "рубашка",
+"cat": "Одежда"
+},
+{
+"id": "w-la-camiseta",
+"es": "la camiseta",
+"ru": "футболка",
+"cat": "Одежда"
+},
+{
+"id": "w-los-pantalones",
+"es": "los pantalones",
+"ru": "брюки",
+"cat": "Одежда"
+},
+{
+"id": "w-los-pantalones-cortos",
+"es": "los pantalones cortos",
+"ru": "шорты",
+"cat": "Одежда"
+},
+{
+"id": "w-la-falda",
+"es": "la falda",
+"ru": "юбка",
+"cat": "Одежда"
+},
+{
+"id": "w-el-vestido",
+"es": "el vestido",
+"ru": "платье",
+"cat": "Одежда"
+},
+{
+"id": "w-la-chaqueta",
+"es": "la chaqueta",
+"ru": "куртка, пиджак",
+"cat": "Одежда"
+},
+{
+"id": "w-el-abrigo",
+"es": "el abrigo",
+"ru": "пальто",
+"cat": "Одежда"
+},
+{
+"id": "w-el-jersey",
+"es": "el jersey",
+"ru": "свитер",
+"cat": "Одежда"
+},
+{
+"id": "w-los-zapatos",
+"es": "los zapatos",
+"ru": "туфли, ботинки",
+"cat": "Одежда"
+},
+{
+"id": "w-las-zapatillas",
+"es": "las zapatillas",
+"ru": "кроссовки",
+"cat": "Одежда"
+},
+{
+"id": "w-los-calcetines",
+"es": "los calcetines",
+"ru": "носки",
+"cat": "Одежда"
+},
+{
+"id": "w-el-sombrero",
+"es": "el sombrero",
+"ru": "шляпа",
+"cat": "Одежда"
+},
+{
+"id": "w-las-gafas",
+"es": "las gafas",
+"ru": "очки",
+"cat": "Одежда"
+},
+{
+"id": "w-el-bolso",
+"es": "el bolso",
+"ru": "сумка",
+"cat": "Одежда"
+},
+{
+"id": "w-la-mochila",
+"es": "la mochila",
+"ru": "рюкзак",
+"cat": "Одежда"
+},
+{
+"id": "w-la-talla",
+"es": "la talla",
+"ru": "размер",
+"cat": "Одежда"
+},
+{
+"id": "w-el-color",
+"es": "el color",
+"ru": "цвет",
+"cat": "Цвета"
+},
+{
+"id": "w-rojo",
+"es": "rojo",
+"ru": "красный",
+"cat": "Цвета"
+},
+{
+"id": "w-azul",
+"es": "azul",
+"ru": "синий",
+"cat": "Цвета"
+},
+{
+"id": "w-verde",
+"es": "verde",
+"ru": "зелёный",
+"cat": "Цвета"
+},
+{
+"id": "w-amarillo",
+"es": "amarillo",
+"ru": "жёлтый",
+"cat": "Цвета"
+},
+{
+"id": "w-blanco",
+"es": "blanco",
+"ru": "белый",
+"cat": "Цвета"
+},
+{
+"id": "w-negro",
+"es": "negro",
+"ru": "чёрный",
+"cat": "Цвета"
+},
+{
+"id": "w-gris",
+"es": "gris",
+"ru": "серый",
+"cat": "Цвета"
+},
+{
+"id": "w-marrón",
+"es": "marrón",
+"ru": "коричневый",
+"cat": "Цвета"
+},
+{
+"id": "w-naranja",
+"es": "naranja",
+"ru": "оранжевый",
+"cat": "Цвета"
+},
+{
+"id": "w-rosa",
+"es": "rosa",
+"ru": "розовый",
+"cat": "Цвета"
+},
+{
+"id": "w-la-comida",
+"es": "la comida",
+"ru": "еда; обед",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-desayuno",
+"es": "el desayuno",
+"ru": "завтрак",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-almuerzo",
+"es": "el almuerzo",
+"ru": "обед, второй завтрак",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-cena",
+"es": "la cena",
+"ru": "ужин",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-agua",
+"es": "el agua",
+"ru": "вода",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-café",
+"es": "el café",
+"ru": "кофе",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-té",
+"es": "el té",
+"ru": "чай",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-leche",
+"es": "la leche",
+"ru": "молоко",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-zumo",
+"es": "el zumo",
+"ru": "сок",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-cerveza",
+"es": "la cerveza",
+"ru": "пиво",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-vino",
+"es": "el vino",
+"ru": "вино",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-pan",
+"es": "el pan",
+"ru": "хлеб",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-arroz",
+"es": "el arroz",
+"ru": "рис",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-pasta",
+"es": "la pasta",
+"ru": "макароны",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-carne",
+"es": "la carne",
+"ru": "мясо",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-pollo",
+"es": "el pollo",
+"ru": "курица",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-pescado",
+"es": "el pescado",
+"ru": "рыба (еда)",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-queso",
+"es": "el queso",
+"ru": "сыр",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-huevo",
+"es": "el huevo",
+"ru": "яйцо",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-fruta",
+"es": "la fruta",
+"ru": "фрукт, фрукты",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-manzana",
+"es": "la manzana",
+"ru": "яблоко",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-naranja",
+"es": "la naranja",
+"ru": "апельсин",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-plátano",
+"es": "el plátano",
+"ru": "банан",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-pera",
+"es": "la pera",
+"ru": "груша",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-fresa",
+"es": "la fresa",
+"ru": "клубника",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-limón",
+"es": "el limón",
+"ru": "лимон",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-verdura",
+"es": "la verdura",
+"ru": "овощи",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-ensalada",
+"es": "la ensalada",
+"ru": "салат",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-tomate",
+"es": "el tomate",
+"ru": "помидор",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-patata",
+"es": "la patata",
+"ru": "картофель",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-cebolla",
+"es": "la cebolla",
+"ru": "лук",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-sopa",
+"es": "la sopa",
+"ru": "суп",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-azúcar",
+"es": "el azúcar",
+"ru": "сахар",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-sal",
+"es": "la sal",
+"ru": "соль",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-aceite",
+"es": "el aceite",
+"ru": "масло (растительное)",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-chocolate",
+"es": "el chocolate",
+"ru": "шоколад",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-helado",
+"es": "el helado",
+"ru": "мороженое",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-pastel",
+"es": "el pastel",
+"ru": "торт, пирожное",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-bocadillo",
+"es": "el bocadillo",
+"ru": "бутерброд",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-tortilla",
+"es": "la tortilla",
+"ru": "омлет; тортилья",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-plato",
+"es": "el plato",
+"ru": "тарелка; блюдо",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-vaso",
+"es": "el vaso",
+"ru": "стакан",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-taza",
+"es": "la taza",
+"ru": "чашка",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-botella",
+"es": "la botella",
+"ru": "бутылка",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-cuchillo",
+"es": "el cuchillo",
+"ru": "нож",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-tenedor",
+"es": "el tenedor",
+"ru": "вилка",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-cuchara",
+"es": "la cuchara",
+"ru": "ложка",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-menú",
+"es": "el menú",
+"ru": "меню",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-cuenta",
+"es": "la cuenta",
+"ru": "счёт",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-camarero",
+"es": "el camarero",
+"ru": "официант",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-restaurante",
+"es": "el restaurante",
+"ru": "ресторан",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-bar",
+"es": "el bar",
+"ru": "бар",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-cafetería",
+"es": "la cafetería",
+"ru": "кафе",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-supermercado",
+"es": "el supermercado",
+"ru": "супермаркет",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-mercado",
+"es": "el mercado",
+"ru": "рынок",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-rico",
+"es": "rico",
+"ru": "вкусный; богатый",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-caliente",
+"es": "caliente",
+"ru": "горячий",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-frío",
+"es": "frío",
+"ru": "холодный",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-dulce",
+"es": "dulce",
+"ru": "сладкий",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-salado",
+"es": "salado",
+"ru": "солёный",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-hambre",
+"es": "el hambre",
+"ru": "голод",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-sed",
+"es": "la sed",
+"ru": "жажда",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-el-batido",
+"es": "el batido",
+"ru": "смузи, молочный коктейль",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-las-gachas-de-avena",
+"es": "las gachas de avena",
+"ru": "овсяная каша",
+"cat": "Еда и напитки"
+},
+{
+"id": "w-la-casa",
+"es": "la casa",
+"ru": "дом",
+"cat": "Дом"
+},
+{
+"id": "w-el-piso",
+"es": "el piso",
+"ru": "квартира; этаж",
+"cat": "Дом"
+},
+{
+"id": "w-el-apartamento",
+"es": "el apartamento",
+"ru": "квартира, апартаменты",
+"cat": "Дом"
+},
+{
+"id": "w-la-habitación",
+"es": "la habitación",
+"ru": "комната",
+"cat": "Дом"
+},
+{
+"id": "w-el-dormitorio",
+"es": "el dormitorio",
+"ru": "спальня",
+"cat": "Дом"
+},
+{
+"id": "w-el-salón",
+"es": "el salón",
+"ru": "гостиная",
+"cat": "Дом"
+},
+{
+"id": "w-la-cocina",
+"es": "la cocina",
+"ru": "кухня",
+"cat": "Дом"
+},
+{
+"id": "w-el-baño",
+"es": "el baño",
+"ru": "ванная, туалет",
+"cat": "Дом"
+},
+{
+"id": "w-la-ducha",
+"es": "la ducha",
+"ru": "душ",
+"cat": "Дом"
+},
+{
+"id": "w-el-jardín",
+"es": "el jardín",
+"ru": "сад",
+"cat": "Дом"
+},
+{
+"id": "w-la-terraza",
+"es": "la terraza",
+"ru": "терраса",
+"cat": "Дом"
+},
+{
+"id": "w-el-balcón",
+"es": "el balcón",
+"ru": "балкон",
+"cat": "Дом"
+},
+{
+"id": "w-la-puerta",
+"es": "la puerta",
+"ru": "дверь",
+"cat": "Дом"
+},
+{
+"id": "w-la-ventana",
+"es": "la ventana",
+"ru": "окно",
+"cat": "Дом"
+},
+{
+"id": "w-la-pared",
+"es": "la pared",
+"ru": "стена",
+"cat": "Дом"
+},
+{
+"id": "w-el-suelo",
+"es": "el suelo",
+"ru": "пол",
+"cat": "Дом"
+},
+{
+"id": "w-el-techo",
+"es": "el techo",
+"ru": "потолок",
+"cat": "Дом"
+},
+{
+"id": "w-la-escalera",
+"es": "la escalera",
+"ru": "лестница",
+"cat": "Дом"
+},
+{
+"id": "w-el-ascensor",
+"es": "el ascensor",
+"ru": "лифт",
+"cat": "Дом"
+},
+{
+"id": "w-la-llave",
+"es": "la llave",
+"ru": "ключ",
+"cat": "Дом"
+},
+{
+"id": "w-la-mesa",
+"es": "la mesa",
+"ru": "стол",
+"cat": "Дом"
+},
+{
+"id": "w-la-silla",
+"es": "la silla",
+"ru": "стул",
+"cat": "Дом"
+},
+{
+"id": "w-el-sillón",
+"es": "el sillón",
+"ru": "кресло",
+"cat": "Дом"
+},
+{
+"id": "w-el-sofá",
+"es": "el sofá",
+"ru": "диван",
+"cat": "Дом"
+},
+{
+"id": "w-la-cama",
+"es": "la cama",
+"ru": "кровать",
+"cat": "Дом"
+},
+{
+"id": "w-la-almohada",
+"es": "la almohada",
+"ru": "подушка",
+"cat": "Дом"
+},
+{
+"id": "w-el-armario",
+"es": "el armario",
+"ru": "шкаф",
+"cat": "Дом"
+},
+{
+"id": "w-la-estantería",
+"es": "la estantería",
+"ru": "книжный шкаф, стеллаж",
+"cat": "Дом"
+},
+{
+"id": "w-la-cómoda",
+"es": "la cómoda",
+"ru": "комод",
+"cat": "Дом"
+},
+{
+"id": "w-la-lámpara",
+"es": "la lámpara",
+"ru": "лампа",
+"cat": "Дом"
+},
+{
+"id": "w-la-nevera",
+"es": "la nevera",
+"ru": "холодильник",
+"cat": "Дом"
+},
+{
+"id": "w-la-lavadora",
+"es": "la lavadora",
+"ru": "стиральная машина",
+"cat": "Дом"
+},
+{
+"id": "w-el-fregadero",
+"es": "el fregadero",
+"ru": "кухонная раковина",
+"cat": "Дом"
+},
+{
+"id": "w-el-espejo",
+"es": "el espejo",
+"ru": "зеркало",
+"cat": "Дом"
+},
+{
+"id": "w-la-toalla",
+"es": "la toalla",
+"ru": "полотенце",
+"cat": "Дом"
+},
+{
+"id": "w-la-televisión",
+"es": "la televisión",
+"ru": "телевизор",
+"cat": "Дом"
+},
+{
+"id": "w-el-ordenador",
+"es": "el ordenador",
+"ru": "компьютер",
+"cat": "Дом"
+},
+{
+"id": "w-el-teléfono",
+"es": "el teléfono",
+"ru": "телефон",
+"cat": "Дом"
+},
+{
+"id": "w-el-móvil",
+"es": "el móvil",
+"ru": "мобильный телефон",
+"cat": "Дом"
+},
+{
+"id": "w-el-calentador",
+"es": "el calentador",
+"ru": "обогреватель, бойлер",
+"cat": "Дом"
+},
+{
+"id": "w-el-despertador",
+"es": "el despertador",
+"ru": "будильник",
+"cat": "Дом"
+},
+{
+"id": "w-la-planta",
+"es": "la planta",
+"ru": "растение",
+"cat": "Дом"
+},
+{
+"id": "w-la-ciudad",
+"es": "la ciudad",
+"ru": "город",
+"cat": "Город и места"
+},
+{
+"id": "w-el-pueblo",
+"es": "el pueblo",
+"ru": "деревня, посёлок",
+"cat": "Город и места"
+},
+{
+"id": "w-el-país",
+"es": "el país",
+"ru": "страна",
+"cat": "Город и места"
+},
+{
+"id": "w-la-calle",
+"es": "la calle",
+"ru": "улица",
+"cat": "Город и места"
+},
+{
+"id": "w-la-plaza",
+"es": "la plaza",
+"ru": "площадь",
+"cat": "Город и места"
+},
+{
+"id": "w-el-barrio",
+"es": "el barrio",
+"ru": "район",
+"cat": "Город и места"
+},
+{
+"id": "w-el-parque",
+"es": "el parque",
+"ru": "парк",
+"cat": "Город и места"
+},
+{
+"id": "w-la-playa",
+"es": "la playa",
+"ru": "пляж",
+"cat": "Город и места"
+},
+{
+"id": "w-el-mar",
+"es": "el mar",
+"ru": "море",
+"cat": "Город и места"
+},
+{
+"id": "w-el-río",
+"es": "el río",
+"ru": "река",
+"cat": "Город и места"
+},
+{
+"id": "w-la-montaña",
+"es": "la montaña",
+"ru": "гора",
+"cat": "Город и места"
+},
+{
+"id": "w-el-campo",
+"es": "el campo",
+"ru": "поле; деревня, загород",
+"cat": "Город и места"
+},
+{
+"id": "w-el-lago",
+"es": "el lago",
+"ru": "озеро",
+"cat": "Город и места"
+},
+{
+"id": "w-la-isla",
+"es": "la isla",
+"ru": "остров",
+"cat": "Город и места"
+},
+{
+"id": "w-el-centro",
+"es": "el centro",
+"ru": "центр",
+"cat": "Город и места"
+},
+{
+"id": "w-el-banco",
+"es": "el banco",
+"ru": "банк; скамейка",
+"cat": "Город и места"
+},
+{
+"id": "w-la-oficina",
+"es": "la oficina",
+"ru": "офис",
+"cat": "Город и места"
+},
+{
+"id": "w-la-escuela",
+"es": "la escuela",
+"ru": "школа",
+"cat": "Город и места"
+},
+{
+"id": "w-la-universidad",
+"es": "la universidad",
+"ru": "университет",
+"cat": "Город и места"
+},
+{
+"id": "w-la-biblioteca",
+"es": "la biblioteca",
+"ru": "библиотека",
+"cat": "Город и места"
+},
+{
+"id": "w-el-museo",
+"es": "el museo",
+"ru": "музей",
+"cat": "Город и места"
+},
+{
+"id": "w-el-cine",
+"es": "el cine",
+"ru": "кинотеатр, кино",
+"cat": "Город и места"
+},
+{
+"id": "w-el-teatro",
+"es": "el teatro",
+"ru": "театр",
+"cat": "Город и места"
+},
+{
+"id": "w-el-hotel",
+"es": "el hotel",
+"ru": "гостиница",
+"cat": "Город и места"
+},
+{
+"id": "w-la-tienda",
+"es": "la tienda",
+"ru": "магазин",
+"cat": "Город и места"
+},
+{
+"id": "w-el-centro-comercial",
+"es": "el centro comercial",
+"ru": "торговый центр",
+"cat": "Город и места"
+},
+{
+"id": "w-el-quiosco",
+"es": "el quiosco",
+"ru": "киоск",
+"cat": "Город и места"
+},
+{
+"id": "w-el-periódico",
+"es": "el periódico",
+"ru": "газета",
+"cat": "Город и места"
+},
+{
+"id": "w-la-estación",
+"es": "la estación",
+"ru": "станция, вокзал",
+"cat": "Город и места"
+},
+{
+"id": "w-el-aeropuerto",
+"es": "el aeropuerto",
+"ru": "аэропорт",
+"cat": "Город и места"
+},
+{
+"id": "w-la-parada",
+"es": "la parada",
+"ru": "остановка",
+"cat": "Город и места"
+},
+{
+"id": "w-el-gimnasio",
+"es": "el gimnasio",
+"ru": "спортзал",
+"cat": "Город и места"
+},
+{
+"id": "w-la-piscina",
+"es": "la piscina",
+"ru": "бассейн",
+"cat": "Город и места"
+},
+{
+"id": "w-la-policía",
+"es": "la policía",
+"ru": "полиция",
+"cat": "Город и места"
+},
+{
+"id": "w-el-correo",
+"es": "el correo",
+"ru": "почта",
+"cat": "Город и места"
+},
+{
+"id": "w-el-edificio",
+"es": "el edificio",
+"ru": "здание",
+"cat": "Город и места"
+},
+{
+"id": "w-la-esquina",
+"es": "la esquina",
+"ru": "угол (улицы)",
+"cat": "Город и места"
+},
+{
+"id": "w-el-mapa",
+"es": "el mapa",
+"ru": "карта",
+"cat": "Город и места"
+},
+{
+"id": "w-la-dirección",
+"es": "la dirección",
+"ru": "адрес; направление",
+"cat": "Город и места"
+},
+{
+"id": "w-el-coche",
+"es": "el coche",
+"ru": "машина",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-autobús",
+"es": "el autobús",
+"ru": "автобус",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-metro",
+"es": "el metro",
+"ru": "метро",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-tren",
+"es": "el tren",
+"ru": "поезд",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-avión",
+"es": "el avión",
+"ru": "самолёт",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-barco",
+"es": "el barco",
+"ru": "корабль, лодка",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-la-bicicleta",
+"es": "la bicicleta",
+"ru": "велосипед",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-la-moto",
+"es": "la moto",
+"ru": "мотоцикл",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-taxi",
+"es": "el taxi",
+"ru": "такси",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-a-pie",
+"es": "a pie",
+"ru": "пешком",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-billete",
+"es": "el billete",
+"ru": "билет",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-viaje",
+"es": "el viaje",
+"ru": "поездка, путешествие",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-las-vacaciones",
+"es": "las vacaciones",
+"ru": "отпуск, каникулы",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-pasaporte",
+"es": "el pasaporte",
+"ru": "паспорт",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-la-maleta",
+"es": "la maleta",
+"ru": "чемодан",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-turista",
+"es": "el turista",
+"ru": "турист",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-la-excursión",
+"es": "la excursión",
+"ru": "экскурсия, поход",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-carnet-de-conducir",
+"es": "el carnet de conducir",
+"ru": "водительские права",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-la-gasolina",
+"es": "la gasolina",
+"ru": "бензин",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-camino",
+"es": "el camino",
+"ru": "дорога, путь",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-la-llegada",
+"es": "la llegada",
+"ru": "прибытие",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-la-salida",
+"es": "la salida",
+"ru": "отправление; выход",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-horario",
+"es": "el horario",
+"ru": "расписание",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-rápido",
+"es": "rápido",
+"ru": "быстрый",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-lento",
+"es": "lento",
+"ru": "медленный",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-cerca",
+"es": "cerca",
+"ru": "близко",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-lejos",
+"es": "lejos",
+"ru": "далеко",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-trabajo",
+"es": "el trabajo",
+"ru": "работа",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-la-empresa",
+"es": "la empresa",
+"ru": "компания, фирма",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-jefe",
+"es": "el jefe",
+"ru": "начальник",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-empleado",
+"es": "el empleado",
+"ru": "сотрудник",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-la-reunión",
+"es": "la reunión",
+"ru": "встреча, совещание",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-correo-electrónico",
+"es": "el correo electrónico",
+"ru": "электронная почта",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-dinero",
+"es": "el dinero",
+"ru": "деньги",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-precio",
+"es": "el precio",
+"ru": "цена",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-euro",
+"es": "el euro",
+"ru": "евро",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-dólar",
+"es": "el dólar",
+"ru": "доллар",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-la-tarjeta",
+"es": "la tarjeta",
+"ru": "карта (банковская)",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-profesor",
+"es": "el profesor",
+"ru": "преподаватель",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-estudiante",
+"es": "el estudiante",
+"ru": "студент",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-la-clase",
+"es": "la clase",
+"ru": "урок, занятие; класс",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-la-lección",
+"es": "la lección",
+"ru": "урок (в учебнике)",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-examen",
+"es": "el examen",
+"ru": "экзамен",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-los-deberes",
+"es": "los deberes",
+"ru": "домашнее задание",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-libro",
+"es": "el libro",
+"ru": "книга",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-cuaderno",
+"es": "el cuaderno",
+"ru": "тетрадь",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-bolígrafo",
+"es": "el bolígrafo",
+"ru": "ручка",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-lápiz",
+"es": "el lápiz",
+"ru": "карандаш",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-la-palabra",
+"es": "la palabra",
+"ru": "слово",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-la-frase",
+"es": "la frase",
+"ru": "фраза",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-la-pregunta",
+"es": "la pregunta",
+"ru": "вопрос",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-la-respuesta",
+"es": "la respuesta",
+"ru": "ответ",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-ejemplo",
+"es": "el ejemplo",
+"ru": "пример",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-idioma",
+"es": "el idioma",
+"ru": "язык (иностранный)",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-español",
+"es": "el español",
+"ru": "испанский язык",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-inglés",
+"es": "el inglés",
+"ru": "английский язык",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-ruso",
+"es": "el ruso",
+"ru": "русский язык",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-ejercicio",
+"es": "el ejercicio",
+"ru": "упражнение",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-la-página",
+"es": "la página",
+"ru": "страница",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-papel",
+"es": "el papel",
+"ru": "бумага; роль",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-problema",
+"es": "el problema",
+"ru": "проблема",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-la-idea",
+"es": "la idea",
+"ru": "идея",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-enfermero",
+"es": "el enfermero",
+"ru": "медбрат",
+"cat": "Профессии"
+},
+{
+"id": "w-el-abogado",
+"es": "el abogado",
+"ru": "юрист, адвокат",
+"cat": "Профессии"
+},
+{
+"id": "w-el-ingeniero",
+"es": "el ingeniero",
+"ru": "инженер",
+"cat": "Профессии"
+},
+{
+"id": "w-el-policía",
+"es": "el policía",
+"ru": "полицейский",
+"cat": "Профессии"
+},
+{
+"id": "w-el-bombero",
+"es": "el bombero",
+"ru": "пожарный",
+"cat": "Профессии"
+},
+{
+"id": "w-el-cocinero",
+"es": "el cocinero",
+"ru": "повар",
+"cat": "Профессии"
+},
+{
+"id": "w-el-conductor",
+"es": "el conductor",
+"ru": "водитель",
+"cat": "Профессии"
+},
+{
+"id": "w-el-vendedor",
+"es": "el vendedor",
+"ru": "продавец",
+"cat": "Профессии"
+},
+{
+"id": "w-el-periodista",
+"es": "el periodista",
+"ru": "журналист",
+"cat": "Профессии"
+},
+{
+"id": "w-el-actor",
+"es": "el actor",
+"ru": "актёр",
+"cat": "Профессии"
+},
+{
+"id": "w-el-cantante",
+"es": "el cantante",
+"ru": "певец",
+"cat": "Профессии"
+},
+{
+"id": "w-el-escritor",
+"es": "el escritor",
+"ru": "писатель",
+"cat": "Профессии"
+},
+{
+"id": "w-el-programador",
+"es": "el programador",
+"ru": "программист",
+"cat": "Профессии"
+},
+{
+"id": "w-el-deporte",
+"es": "el deporte",
+"ru": "спорт",
+"cat": "Досуг"
+},
+{
+"id": "w-el-fútbol",
+"es": "el fútbol",
+"ru": "футбол",
+"cat": "Досуг"
+},
+{
+"id": "w-el-tenis",
+"es": "el tenis",
+"ru": "теннис",
+"cat": "Досуг"
+},
+{
+"id": "w-la-música",
+"es": "la música",
+"ru": "музыка",
+"cat": "Досуг"
+},
+{
+"id": "w-la-canción",
+"es": "la canción",
+"ru": "песня",
+"cat": "Досуг"
+},
+{
+"id": "w-la-película",
+"es": "la película",
+"ru": "фильм",
+"cat": "Досуг"
+},
+{
+"id": "w-la-serie",
+"es": "la serie",
+"ru": "сериал",
+"cat": "Досуг"
+},
+{
+"id": "w-el-programa",
+"es": "el programa",
+"ru": "программа, передача",
+"cat": "Досуг"
+},
+{
+"id": "w-el-juego",
+"es": "el juego",
+"ru": "игра",
+"cat": "Досуг"
+},
+{
+"id": "w-la-fiesta",
+"es": "la fiesta",
+"ru": "праздник, вечеринка",
+"cat": "Досуг"
+},
+{
+"id": "w-el-concierto",
+"es": "el concierto",
+"ru": "концерт",
+"cat": "Досуг"
+},
+{
+"id": "w-la-foto",
+"es": "la foto",
+"ru": "фотография",
+"cat": "Досуг"
+},
+{
+"id": "w-el-dibujo",
+"es": "el dibujo",
+"ru": "рисунок",
+"cat": "Досуг"
+},
+{
+"id": "w-el-paseo",
+"es": "el paseo",
+"ru": "прогулка",
+"cat": "Досуг"
+},
+{
+"id": "w-los-pasatiempos",
+"es": "los pasatiempos",
+"ru": "хобби",
+"cat": "Досуг"
+},
+{
+"id": "w-la-guitarra",
+"es": "la guitarra",
+"ru": "гитара",
+"cat": "Досуг"
+},
+{
+"id": "w-la-noticia",
+"es": "la noticia",
+"ru": "новость",
+"cat": "Досуг"
+},
+{
+"id": "w-internet",
+"es": "internet",
+"ru": "интернет",
+"cat": "Досуг"
+},
+{
+"id": "w-el-partido",
+"es": "el partido",
+"ru": "матч",
+"cat": "Досуг"
+},
+{
+"id": "w-el-equipo",
+"es": "el equipo",
+"ru": "команда",
+"cat": "Досуг"
+},
+{
+"id": "w-el-regalo",
+"es": "el regalo",
+"ru": "подарок",
+"cat": "Досуг"
+},
+{
+"id": "w-el-tiempo",
+"es": "el tiempo",
+"ru": "погода; время",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-sol",
+"es": "el sol",
+"ru": "солнце",
+"cat": "Природа и погода"
+},
+{
+"id": "w-la-lluvia",
+"es": "la lluvia",
+"ru": "дождь",
+"cat": "Природа и погода"
+},
+{
+"id": "w-la-nieve",
+"es": "la nieve",
+"ru": "снег",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-viento",
+"es": "el viento",
+"ru": "ветер",
+"cat": "Природа и погода"
+},
+{
+"id": "w-la-nube",
+"es": "la nube",
+"ru": "облако",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-calor",
+"es": "el calor",
+"ru": "жара",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-frío",
+"es": "el frío",
+"ru": "холод",
+"cat": "Природа и погода"
+},
+{
+"id": "w-hace-calor",
+"es": "hace calor",
+"ru": "жарко",
+"cat": "Природа и погода"
+},
+{
+"id": "w-hace-frío",
+"es": "hace frío",
+"ru": "холодно",
+"cat": "Природа и погода"
+},
+{
+"id": "w-llueve",
+"es": "llueve",
+"ru": "идёт дождь",
+"cat": "Природа и погода"
+},
+{
+"id": "w-la-temperatura",
+"es": "la temperatura",
+"ru": "температура",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-cielo",
+"es": "el cielo",
+"ru": "небо",
+"cat": "Природа и погода"
+},
+{
+"id": "w-la-estrella",
+"es": "la estrella",
+"ru": "звезда",
+"cat": "Природа и погода"
+},
+{
+"id": "w-la-luna",
+"es": "la luna",
+"ru": "луна",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-árbol",
+"es": "el árbol",
+"ru": "дерево",
+"cat": "Природа и погода"
+},
+{
+"id": "w-la-flor",
+"es": "la flor",
+"ru": "цветок",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-animal",
+"es": "el animal",
+"ru": "животное",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-perro",
+"es": "el perro",
+"ru": "собака",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-gato",
+"es": "el gato",
+"ru": "кошка, кот",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-pájaro",
+"es": "el pájaro",
+"ru": "птица",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-caballo",
+"es": "el caballo",
+"ru": "лошадь",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-pez",
+"es": "el pez",
+"ru": "рыба (живая)",
+"cat": "Природа и погода"
+},
+{
+"id": "w-grande",
+"es": "grande",
+"ru": "большой",
+"cat": "Прилагательные"
+},
+{
+"id": "w-pequeño",
+"es": "pequeño",
+"ru": "маленький",
+"cat": "Прилагательные"
+},
+{
+"id": "w-alto",
+"es": "alto",
+"ru": "высокий",
+"cat": "Прилагательные"
+},
+{
+"id": "w-bajo",
+"es": "bajo",
+"ru": "низкий",
+"cat": "Прилагательные"
+},
+{
+"id": "w-largo",
+"es": "largo",
+"ru": "длинный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-corto",
+"es": "corto",
+"ru": "короткий",
+"cat": "Прилагательные"
+},
+{
+"id": "w-gordo",
+"es": "gordo",
+"ru": "толстый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-delgado",
+"es": "delgado",
+"ru": "худой",
+"cat": "Прилагательные"
+},
+{
+"id": "w-joven",
+"es": "joven",
+"ru": "молодой",
+"cat": "Прилагательные"
+},
+{
+"id": "w-mayor",
+"es": "mayor",
+"ru": "старший, пожилой",
+"cat": "Прилагательные"
+},
+{
+"id": "w-viejo",
+"es": "viejo",
+"ru": "старый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-nuevo",
+"es": "nuevo",
+"ru": "новый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-bueno",
+"es": "bueno",
+"ru": "хороший",
+"cat": "Прилагательные"
+},
+{
+"id": "w-malo",
+"es": "malo",
+"ru": "плохой",
+"cat": "Прилагательные"
+},
+{
+"id": "w-bonito",
+"es": "bonito",
+"ru": "красивый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-feo",
+"es": "feo",
+"ru": "некрасивый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-guapo",
+"es": "guapo",
+"ru": "красивый (о человеке)",
+"cat": "Прилагательные"
+},
+{
+"id": "w-simpático",
+"es": "simpático",
+"ru": "приятный, милый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-amable",
+"es": "amable",
+"ru": "любезный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-inteligente",
+"es": "inteligente",
+"ru": "умный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-divertido",
+"es": "divertido",
+"ru": "весёлый, забавный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-aburrido",
+"es": "aburrido",
+"ru": "скучный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-interesante",
+"es": "interesante",
+"ru": "интересный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-fácil",
+"es": "fácil",
+"ru": "лёгкий, простой",
+"cat": "Прилагательные"
+},
+{
+"id": "w-difícil",
+"es": "difícil",
+"ru": "трудный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-caro",
+"es": "caro",
+"ru": "дорогой",
+"cat": "Прилагательные"
+},
+{
+"id": "w-barato",
+"es": "barato",
+"ru": "дешёвый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-limpio",
+"es": "limpio",
+"ru": "чистый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-sucio",
+"es": "sucio",
+"ru": "грязный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-pobre",
+"es": "pobre",
+"ru": "бедный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-feliz",
+"es": "feliz",
+"ru": "счастливый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-triste",
+"es": "triste",
+"ru": "грустный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-contento",
+"es": "contento",
+"ru": "довольный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-alegre",
+"es": "alegre",
+"ru": "радостный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-nervioso",
+"es": "nervioso",
+"ru": "нервный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-tranquilo",
+"es": "tranquilo",
+"ru": "спокойный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-ruidoso",
+"es": "ruidoso",
+"ru": "шумный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-ocupado",
+"es": "ocupado",
+"ru": "занятой",
+"cat": "Прилагательные"
+},
+{
+"id": "w-libre",
+"es": "libre",
+"ru": "свободный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-abierto",
+"es": "abierto",
+"ru": "открытый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-cerrado",
+"es": "cerrado",
+"ru": "закрытый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-lleno",
+"es": "lleno",
+"ru": "полный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-vacío",
+"es": "vacío",
+"ru": "пустой",
+"cat": "Прилагательные"
+},
+{
+"id": "w-cómodo",
+"es": "cómodo",
+"ru": "удобный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-incómodo",
+"es": "incómodo",
+"ru": "неудобный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-moderno",
+"es": "moderno",
+"ru": "современный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-antiguo",
+"es": "antiguo",
+"ru": "старинный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-importante",
+"es": "importante",
+"ru": "важный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-necesario",
+"es": "necesario",
+"ru": "необходимый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-posible",
+"es": "posible",
+"ru": "возможный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-mismo",
+"es": "mismo",
+"ru": "тот же самый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-otro",
+"es": "otro",
+"ru": "другой",
+"cat": "Прилагательные"
+},
+{
+"id": "w-mucho",
+"es": "mucho",
+"ru": "много, многий",
+"cat": "Прилагательные"
+},
+{
+"id": "w-poco",
+"es": "poco",
+"ru": "мало",
+"cat": "Прилагательные"
+},
+{
+"id": "w-mejor",
+"es": "mejor",
+"ru": "лучше, лучший",
+"cat": "Прилагательные"
+},
+{
+"id": "w-peor",
+"es": "peor",
+"ru": "хуже, худший",
+"cat": "Прилагательные"
+},
+{
+"id": "w-igual",
+"es": "igual",
+"ru": "одинаковый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-diferente",
+"es": "diferente",
+"ru": "разный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-fuerte",
+"es": "fuerte",
+"ru": "сильный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-seguro",
+"es": "seguro",
+"ru": "безопасный; уверенный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-peligroso",
+"es": "peligroso",
+"ru": "опасный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-famoso",
+"es": "famoso",
+"ru": "знаменитый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-favorito",
+"es": "favorito",
+"ru": "любимый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-agradable",
+"es": "agradable",
+"ru": "приятный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-redondo",
+"es": "redondo",
+"ru": "круглый",
+"cat": "Прилагательные"
+},
+{
+"id": "w-cuadrado",
+"es": "cuadrado",
+"ru": "квадратный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-oscuro",
+"es": "oscuro",
+"ru": "тёмный",
+"cat": "Прилагательные"
+},
+{
+"id": "w-muy",
+"es": "muy",
+"ru": "очень",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-bastante",
+"es": "bastante",
+"ru": "довольно",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-más",
+"es": "más",
+"ru": "больше, более",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-menos",
+"es": "menos",
+"ru": "меньше, менее",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-también",
+"es": "también",
+"ru": "тоже",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-tampoco",
+"es": "tampoco",
+"ru": "тоже не",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-solo",
+"es": "solo",
+"ru": "только",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-y",
+"es": "y",
+"ru": "и",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-o",
+"es": "o",
+"ru": "или",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-pero",
+"es": "pero",
+"ru": "но",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-si",
+"es": "si",
+"ru": "если",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-cuando",
+"es": "cuando",
+"ru": "когда (союз)",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-entonces",
+"es": "entonces",
+"ru": "тогда",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-al-final",
+"es": "al final",
+"ru": "в конце",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-por-ejemplo",
+"es": "por ejemplo",
+"ru": "например",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-con",
+"es": "con",
+"ru": "с",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-sin",
+"es": "sin",
+"ru": "без",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-para",
+"es": "para",
+"ru": "для",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-desde",
+"es": "desde",
+"ru": "с, от (времени, места)",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-hasta",
+"es": "hasta",
+"ru": "до",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-entre",
+"es": "entre",
+"ru": "между",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-sobre",
+"es": "sobre",
+"ru": "на, о",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-debajo-de",
+"es": "debajo de",
+"ru": "под",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-encima-de",
+"es": "encima de",
+"ru": "над, сверху",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-delante-de",
+"es": "delante de",
+"ru": "перед",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-detrás-de",
+"es": "detrás de",
+"ru": "за, позади",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-al-lado-de",
+"es": "al lado de",
+"ru": "рядом с",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-cerca-de",
+"es": "cerca de",
+"ru": "около, близко от",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-lejos-de",
+"es": "lejos de",
+"ru": "далеко от",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-a-la-derecha",
+"es": "a la derecha",
+"ru": "справа, направо",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-a-la-izquierda",
+"es": "a la izquierda",
+"ru": "слева, налево",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-enfrente-de",
+"es": "enfrente de",
+"ru": "напротив",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-dentro",
+"es": "dentro",
+"ru": "внутри",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-fuera",
+"es": "fuera",
+"ru": "снаружи",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-algo",
+"es": "algo",
+"ru": "что-то",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-nada",
+"es": "nada",
+"ru": "ничего",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-alguien",
+"es": "alguien",
+"ru": "кто-то",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-nadie",
+"es": "nadie",
+"ru": "никто",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-todo",
+"es": "todo",
+"ru": "всё",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-cada",
+"es": "cada",
+"ru": "каждый",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-casi",
+"es": "casi",
+"ru": "почти",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-otra-vez",
+"es": "otra vez",
+"ru": "снова",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-juntos",
+"es": "juntos",
+"ru": "вместе",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-hay",
+"es": "hay",
+"ru": "есть, имеется",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-ser",
+"es": "ser",
+"ru": "быть (постоянное)",
+"cat": "Глаголы"
+},
+{
+"id": "w-estar",
+"es": "estar",
+"ru": "быть, находиться",
+"cat": "Глаголы"
+},
+{
+"id": "w-tener",
+"es": "tener",
+"ru": "иметь",
+"cat": "Глаголы"
+},
+{
+"id": "w-hacer",
+"es": "hacer",
+"ru": "делать",
+"cat": "Глаголы"
+},
+{
+"id": "w-ir",
+"es": "ir",
+"ru": "идти, ехать",
+"cat": "Глаголы"
+},
+{
+"id": "w-venir",
+"es": "venir",
+"ru": "приходить",
+"cat": "Глаголы"
+},
+{
+"id": "w-poder",
+"es": "poder",
+"ru": "мочь",
+"cat": "Глаголы"
+},
+{
+"id": "w-querer",
+"es": "querer",
+"ru": "хотеть; любить",
+"cat": "Глаголы"
+},
+{
+"id": "w-saber",
+"es": "saber",
+"ru": "знать (факт, умение)",
+"cat": "Глаголы"
+},
+{
+"id": "w-conocer",
+"es": "conocer",
+"ru": "знать (быть знакомым)",
+"cat": "Глаголы"
+},
+{
+"id": "w-decir",
+"es": "decir",
+"ru": "сказать",
+"cat": "Глаголы"
+},
+{
+"id": "w-hablar",
+"es": "hablar",
+"ru": "говорить",
+"cat": "Глаголы"
+},
+{
+"id": "w-comer",
+"es": "comer",
+"ru": "есть",
+"cat": "Глаголы"
+},
+{
+"id": "w-beber",
+"es": "beber",
+"ru": "пить",
+"cat": "Глаголы"
+},
+{
+"id": "w-vivir",
+"es": "vivir",
+"ru": "жить",
+"cat": "Глаголы"
+},
+{
+"id": "w-trabajar",
+"es": "trabajar",
+"ru": "работать",
+"cat": "Глаголы"
+},
+{
+"id": "w-estudiar",
+"es": "estudiar",
+"ru": "учиться, изучать",
+"cat": "Глаголы"
+},
+{
+"id": "w-aprender",
+"es": "aprender",
+"ru": "учить, узнавать",
+"cat": "Глаголы"
+},
+{
+"id": "w-leer",
+"es": "leer",
+"ru": "читать",
+"cat": "Глаголы"
+},
+{
+"id": "w-escribir",
+"es": "escribir",
+"ru": "писать",
+"cat": "Глаголы"
+},
+{
+"id": "w-escuchar",
+"es": "escuchar",
+"ru": "слушать",
+"cat": "Глаголы"
+},
+{
+"id": "w-ver",
+"es": "ver",
+"ru": "видеть, смотреть",
+"cat": "Глаголы"
+},
+{
+"id": "w-mirar",
+"es": "mirar",
+"ru": "смотреть",
+"cat": "Глаголы"
+},
+{
+"id": "w-oír",
+"es": "oír",
+"ru": "слышать",
+"cat": "Глаголы"
+},
+{
+"id": "w-comprar",
+"es": "comprar",
+"ru": "покупать",
+"cat": "Глаголы"
+},
+{
+"id": "w-vender",
+"es": "vender",
+"ru": "продавать",
+"cat": "Глаголы"
+},
+{
+"id": "w-pagar",
+"es": "pagar",
+"ru": "платить",
+"cat": "Глаголы"
+},
+{
+"id": "w-costar",
+"es": "costar",
+"ru": "стоить",
+"cat": "Глаголы"
+},
+{
+"id": "w-abrir",
+"es": "abrir",
+"ru": "открывать",
+"cat": "Глаголы"
+},
+{
+"id": "w-cerrar",
+"es": "cerrar",
+"ru": "закрывать",
+"cat": "Глаголы"
+},
+{
+"id": "w-empezar",
+"es": "empezar",
+"ru": "начинать",
+"cat": "Глаголы"
+},
+{
+"id": "w-terminar",
+"es": "terminar",
+"ru": "заканчивать",
+"cat": "Глаголы"
+},
+{
+"id": "w-llegar",
+"es": "llegar",
+"ru": "прибывать, приходить",
+"cat": "Глаголы"
+},
+{
+"id": "w-salir",
+"es": "salir",
+"ru": "выходить",
+"cat": "Глаголы"
+},
+{
+"id": "w-entrar",
+"es": "entrar",
+"ru": "входить",
+"cat": "Глаголы"
+},
+{
+"id": "w-volver",
+"es": "volver",
+"ru": "возвращаться",
+"cat": "Глаголы"
+},
+{
+"id": "w-llamar",
+"es": "llamar",
+"ru": "звонить, звать",
+"cat": "Глаголы"
+},
+{
+"id": "w-llamarse",
+"es": "llamarse",
+"ru": "называться, зваться",
+"cat": "Глаголы"
+},
+{
+"id": "w-levantarse",
+"es": "levantarse",
+"ru": "вставать",
+"cat": "Глаголы"
+},
+{
+"id": "w-acostarse",
+"es": "acostarse",
+"ru": "ложиться спать",
+"cat": "Глаголы"
+},
+{
+"id": "w-ducharse",
+"es": "ducharse",
+"ru": "принимать душ",
+"cat": "Глаголы"
+},
+{
+"id": "w-lavarse",
+"es": "lavarse",
+"ru": "мыться",
+"cat": "Глаголы"
+},
+{
+"id": "w-vestirse",
+"es": "vestirse",
+"ru": "одеваться",
+"cat": "Глаголы"
+},
+{
+"id": "w-despertarse",
+"es": "despertarse",
+"ru": "просыпаться",
+"cat": "Глаголы"
+},
+{
+"id": "w-sentarse",
+"es": "sentarse",
+"ru": "садиться",
+"cat": "Глаголы"
+},
+{
+"id": "w-dormir",
+"es": "dormir",
+"ru": "спать",
+"cat": "Глаголы"
+},
+{
+"id": "w-desayunar",
+"es": "desayunar",
+"ru": "завтракать",
+"cat": "Глаголы"
+},
+{
+"id": "w-cenar",
+"es": "cenar",
+"ru": "ужинать",
+"cat": "Глаголы"
+},
+{
+"id": "w-cocinar",
+"es": "cocinar",
+"ru": "готовить (еду)",
+"cat": "Глаголы"
+},
+{
+"id": "w-limpiar",
+"es": "limpiar",
+"ru": "убирать, чистить",
+"cat": "Глаголы"
+},
+{
+"id": "w-jugar",
+"es": "jugar",
+"ru": "играть",
+"cat": "Глаголы"
+},
+{
+"id": "w-correr",
+"es": "correr",
+"ru": "бегать",
+"cat": "Глаголы"
+},
+{
+"id": "w-nadar",
+"es": "nadar",
+"ru": "плавать",
+"cat": "Глаголы"
+},
+{
+"id": "w-bailar",
+"es": "bailar",
+"ru": "танцевать",
+"cat": "Глаголы"
+},
+{
+"id": "w-cantar",
+"es": "cantar",
+"ru": "петь",
+"cat": "Глаголы"
+},
+{
+"id": "w-viajar",
+"es": "viajar",
+"ru": "путешествовать",
+"cat": "Глаголы"
+},
+{
+"id": "w-caminar",
+"es": "caminar",
+"ru": "ходить пешком",
+"cat": "Глаголы"
+},
+{
+"id": "w-pasear",
+"es": "pasear",
+"ru": "гулять",
+"cat": "Глаголы"
+},
+{
+"id": "w-conducir",
+"es": "conducir",
+"ru": "водить машину",
+"cat": "Глаголы"
+},
+{
+"id": "w-tomar",
+"es": "tomar",
+"ru": "брать; пить, есть",
+"cat": "Глаголы"
+},
+{
+"id": "w-poner",
+"es": "poner",
+"ru": "класть, ставить",
+"cat": "Глаголы"
+},
+{
+"id": "w-dar",
+"es": "dar",
+"ru": "давать",
+"cat": "Глаголы"
+},
+{
+"id": "w-traer",
+"es": "traer",
+"ru": "приносить",
+"cat": "Глаголы"
+},
+{
+"id": "w-llevar",
+"es": "llevar",
+"ru": "нести; носить (одежду)",
+"cat": "Глаголы"
+},
+{
+"id": "w-buscar",
+"es": "buscar",
+"ru": "искать",
+"cat": "Глаголы"
+},
+{
+"id": "w-encontrar",
+"es": "encontrar",
+"ru": "находить",
+"cat": "Глаголы"
+},
+{
+"id": "w-perder",
+"es": "perder",
+"ru": "терять",
+"cat": "Глаголы"
+},
+{
+"id": "w-ganar",
+"es": "ganar",
+"ru": "выигрывать; зарабатывать",
+"cat": "Глаголы"
+},
+{
+"id": "w-necesitar",
+"es": "necesitar",
+"ru": "нуждаться",
+"cat": "Глаголы"
+},
+{
+"id": "w-esperar",
+"es": "esperar",
+"ru": "ждать; надеяться",
+"cat": "Глаголы"
+},
+{
+"id": "w-ayudar",
+"es": "ayudar",
+"ru": "помогать",
+"cat": "Глаголы"
+},
+{
+"id": "w-preguntar",
+"es": "preguntar",
+"ru": "спрашивать",
+"cat": "Глаголы"
+},
+{
+"id": "w-contestar",
+"es": "contestar",
+"ru": "отвечать",
+"cat": "Глаголы"
+},
+{
+"id": "w-entender",
+"es": "entender",
+"ru": "понимать",
+"cat": "Глаголы"
+},
+{
+"id": "w-pensar",
+"es": "pensar",
+"ru": "думать",
+"cat": "Глаголы"
+},
+{
+"id": "w-creer",
+"es": "creer",
+"ru": "верить, считать",
+"cat": "Глаголы"
+},
+{
+"id": "w-preferir",
+"es": "preferir",
+"ru": "предпочитать",
+"cat": "Глаголы"
+},
+{
+"id": "w-gustar",
+"es": "gustar",
+"ru": "нравиться",
+"cat": "Глаголы"
+},
+{
+"id": "w-encantar",
+"es": "encantar",
+"ru": "очень нравиться",
+"cat": "Глаголы"
+},
+{
+"id": "w-doler",
+"es": "doler",
+"ru": "болеть",
+"cat": "Глаголы"
+},
+{
+"id": "w-pedir",
+"es": "pedir",
+"ru": "просить; заказывать",
+"cat": "Глаголы"
+},
+{
+"id": "w-repetir",
+"es": "repetir",
+"ru": "повторять",
+"cat": "Глаголы"
+},
+{
+"id": "w-seguir",
+"es": "seguir",
+"ru": "продолжать; следовать",
+"cat": "Глаголы"
+},
+{
+"id": "w-descansar",
+"es": "descansar",
+"ru": "отдыхать",
+"cat": "Глаголы"
+},
+{
+"id": "w-visitar",
+"es": "visitar",
+"ru": "посещать",
+"cat": "Глаголы"
+},
+{
+"id": "w-enseñar",
+"es": "enseñar",
+"ru": "учить (кого-то); показывать",
+"cat": "Глаголы"
+},
+{
+"id": "w-cambiar",
+"es": "cambiar",
+"ru": "менять",
+"cat": "Глаголы"
+},
+{
+"id": "w-preparar",
+"es": "preparar",
+"ru": "готовить",
+"cat": "Глаголы"
+},
+{
+"id": "w-recordar",
+"es": "recordar",
+"ru": "помнить, вспоминать",
+"cat": "Глаголы"
+},
+{
+"id": "w-olvidar",
+"es": "olvidar",
+"ru": "забывать",
+"cat": "Глаголы"
+},
+{
+"id": "w-morir",
+"es": "morir",
+"ru": "умирать",
+"cat": "Глаголы"
+},
+{
+"id": "w-nacer",
+"es": "nacer",
+"ru": "рождаться",
+"cat": "Глаголы"
+},
+{
+"id": "w-invitar",
+"es": "invitar",
+"ru": "приглашать",
+"cat": "Глаголы"
+},
+{
+"id": "w-subir",
+"es": "subir",
+"ru": "подниматься",
+"cat": "Глаголы"
+},
+{
+"id": "w-bajar",
+"es": "bajar",
+"ru": "спускаться; снижаться",
+"cat": "Глаголы"
+},
+{
+"id": "w-deber",
+"es": "deber",
+"ru": "быть должным",
+"cat": "Глаголы"
+},
+{
+"id": "w-elegir",
+"es": "elegir",
+"ru": "выбирать",
+"cat": "Глаголы"
+},
+{
+"id": "w-sentir",
+"es": "sentir",
+"ru": "чувствовать",
+"cat": "Глаголы"
+},
+{
+"id": "w-mostrar",
+"es": "mostrar",
+"ru": "показывать",
+"cat": "Глаголы"
+},
+{
+"id": "w-romper",
+"es": "romper",
+"ru": "разбивать, ломать",
+"cat": "Глаголы"
+},
+{
+"id": "w-usar",
+"es": "usar",
+"ru": "использовать",
+"cat": "Глаголы"
+}
+]
+}
