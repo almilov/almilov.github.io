@@ -156,7 +156,7 @@
   },
   "w-veinte": {
    "place": {
-    "es": true
+    "es": false
    },
    "checks": [],
    "base": null
@@ -275,7 +275,7 @@
   },
   "w-el-marido": {
    "place": {
-    "es": true
+    "es": false
    },
    "checks": [],
    "base": null
@@ -3975,6 +3975,83 @@
    },
    "checks": [],
    "base": null
+  },
+  "w-el-amigo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-mujer": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-vecino": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-primero": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-mitad": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-regalo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-tarta": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-navidad": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-felicidades": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-boda": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-quinientos": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
   }
  },
  "verbs": {},
@@ -4002,6 +4079,12 @@
    "kind": "place-es",
    "ok": 1,
    "fail": 3
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "place-es",
+   "ok": 18,
+   "fail": 8
   }
  ],
  "rules": {

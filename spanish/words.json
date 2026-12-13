@@ -537,6 +537,54 @@
 "cat": "Числа"
 },
 {
+"id": "w-doscientos",
+"es": "doscientos",
+"ru": "двести",
+"cat": "Числа"
+},
+{
+"id": "w-trescientos",
+"es": "trescientos",
+"ru": "триста",
+"cat": "Числа"
+},
+{
+"id": "w-cuatrocientos",
+"es": "cuatrocientos",
+"ru": "четыреста",
+"cat": "Числа"
+},
+{
+"id": "w-quinientos",
+"es": "quinientos",
+"ru": "пятьсот",
+"cat": "Числа"
+},
+{
+"id": "w-seiscientos",
+"es": "seiscientos",
+"ru": "шестьсот",
+"cat": "Числа"
+},
+{
+"id": "w-setecientos",
+"es": "setecientos",
+"ru": "семьсот",
+"cat": "Числа"
+},
+{
+"id": "w-ochocientos",
+"es": "ochocientos",
+"ru": "восемьсот",
+"cat": "Числа"
+},
+{
+"id": "w-novecientos",
+"es": "novecientos",
+"ru": "девятьсот",
+"cat": "Числа"
+},
+{
 "id": "w-el-día",
 "es": "el día",
 "ru": "день",
@@ -3162,6 +3210,36 @@
 "id": "w-la-luna-de-miel",
 "es": "la luna de miel",
 "ru": "медовый месяц",
+"cat": "Досуг"
+},
+{
+"id": "w-la-tarta",
+"es": "la tarta",
+"ru": "торт",
+"cat": "Досуг"
+},
+{
+"id": "w-la-navidad",
+"es": "la Navidad",
+"ru": "Рождество",
+"cat": "Досуг"
+},
+{
+"id": "w-el-año-nuevo",
+"es": "el Año Nuevo",
+"ru": "Новый год",
+"cat": "Досуг"
+},
+{
+"id": "w-felicidades",
+"es": "felicidades",
+"ru": "поздравляю",
+"cat": "Досуг"
+},
+{
+"id": "w-la-boda",
+"es": "la boda",
+"ru": "свадьба",
 "cat": "Досуг"
 },
 {
