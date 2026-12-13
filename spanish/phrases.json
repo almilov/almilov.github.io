@@ -199,6 +199,11 @@
 "id": "p-voy-a-visitar-a-mis-familiares",
 "es": "Voy a visitar a mis familiares.",
 "ru": "Я собираюсь навестить родственников."
+},
+{
+"id": "p-puedo-verla",
+"es": "¿Puedo verla?",
+"ru": "Можно мне её посмотреть?"
 }
 ]
 }
