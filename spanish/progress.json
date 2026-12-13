@@ -1,5 +1,1380 @@
 {
  "rule": "выучено = без ошибок в 3 разные недели; ошибка обнуляет серию",
- "items": {},
- "log": []
+ "items": {
+  "w-hola:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-adiós:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-buenos-días:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-buenas-tardes:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-buenas-noches:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-hasta-luego:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-hasta-mañana:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-por-favor:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-gracias:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-muchas-gracias:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-de-nada:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-perdón:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-lo-siento:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-sí:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-no:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-vale:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-claro:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-qué-tal:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-uno:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-cinco:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-once:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-quince:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-veinte:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-treinta:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-cien:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-mil:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-doce:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-ocho:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-cincuenta:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-diez:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-sesenta:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-seis:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-cuatro:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-padre:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-madre:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-hermano:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-hermana:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-hijo:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-hija:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-marido:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-tía:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-los-padres:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-novio:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-familia:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-abuelo:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-abuela:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-cabeza:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-mano:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-pie:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-ojo:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-boca:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-pelo:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-corazón:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-los-pantalones:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-los-zapatos:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-falda:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-camisa:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-sombrero:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-ropa:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-los-pantalones-cortos:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-jersey:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-bolso:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-agua:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-carne:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-pollo:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-arroz:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-fruta:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-verdura:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-naranja:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-azúcar:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-sal:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-sopa:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-ensalada:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-té:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-pasta:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-tomate:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-casa:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-puerta:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-ventana:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-cama:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-silla:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-mesa:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-baño:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-llave:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-lámpara:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-jardín:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-nevera:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-ducha:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-sofá:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-armario:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-cocina:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-dormitorio:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-calle:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-plaza:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-banco:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-tienda:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-parque:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-hospital:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-farmacia:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-supermercado:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-estación:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-barrio:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-quiosco:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-ciudad:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-pueblo:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-museo:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-biblioteca:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-restaurante:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-parada:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-centro-comercial:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-coche:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-tren:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-avión:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-barco:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-bicicleta:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-metro:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-taxi:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-aeropuerto:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-billete:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-moto:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-viaje:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-a-pie:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-pasaporte:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-trabajo:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-oficina:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-jefe:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-ordenador:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-profesor:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-reunión:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-dinero:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-compañero:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-bombero:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-estudiante:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-teléfono:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-horario:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-abogado:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-cine:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-película:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-leer:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-cantar:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-nadar:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-correr:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-playa:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-deporte:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-música:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-los-pasatiempos:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-libro:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-las-vacaciones:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-fiesta:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-concierto:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-jugar:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-hace-calor:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-hace-frío:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-llueve:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-sol:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-invierno:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-primavera:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-el-otoño:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-la-temperatura:es": {
+   "weeks": [
+    "2026-W50"
+   ],
+   "errors": 0,
+   "last": "2026-12-13"
+  },
+  "w-bienvenido:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-regular:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-siete:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-nueve:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-cuarenta:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-catorce:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-tío:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-primo:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-niño:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-espalda:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-pierna:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-brazo:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-nariz:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-oreja:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-dedo:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-cuerpo:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-cara:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-diente:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-camiseta:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-las-zapatillas:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-chaqueta:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-vestido:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-los-calcetines:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-abrigo:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-las-gafas:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-pan:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-manzana:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-plátano:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-zumo:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-patata:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-cebolla:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-suelo:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-techo:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-espejo:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-escalera:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-maleta:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-conductor:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-empresa:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-médico:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-camarero:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-correo:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-bailar:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-viajar:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-partido:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-pasear:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-tiempo:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-viento:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-nube:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-el-verano:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-lluvia:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  },
+  "w-la-nieve:es": {
+   "weeks": [],
+   "errors": 1,
+   "last": "2026-12-13"
+  }
+ },
+ "log": [
+  {
+   "date": "2026-12-13",
+   "ok": 159,
+   "fail": 51
+  }
+ ]
 }

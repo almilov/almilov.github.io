@@ -141,12 +141,12 @@ fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   document.getElementById("vocab").innerHTML=d.vocab.map(g=>`<div class="vg"><b>${esc(g.group)}</b>${esc(g.words)}</div>`).join("");
 }).catch(()=>{document.getElementById("updated").textContent="Не удалось загрузить данные.";});
 Promise.all(["words.json","verbs.json","progress.json"].map(f=>fetch(f,{cache:"no-store"}).then(r=>r.json()))).then(([w,v,p])=>{
-  const st=id=>{const it=p.items[id];return !it?0:it.weeks.length>=3?2:1;};
+  const st=id=>{const it=p.items[id];return !it?0:it.weeks.length>=3?2:it.weeks.length?1:3;};
   const rows=[["Испанский → русский",w.words.map(x=>x.id+":es")],["Русский → испанский",w.words.map(x=>x.id+":ru")],
     ["Глаголы: настоящее",v.verbs.map(x=>x.id+":presente")],["Глаголы: прошедшее (he hecho)",v.verbs.map(x=>x.id+":perfecto")],["Глаголы: будущее (haré)",v.verbs.map(x=>x.id+":futuro")]];
   document.getElementById("a1test").innerHTML=rows.map(([name,ids])=>{
-    const c=[0,0,0];ids.forEach(i=>c[st(i)]++);const n=ids.length,pl=100*c[2]/n,pp=100*c[1]/n;
-    return `<div class="lvl" style="margin-bottom:12px"><div class="lvl-head">${name}<small>выучено ${c[2]} из ${n} · в процессе ${c[1]}</small></div>
+    const c=[0,0,0,0];ids.forEach(i=>c[st(i)]++);const n=ids.length,pl=100*c[2]/n,pp=100*c[1]/n;
+    return `<div class="lvl" style="margin-bottom:12px"><div class="lvl-head">${name}<small>выучено ${c[2]} из ${n} · в процессе ${c[1]} · с ошибкой ${c[3]}</small></div>
       <div class="bar" style="display:flex"><i style="width:${pl}%;border-radius:0"></i><i style="width:${pp}%;background:var(--s1);border-radius:0"></i></div></div>`;
   }).join("");
 }).catch(()=>{document.getElementById("a1test").textContent="Не удалось загрузить тест.";});

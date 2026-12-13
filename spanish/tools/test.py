@@ -95,8 +95,8 @@ def stats():
     out = {}
     for uid, (k, *_) in u.items():
         it = p["items"].get(uid)
-        s = "new" if it is None else "learned" if len(it["weeks"]) >= NEED else "progress"
-        out.setdefault(k, {"new": 0, "progress": 0, "learned": 0})[s] += 1
+        s = "new" if it is None else "learned" if len(it["weeks"]) >= NEED else "progress" if it["weeks"] else "error"
+        out.setdefault(k, {"new": 0, "error": 0, "progress": 0, "learned": 0})[s] += 1
     for k, v in out.items():
         print(k, v)
 

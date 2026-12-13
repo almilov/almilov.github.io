@@ -26,7 +26,7 @@
   .filters button{padding:5px 11px;font-size:14px}
   input{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);font:inherit;background:#fff}
   .dot{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:middle}
-  .s-new{background:var(--new)} .s-progress{background:var(--prog)} .s-learned{background:var(--done)}
+  .s-new{background:var(--new)} .s-progress{background:var(--prog)} .s-learned{background:var(--done)} .s-error{background:#C0583A}
   .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
   .legend span{display:inline-flex;gap:6px;align-items:center}
   table{width:100%;border-collapse:collapse;font-size:15px}
@@ -53,7 +53,7 @@
 
   <div class="card">
     <div class="tabs"><button data-t="words" class="on">Слова</button><button data-t="verbs">Глаголы</button></div>
-    <div class="legend"><span><i class="dot s-new"></i>не проверено</span><span><i class="dot s-progress"></i>в процессе (1–2 недели)</span><span><i class="dot s-learned"></i>выучено (3 недели)</span></div>
+    <div class="legend"><span><i class="dot s-new"></i>не проверено</span><span><i class="dot s-error"></i>ошибка, серия с нуля</span><span><i class="dot s-progress"></i>в процессе (1–2 недели)</span><span><i class="dot s-learned"></i>выучено (3 недели)</span></div>
     <div class="filters" id="filters"></div>
     <input id="q" placeholder="Поиск по-испански или по-русски">
   </div>
@@ -64,9 +64,9 @@
 <script>
 const NEED=3, esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 let W,V,P,tab="words",flt="all";
-const st=id=>{const it=P.items[id];return !it?"new":it.weeks.length>=NEED?"learned":"progress";};
+const st=id=>{const it=P.items[id];return !it?"new":it.weeks.length>=NEED?"learned":it.weeks.length?"progress":"error";};
 const cell=id=>{const it=P.items[id],s=st(id);return `<i class="dot s-${s}" title="${s}"></i>${it&&s!=="learned"?` <span class="wk">${it.weeks.length}/${NEED}</span>`:""}`;};
-const FL={all:"Все",new:"Не проверено",progress:"В процессе",learned:"Выучено"};
+const FL={all:"Все",new:"Не проверено",error:"Ошибки",progress:"В процессе",learned:"Выучено"};
 function match(sts){return flt==="all"||sts.includes(flt);}
 function render(){
   document.getElementById("filters").innerHTML=Object.entries(FL).map(([k,v])=>`<button data-f="${k}" class="${k===flt?"on":""}">${v}</button>`).join("");
