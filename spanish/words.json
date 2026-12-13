@@ -1047,6 +1047,24 @@
 "cat": "Семья и люди"
 },
 {
+"id": "w-los-familiares",
+"es": "los familiares",
+"ru": "родственники",
+"cat": "Семья и люди"
+},
+{
+"id": "w-la-relación",
+"es": "la relación",
+"ru": "отношения",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-amor",
+"es": "el amor",
+"ru": "любовь",
+"cat": "Семья и люди"
+},
+{
 "id": "w-el-cuerpo",
 "es": "el cuerpo",
 "ru": "тело",
@@ -2997,6 +3015,84 @@
 "cat": "Досуг"
 },
 {
+"id": "w-la-pantalla",
+"es": "la pantalla",
+"ru": "экран",
+"cat": "Досуг"
+},
+{
+"id": "w-la-taquilla",
+"es": "la taquilla",
+"ru": "касса",
+"cat": "Досуг"
+},
+{
+"id": "w-la-actriz",
+"es": "la actriz",
+"ru": "актриса",
+"cat": "Досуг"
+},
+{
+"id": "w-el-director",
+"es": "el director",
+"ru": "режиссёр",
+"cat": "Досуг"
+},
+{
+"id": "w-el-acomodador",
+"es": "el acomodador",
+"ru": "билетёр",
+"cat": "Досуг"
+},
+{
+"id": "w-la-cartelera",
+"es": "la cartelera",
+"ru": "афиша",
+"cat": "Досуг"
+},
+{
+"id": "w-el-género",
+"es": "el género",
+"ru": "жанр",
+"cat": "Досуг"
+},
+{
+"id": "w-el-protagonista",
+"es": "el protagonista",
+"ru": "главный герой",
+"cat": "Досуг"
+},
+{
+"id": "w-el-personaje",
+"es": "el personaje",
+"ru": "персонаж",
+"cat": "Досуг"
+},
+{
+"id": "w-el-tráiler",
+"es": "el tráiler",
+"ru": "трейлер",
+"cat": "Досуг"
+},
+{
+"id": "w-el-footing",
+"es": "el footing",
+"ru": "пробежка",
+"cat": "Досуг"
+},
+{
+"id": "w-jugar-a-los-bolos",
+"es": "jugar a los bolos",
+"ru": "играть в боулинг",
+"cat": "Досуг"
+},
+{
+"id": "w-la-luna-de-miel",
+"es": "la luna de miel",
+"ru": "медовый месяц",
+"cat": "Досуг"
+},
+{
 "id": "w-el-tiempo",
 "es": "el tiempo",
 "ru": "погода; время",
@@ -3867,6 +3963,60 @@
 "cat": "Наречия, предлоги, связки"
 },
 {
+"id": "w-hace-poco",
+"es": "hace poco",
+"ru": "недавно",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-todavía-no",
+"es": "todavía no",
+"ru": "ещё не",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-alguna-vez",
+"es": "alguna vez",
+"ru": "когда-нибудь",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-puede-ser",
+"es": "puede ser",
+"ru": "может быть",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-tal-vez",
+"es": "tal vez",
+"ru": "возможно",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-en-el-medio",
+"es": "en el medio",
+"ru": "посередине",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-demasiado",
+"es": "demasiado",
+"ru": "слишком",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-normalmente",
+"es": "normalmente",
+"ru": "обычно",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-se-trata-de",
+"es": "se trata de",
+"ru": "речь идёт о",
+"cat": "Наречия, предлоги, связки"
+},
+{
 "id": "w-ser",
 "es": "ser",
 "ru": "быть (постоянное)",
@@ -4494,6 +4644,90 @@
 "id": "w-sacar",
 "es": "sacar",
 "ru": "доставать; получать (права)",
+"cat": "Глаголы"
+},
+{
+"id": "w-lavar",
+"es": "lavar",
+"ru": "мыть",
+"cat": "Глаголы"
+},
+{
+"id": "w-gastar",
+"es": "gastar",
+"ru": "тратить",
+"cat": "Глаголы"
+},
+{
+"id": "w-ahorrar",
+"es": "ahorrar",
+"ru": "копить, экономить",
+"cat": "Глаголы"
+},
+{
+"id": "w-montar",
+"es": "montar",
+"ru": "ездить верхом; собирать",
+"cat": "Глаголы"
+},
+{
+"id": "w-celebrar",
+"es": "celebrar",
+"ru": "праздновать",
+"cat": "Глаголы"
+},
+{
+"id": "w-mandar",
+"es": "mandar",
+"ru": "отправлять",
+"cat": "Глаголы"
+},
+{
+"id": "w-enviar",
+"es": "enviar",
+"ru": "отправлять",
+"cat": "Глаголы"
+},
+{
+"id": "w-construir",
+"es": "construir",
+"ru": "строить",
+"cat": "Глаголы"
+},
+{
+"id": "w-crecer",
+"es": "crecer",
+"ru": "расти",
+"cat": "Глаголы"
+},
+{
+"id": "w-incluir",
+"es": "incluir",
+"ru": "включать",
+"cat": "Глаголы"
+},
+{
+"id": "w-intentar",
+"es": "intentar",
+"ru": "пытаться",
+"cat": "Глаголы"
+},
+{
+"id": "w-actuar",
+"es": "actuar",
+"ru": "играть (роль)",
+"cat": "Глаголы"
+},
+{
+"id": "w-besarse",
+"es": "besarse",
+"ru": "целоваться",
+"cat": "Глаголы"
+},
+{
+"id": "w-dirigir",
+"es": "dirigir",
+"ru": "руководить, снимать (фильм)",
 "cat": "Глаголы"
 }
 ]

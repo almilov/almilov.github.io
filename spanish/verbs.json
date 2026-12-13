@@ -3060,6 +3060,412 @@
 "sacaréis",
 "sacarán"
 ]
+},
+{
+"id": "v-lavar",
+"inf": "lavar",
+"ru": "мыть",
+"presente": [
+"lavo",
+"lavas",
+"lava",
+"lavamos",
+"laváis",
+"lavan"
+],
+"perfecto": [
+"he lavado",
+"has lavado",
+"ha lavado",
+"hemos lavado",
+"habéis lavado",
+"han lavado"
+],
+"futuro": [
+"lavaré",
+"lavarás",
+"lavará",
+"lavaremos",
+"lavaréis",
+"lavarán"
+]
+},
+{
+"id": "v-gastar",
+"inf": "gastar",
+"ru": "тратить",
+"presente": [
+"gasto",
+"gastas",
+"gasta",
+"gastamos",
+"gastáis",
+"gastan"
+],
+"perfecto": [
+"he gastado",
+"has gastado",
+"ha gastado",
+"hemos gastado",
+"habéis gastado",
+"han gastado"
+],
+"futuro": [
+"gastaré",
+"gastarás",
+"gastará",
+"gastaremos",
+"gastaréis",
+"gastarán"
+]
+},
+{
+"id": "v-ahorrar",
+"inf": "ahorrar",
+"ru": "копить, экономить",
+"presente": [
+"ahorro",
+"ahorras",
+"ahorra",
+"ahorramos",
+"ahorráis",
+"ahorran"
+],
+"perfecto": [
+"he ahorrado",
+"has ahorrado",
+"ha ahorrado",
+"hemos ahorrado",
+"habéis ahorrado",
+"han ahorrado"
+],
+"futuro": [
+"ahorraré",
+"ahorrarás",
+"ahorrará",
+"ahorraremos",
+"ahorraréis",
+"ahorrarán"
+]
+},
+{
+"id": "v-montar",
+"inf": "montar",
+"ru": "ездить верхом; собирать",
+"presente": [
+"monto",
+"montas",
+"monta",
+"montamos",
+"montáis",
+"montan"
+],
+"perfecto": [
+"he montado",
+"has montado",
+"ha montado",
+"hemos montado",
+"habéis montado",
+"han montado"
+],
+"futuro": [
+"montaré",
+"montarás",
+"montará",
+"montaremos",
+"montaréis",
+"montarán"
+]
+},
+{
+"id": "v-celebrar",
+"inf": "celebrar",
+"ru": "праздновать",
+"presente": [
+"celebro",
+"celebras",
+"celebra",
+"celebramos",
+"celebráis",
+"celebran"
+],
+"perfecto": [
+"he celebrado",
+"has celebrado",
+"ha celebrado",
+"hemos celebrado",
+"habéis celebrado",
+"han celebrado"
+],
+"futuro": [
+"celebraré",
+"celebrarás",
+"celebrará",
+"celebraremos",
+"celebraréis",
+"celebrarán"
+]
+},
+{
+"id": "v-mandar",
+"inf": "mandar",
+"ru": "отправлять",
+"presente": [
+"mando",
+"mandas",
+"manda",
+"mandamos",
+"mandáis",
+"mandan"
+],
+"perfecto": [
+"he mandado",
+"has mandado",
+"ha mandado",
+"hemos mandado",
+"habéis mandado",
+"han mandado"
+],
+"futuro": [
+"mandaré",
+"mandarás",
+"mandará",
+"mandaremos",
+"mandaréis",
+"mandarán"
+]
+},
+{
+"id": "v-enviar",
+"inf": "enviar",
+"ru": "отправлять",
+"presente": [
+"envío",
+"envías",
+"envía",
+"enviamos",
+"enviáis",
+"envían"
+],
+"perfecto": [
+"he enviado",
+"has enviado",
+"ha enviado",
+"hemos enviado",
+"habéis enviado",
+"han enviado"
+],
+"futuro": [
+"enviaré",
+"enviarás",
+"enviará",
+"enviaremos",
+"enviaréis",
+"enviarán"
+]
+},
+{
+"id": "v-construir",
+"inf": "construir",
+"ru": "строить",
+"presente": [
+"construyo",
+"construyes",
+"construye",
+"construimos",
+"construís",
+"construyen"
+],
+"perfecto": [
+"he construido",
+"has construido",
+"ha construido",
+"hemos construido",
+"habéis construido",
+"han construido"
+],
+"futuro": [
+"construiré",
+"construirás",
+"construirá",
+"construiremos",
+"construiréis",
+"construirán"
+]
+},
+{
+"id": "v-crecer",
+"inf": "crecer",
+"ru": "расти",
+"presente": [
+"crezco",
+"creces",
+"crece",
+"crecemos",
+"crecéis",
+"crecen"
+],
+"perfecto": [
+"he crecido",
+"has crecido",
+"ha crecido",
+"hemos crecido",
+"habéis crecido",
+"han crecido"
+],
+"futuro": [
+"creceré",
+"crecerás",
+"crecerá",
+"creceremos",
+"creceréis",
+"crecerán"
+]
+},
+{
+"id": "v-incluir",
+"inf": "incluir",
+"ru": "включать",
+"presente": [
+"incluyo",
+"incluyes",
+"incluye",
+"incluimos",
+"incluís",
+"incluyen"
+],
+"perfecto": [
+"he incluido",
+"has incluido",
+"ha incluido",
+"hemos incluido",
+"habéis incluido",
+"han incluido"
+],
+"futuro": [
+"incluiré",
+"incluirás",
+"incluirá",
+"incluiremos",
+"incluiréis",
+"incluirán"
+]
+},
+{
+"id": "v-intentar",
+"inf": "intentar",
+"ru": "пытаться",
+"presente": [
+"intento",
+"intentas",
+"intenta",
+"intentamos",
+"intentáis",
+"intentan"
+],
+"perfecto": [
+"he intentado",
+"has intentado",
+"ha intentado",
+"hemos intentado",
+"habéis intentado",
+"han intentado"
+],
+"futuro": [
+"intentaré",
+"intentarás",
+"intentará",
+"intentaremos",
+"intentaréis",
+"intentarán"
+]
+},
+{
+"id": "v-actuar",
+"inf": "actuar",
+"ru": "играть (роль)",
+"presente": [
+"actúo",
+"actúas",
+"actúa",
+"actuamos",
+"actuáis",
+"actúan"
+],
+"perfecto": [
+"he actuado",
+"has actuado",
+"ha actuado",
+"hemos actuado",
+"habéis actuado",
+"han actuado"
+],
+"futuro": [
+"actuaré",
+"actuarás",
+"actuará",
+"actuaremos",
+"actuaréis",
+"actuarán"
+]
+},
+{
+"id": "v-besarse",
+"inf": "besarse",
+"ru": "целоваться",
+"presente": [
+"me beso",
+"te besas",
+"se besa",
+"nos besamos",
+"os besáis",
+"se besan"
+],
+"perfecto": [
+"me he besado",
+"te has besado",
+"se ha besado",
+"nos hemos besado",
+"os habéis besado",
+"se han besado"
+],
+"futuro": [
+"me besaré",
+"te besarás",
+"se besará",
+"nos besaremos",
+"os besaréis",
+"se besarán"
+]
+},
+{
+"id": "v-dirigir",
+"inf": "dirigir",
+"ru": "руководить, снимать (фильм)",
+"presente": [
+"dirijo",
+"diriges",
+"dirige",
+"dirigimos",
+"dirigís",
+"dirigen"
+],
+"perfecto": [
+"he dirigido",
+"has dirigido",
+"ha dirigido",
+"hemos dirigido",
+"habéis dirigido",
+"han dirigido"
+],
+"futuro": [
+"dirigiré",
+"dirigirás",
+"dirigirá",
+"dirigiremos",
+"dirigiréis",
+"dirigirán"
+]
 }
 ]
 }

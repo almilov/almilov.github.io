@@ -37,12 +37,16 @@ PRES_FULL = {
     "elegir": "elijo eliges elige elegimos elegís eligen",
     "seguir": "sigo sigues sigue seguimos seguís siguen",
     "oler": "huelo hueles huele olemos oléis huelen",
+    "actuar": "actúo actúas actúa actuamos actuáis actúan",
+    "enviar": "envío envías envía enviamos enviáis envían",
+    "construir": "construyo construyes construye construimos construís construyen",
+    "incluir": "incluyo incluyes incluye incluimos incluís incluyen",
 }
 # Неправильная форма «yo» (остальные лица по правилу или со сменой корня)
 YO = {
     "hacer": "hago", "poner": "pongo", "salir": "salgo", "traer": "traigo",
     "conocer": "conozco", "conducir": "conduzco", "nacer": "nazco",
-    "crecer": "crezco",
+    "crecer": "crezco", "dirigir": "dirijo",
 }
 # Смена корня (не действует для nosotros и vosotros)
 STEM = {

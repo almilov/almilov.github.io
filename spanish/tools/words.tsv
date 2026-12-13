@@ -176,6 +176,9 @@ el compañero	коллега, товарищ
 la esposa	супруга, жена
 el nieto	внук
 el sobrino	племянник
+los familiares	родственники
+la relación	отношения
+el amor	любовь
 # Тело и здоровье
 el cuerpo	тело
 la cabeza	голова
@@ -511,6 +514,19 @@ el documental	документальный фильм
 la comedia	комедия
 ir de compras	ходить по магазинам
 navegar por internet	сидеть в интернете
+la pantalla	экран
+la taquilla	касса
+la actriz	актриса
+el director	режиссёр
+el acomodador	билетёр
+la cartelera	афиша
+el género	жанр
+el protagonista	главный герой
+el personaje	персонаж
+el tráiler	трейлер
+el footing	пробежка
+jugar a los bolos	играть в боулинг
+la luna de miel	медовый месяц
 # Природа и погода
 el tiempo	погода; время
 el sol	солнце
@@ -659,6 +675,15 @@ hay	есть, имеется
 al mismo tiempo	одновременно
 a ninguna parte	никуда
 chulo	классный, крутой
+hace poco	недавно
+todavía no	ещё не
+alguna vez	когда-нибудь
+puede ser	может быть
+tal vez	возможно
+en el medio	посередине
+demasiado	слишком
+normalmente	обычно
+se trata de	речь идёт о
 # Глаголы
 ser	быть (постоянное)
 estar	быть, находиться
@@ -765,3 +790,17 @@ dibujar	рисовать
 cambiarse	переодеваться
 secarse	вытираться
 sacar	доставать; получать (права)
+lavar	мыть
+gastar	тратить
+ahorrar	копить, экономить
+montar	ездить верхом; собирать
+celebrar	праздновать
+mandar	отправлять
+enviar	отправлять
+construir	строить
+crecer	расти
+incluir	включать
+intentar	пытаться
+actuar	играть (роль)
+besarse	целоваться
+dirigir	руководить, снимать (фильм)

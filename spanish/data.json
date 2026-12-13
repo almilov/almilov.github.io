@@ -62,7 +62,7 @@
       "name": "Отрицание: nadie, nunca, ninguna parte",
       "example": "No conozco a nadie. Nunca bebo café.",
       "status": 2,
-      "note": "nadie + 3-е лицо: nadie sabe"
+      "note": "No he comido nada: nada / nadie / nunca после глагола требуют no впереди"
     },
     {
       "level": "A1",
@@ -90,7 +90,7 @@
       "name": "Pretérito perfecto",
       "example": "he trabajado, has comido, ha muerto",
       "status": 1,
-      "note": "Тема урока 11.12; 10 неправильных причастий"
+      "note": "С возвратными: me he levantado, se ha duchado. Маркеры hace poco, todavía no, alguna vez"
     },
     {
       "level": "A2",
@@ -312,6 +312,11 @@
     }
   ],
   "sessions": [
+    {
+      "date": "2026-12-13",
+      "type": "Урок + Claude",
+      "summary": "Урок: кино (pantalla, taquilla, director, cartelera, género, se trata de), pretérito perfecto с возвратными (se ha levantado, se ha duchado), двойное отрицание (no he comido nada). Голосовой тест исп.→рус. продолжен: прилагательные, связки, 100 глаголов. Домашка к среде: упражнение 2 и рассказ о любимом фильме на 10 предложений."
+    },
     {
       "date": "2026-12-13",
       "type": "Тест + Claude",
