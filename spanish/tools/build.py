@@ -37,6 +37,8 @@ PRES_FULL = {
     "elegir": "elijo eliges elige elegimos elegís eligen",
     "seguir": "sigo sigues sigue seguimos seguís siguen",
     "oler": "huelo hueles huele olemos oléis huelen",
+    "reír": "río ríes ríe reímos reís ríen",
+    "sonreír": "sonrío sonríes sonríe sonreímos sonreís sonríen",
     "actuar": "actúo actúas actúa actuamos actuáis actúan",
     "enviar": "envío envías envía enviamos enviáis envían",
     "construir": "construyo construyes construye construimos construís construyen",
@@ -51,18 +53,18 @@ YO = {
 # Смена корня (не действует для nosotros и vosotros)
 STEM = {
     "o>ue": ["poder", "volver", "dormir", "costar", "encontrar", "recordar",
-             "acostar", "morir", "mostrar", "doler"],
+             "acostar", "morir", "mostrar", "doler", "soñar"],
     "e>ie": ["querer", "empezar", "cerrar", "pensar", "entender", "preferir",
              "despertar", "sentar", "sentir", "perder"],
     "e>i": ["pedir", "repetir", "vestir"],
 }
 FUT_STEM = {"tener": "tendr", "venir": "vendr", "poner": "pondr", "salir": "saldr",
             "poder": "podr", "saber": "sabr", "querer": "querr", "hacer": "har",
-            "decir": "dir", "oír": "oir"}
+            "decir": "dir", "oír": "oir", "reír": "reir", "sonreír": "sonreir"}
 PART = {"hacer": "hecho", "decir": "dicho", "ver": "visto", "escribir": "escrito",
         "poner": "puesto", "volver": "vuelto", "abrir": "abierto", "morir": "muerto",
         "romper": "roto", "leer": "leído", "oír": "oído", "traer": "traído",
-        "creer": "creído"}
+        "creer": "creído", "reír": "reído", "sonreír": "sonreído"}
 GUSTAR = {"gustar": ("gusta", "gustado", "gustará"),
           "encantar": ("encanta", "encantado", "encantará"),
           "doler": ("duele", "dolido", "dolerá")}

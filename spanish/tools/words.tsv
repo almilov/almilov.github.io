@@ -24,6 +24,9 @@ regular	так себе
 encantado	очень приятно
 ¡buen provecho!	приятного аппетита
 ¡salud!	будьте здоровы; за здоровье
+de acuerdo	согласен, договорились
+por supuesto	конечно
+ojalá	дай бог, надеюсь
 # Местоимения и вопросы
 yo	я
 tú	ты
@@ -380,6 +383,7 @@ el vídeo	видео
 el portátil	ноутбук
 la tableta	планшет
 el teclado	клавиатура
+la luz	свет
 # Город и места
 la ciudad	город
 el pueblo	деревня, посёлок
@@ -455,6 +459,11 @@ cerca	близко
 lejos	далеко
 el camión	грузовик
 la carretera	шоссе
+la reserva	бронь
+el vuelo	рейс, полёт
+la frontera	граница
+el equipaje	багаж
+el extranjero	иностранец; за границей (en el extranjero)
 # Работа и учёба
 el trabajo	работа
 la empresa	компания, фирма
@@ -515,6 +524,10 @@ el actor	актёр
 el cantante	певец
 el escritor	писатель
 el programador	программист
+el dependiente	продавец (в магазине)
+el taxista	таксист
+el jubilado	пенсионер
+el peluquero	парикмахер
 # Досуг
 el deporte	спорт
 el fútbol	футбол
@@ -562,6 +575,16 @@ la Navidad	Рождество
 el Año Nuevo	Новый год
 felicidades	поздравляю
 la boda	свадьба
+la exposición	выставка
+el cuadro	картина
+la entrada	вход; билет (в кино, театр)
+los subtítulos	субтитры
+las palomitas	попкорн
+el argumento	сюжет
+el guion	сценарий
+doblado	дублированный
+agotado	распроданный; очень уставший
+la versión original	оригинальная версия
 # Природа и погода
 el tiempo	погода; время
 el sol	солнце
@@ -862,3 +885,15 @@ actuar	играть (роль)
 besarse	целоваться
 dirigir	руководить, снимать (фильм)
 descargar	скачивать
+reír	смеяться
+llorar	плакать
+gritar	кричать
+sonreír	улыбаться
+besar	целовать
+abrazar	обнимать
+odiar	ненавидеть
+amar	любить
+soñar	мечтать; видеть сны
+preocuparse	волноваться
+enamorarse	влюбляться
+faltar	не хватать; оставаться (faltan 5 minutos: осталось 5 минут)

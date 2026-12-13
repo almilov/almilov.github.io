@@ -3495,6 +3495,354 @@
 "descargaréis",
 "descargarán"
 ]
+},
+{
+"id": "v-reír",
+"inf": "reír",
+"ru": "смеяться",
+"presente": [
+"río",
+"ríes",
+"ríe",
+"reímos",
+"reís",
+"ríen"
+],
+"perfecto": [
+"he reído",
+"has reído",
+"ha reído",
+"hemos reído",
+"habéis reído",
+"han reído"
+],
+"futuro": [
+"reiré",
+"reirás",
+"reirá",
+"reiremos",
+"reiréis",
+"reirán"
+]
+},
+{
+"id": "v-llorar",
+"inf": "llorar",
+"ru": "плакать",
+"presente": [
+"lloro",
+"lloras",
+"llora",
+"lloramos",
+"lloráis",
+"lloran"
+],
+"perfecto": [
+"he llorado",
+"has llorado",
+"ha llorado",
+"hemos llorado",
+"habéis llorado",
+"han llorado"
+],
+"futuro": [
+"lloraré",
+"llorarás",
+"llorará",
+"lloraremos",
+"lloraréis",
+"llorarán"
+]
+},
+{
+"id": "v-gritar",
+"inf": "gritar",
+"ru": "кричать",
+"presente": [
+"grito",
+"gritas",
+"grita",
+"gritamos",
+"gritáis",
+"gritan"
+],
+"perfecto": [
+"he gritado",
+"has gritado",
+"ha gritado",
+"hemos gritado",
+"habéis gritado",
+"han gritado"
+],
+"futuro": [
+"gritaré",
+"gritarás",
+"gritará",
+"gritaremos",
+"gritaréis",
+"gritarán"
+]
+},
+{
+"id": "v-sonreír",
+"inf": "sonreír",
+"ru": "улыбаться",
+"presente": [
+"sonrío",
+"sonríes",
+"sonríe",
+"sonreímos",
+"sonreís",
+"sonríen"
+],
+"perfecto": [
+"he sonreído",
+"has sonreído",
+"ha sonreído",
+"hemos sonreído",
+"habéis sonreído",
+"han sonreído"
+],
+"futuro": [
+"sonreiré",
+"sonreirás",
+"sonreirá",
+"sonreiremos",
+"sonreiréis",
+"sonreirán"
+]
+},
+{
+"id": "v-besar",
+"inf": "besar",
+"ru": "целовать",
+"presente": [
+"beso",
+"besas",
+"besa",
+"besamos",
+"besáis",
+"besan"
+],
+"perfecto": [
+"he besado",
+"has besado",
+"ha besado",
+"hemos besado",
+"habéis besado",
+"han besado"
+],
+"futuro": [
+"besaré",
+"besarás",
+"besará",
+"besaremos",
+"besaréis",
+"besarán"
+]
+},
+{
+"id": "v-abrazar",
+"inf": "abrazar",
+"ru": "обнимать",
+"presente": [
+"abrazo",
+"abrazas",
+"abraza",
+"abrazamos",
+"abrazáis",
+"abrazan"
+],
+"perfecto": [
+"he abrazado",
+"has abrazado",
+"ha abrazado",
+"hemos abrazado",
+"habéis abrazado",
+"han abrazado"
+],
+"futuro": [
+"abrazaré",
+"abrazarás",
+"abrazará",
+"abrazaremos",
+"abrazaréis",
+"abrazarán"
+]
+},
+{
+"id": "v-odiar",
+"inf": "odiar",
+"ru": "ненавидеть",
+"presente": [
+"odio",
+"odias",
+"odia",
+"odiamos",
+"odiáis",
+"odian"
+],
+"perfecto": [
+"he odiado",
+"has odiado",
+"ha odiado",
+"hemos odiado",
+"habéis odiado",
+"han odiado"
+],
+"futuro": [
+"odiaré",
+"odiarás",
+"odiará",
+"odiaremos",
+"odiaréis",
+"odiarán"
+]
+},
+{
+"id": "v-amar",
+"inf": "amar",
+"ru": "любить",
+"presente": [
+"amo",
+"amas",
+"ama",
+"amamos",
+"amáis",
+"aman"
+],
+"perfecto": [
+"he amado",
+"has amado",
+"ha amado",
+"hemos amado",
+"habéis amado",
+"han amado"
+],
+"futuro": [
+"amaré",
+"amarás",
+"amará",
+"amaremos",
+"amaréis",
+"amarán"
+]
+},
+{
+"id": "v-soñar",
+"inf": "soñar",
+"ru": "мечтать; видеть сны",
+"presente": [
+"sueño",
+"sueñas",
+"sueña",
+"soñamos",
+"soñáis",
+"sueñan"
+],
+"perfecto": [
+"he soñado",
+"has soñado",
+"ha soñado",
+"hemos soñado",
+"habéis soñado",
+"han soñado"
+],
+"futuro": [
+"soñaré",
+"soñarás",
+"soñará",
+"soñaremos",
+"soñaréis",
+"soñarán"
+]
+},
+{
+"id": "v-preocuparse",
+"inf": "preocuparse",
+"ru": "волноваться",
+"presente": [
+"me preocupo",
+"te preocupas",
+"se preocupa",
+"nos preocupamos",
+"os preocupáis",
+"se preocupan"
+],
+"perfecto": [
+"me he preocupado",
+"te has preocupado",
+"se ha preocupado",
+"nos hemos preocupado",
+"os habéis preocupado",
+"se han preocupado"
+],
+"futuro": [
+"me preocuparé",
+"te preocuparás",
+"se preocupará",
+"nos preocuparemos",
+"os preocuparéis",
+"se preocuparán"
+]
+},
+{
+"id": "v-enamorarse",
+"inf": "enamorarse",
+"ru": "влюбляться",
+"presente": [
+"me enamoro",
+"te enamoras",
+"se enamora",
+"nos enamoramos",
+"os enamoráis",
+"se enamoran"
+],
+"perfecto": [
+"me he enamorado",
+"te has enamorado",
+"se ha enamorado",
+"nos hemos enamorado",
+"os habéis enamorado",
+"se han enamorado"
+],
+"futuro": [
+"me enamoraré",
+"te enamorarás",
+"se enamorará",
+"nos enamoraremos",
+"os enamoraréis",
+"se enamorarán"
+]
+},
+{
+"id": "v-faltar",
+"inf": "faltar",
+"ru": "не хватать; оставаться (faltan 5 minutos: осталось 5 минут)",
+"presente": [
+"falto",
+"faltas",
+"falta",
+"faltamos",
+"faltáis",
+"faltan"
+],
+"perfecto": [
+"he faltado",
+"has faltado",
+"ha faltado",
+"hemos faltado",
+"habéis faltado",
+"han faltado"
+],
+"futuro": [
+"faltaré",
+"faltarás",
+"faltará",
+"faltaremos",
+"faltaréis",
+"faltarán"
+]
 }
 ]
 }

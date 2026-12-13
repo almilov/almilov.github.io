@@ -159,6 +159,24 @@
 "cat": "Приветствия и выражения"
 },
 {
+"id": "w-de-acuerdo",
+"es": "de acuerdo",
+"ru": "согласен, договорились",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-por-supuesto",
+"es": "por supuesto",
+"ru": "конечно",
+"cat": "Приветствия и выражения"
+},
+{
+"id": "w-ojalá",
+"es": "ojalá",
+"ru": "дай бог, надеюсь",
+"cat": "Приветствия и выражения"
+},
+{
 "id": "w-yo",
 "es": "yo",
 "ru": "я",
@@ -2241,6 +2259,12 @@
 "cat": "Дом"
 },
 {
+"id": "w-la-luz",
+"es": "la luz",
+"ru": "свет",
+"cat": "Дом"
+},
+{
 "id": "w-la-ciudad",
 "es": "la ciudad",
 "ru": "город",
@@ -2679,6 +2703,36 @@
 "cat": "Транспорт и поездки"
 },
 {
+"id": "w-la-reserva",
+"es": "la reserva",
+"ru": "бронь",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-vuelo",
+"es": "el vuelo",
+"ru": "рейс, полёт",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-la-frontera",
+"es": "la frontera",
+"ru": "граница",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-equipaje",
+"es": "el equipaje",
+"ru": "багаж",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-extranjero",
+"es": "el extranjero",
+"ru": "иностранец; за границей (en el extranjero)",
+"cat": "Транспорт и поездки"
+},
+{
 "id": "w-el-trabajo",
 "es": "el trabajo",
 "ru": "работа",
@@ -3027,6 +3081,30 @@
 "cat": "Профессии"
 },
 {
+"id": "w-el-dependiente",
+"es": "el dependiente",
+"ru": "продавец (в магазине)",
+"cat": "Профессии"
+},
+{
+"id": "w-el-taxista",
+"es": "el taxista",
+"ru": "таксист",
+"cat": "Профессии"
+},
+{
+"id": "w-el-jubilado",
+"es": "el jubilado",
+"ru": "пенсионер",
+"cat": "Профессии"
+},
+{
+"id": "w-el-peluquero",
+"es": "el peluquero",
+"ru": "парикмахер",
+"cat": "Профессии"
+},
+{
 "id": "w-el-deporte",
 "es": "el deporte",
 "ru": "спорт",
@@ -3300,6 +3378,66 @@
 "id": "w-la-boda",
 "es": "la boda",
 "ru": "свадьба",
+"cat": "Досуг"
+},
+{
+"id": "w-la-exposición",
+"es": "la exposición",
+"ru": "выставка",
+"cat": "Досуг"
+},
+{
+"id": "w-el-cuadro",
+"es": "el cuadro",
+"ru": "картина",
+"cat": "Досуг"
+},
+{
+"id": "w-la-entrada",
+"es": "la entrada",
+"ru": "вход; билет (в кино, театр)",
+"cat": "Досуг"
+},
+{
+"id": "w-los-subtítulos",
+"es": "los subtítulos",
+"ru": "субтитры",
+"cat": "Досуг"
+},
+{
+"id": "w-las-palomitas",
+"es": "las palomitas",
+"ru": "попкорн",
+"cat": "Досуг"
+},
+{
+"id": "w-el-argumento",
+"es": "el argumento",
+"ru": "сюжет",
+"cat": "Досуг"
+},
+{
+"id": "w-el-guion",
+"es": "el guion",
+"ru": "сценарий",
+"cat": "Досуг"
+},
+{
+"id": "w-doblado",
+"es": "doblado",
+"ru": "дублированный",
+"cat": "Досуг"
+},
+{
+"id": "w-agotado",
+"es": "agotado",
+"ru": "распроданный; очень уставший",
+"cat": "Досуг"
+},
+{
+"id": "w-la-versión-original",
+"es": "la versión original",
+"ru": "оригинальная версия",
 "cat": "Досуг"
 },
 {
@@ -5076,6 +5214,78 @@
 "id": "w-descargar",
 "es": "descargar",
 "ru": "скачивать",
+"cat": "Глаголы"
+},
+{
+"id": "w-reír",
+"es": "reír",
+"ru": "смеяться",
+"cat": "Глаголы"
+},
+{
+"id": "w-llorar",
+"es": "llorar",
+"ru": "плакать",
+"cat": "Глаголы"
+},
+{
+"id": "w-gritar",
+"es": "gritar",
+"ru": "кричать",
+"cat": "Глаголы"
+},
+{
+"id": "w-sonreír",
+"es": "sonreír",
+"ru": "улыбаться",
+"cat": "Глаголы"
+},
+{
+"id": "w-besar",
+"es": "besar",
+"ru": "целовать",
+"cat": "Глаголы"
+},
+{
+"id": "w-abrazar",
+"es": "abrazar",
+"ru": "обнимать",
+"cat": "Глаголы"
+},
+{
+"id": "w-odiar",
+"es": "odiar",
+"ru": "ненавидеть",
+"cat": "Глаголы"
+},
+{
+"id": "w-amar",
+"es": "amar",
+"ru": "любить",
+"cat": "Глаголы"
+},
+{
+"id": "w-soñar",
+"es": "soñar",
+"ru": "мечтать; видеть сны",
+"cat": "Глаголы"
+},
+{
+"id": "w-preocuparse",
+"es": "preocuparse",
+"ru": "волноваться",
+"cat": "Глаголы"
+},
+{
+"id": "w-enamorarse",
+"es": "enamorarse",
+"ru": "влюбляться",
+"cat": "Глаголы"
+},
+{
+"id": "w-faltar",
+"es": "faltar",
+"ru": "не хватать; оставаться (faltan 5 minutos: осталось 5 минут)",
 "cat": "Глаголы"
 }
 ]
