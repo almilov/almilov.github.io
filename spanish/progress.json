@@ -5851,6 +5851,314 @@
    },
    "checks": [],
    "base": null
+  },
+  "w-incómodo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-necesario": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-favorito": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-cuadrado": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-y": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-o": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-al-final": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-por-ejemplo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-entre": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-sobre": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-al-lado-de": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-cerca-de": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-lejos-de": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-a-la-derecha": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-a-la-izquierda": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-en-el-medio": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-a": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-gustar": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-preparar": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-oveja": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-burro": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-si": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-enfrente-de": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-hay": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-al-mismo-tiempo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-a-ninguna-parte": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-chulo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-hace-poco": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-todavía-no": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-alguna-vez": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-puede-ser": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-tal-vez": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-normalmente": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-se-trata-de": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-llamarse": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-lavarse": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-encantar": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-elegir": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-cambiarse": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-secarse": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-intentar": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-actuar": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-besarse": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-dirigir": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
   }
  },
  "verbs": {},
@@ -5914,6 +6222,12 @@
    "kind": "place-es",
    "ok": 48,
    "fail": 18
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "place-es",
+   "ok": 19,
+   "fail": 25
   }
  ],
  "rules": {
