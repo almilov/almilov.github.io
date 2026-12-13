@@ -2235,6 +2235,12 @@
 "cat": "Дом"
 },
 {
+"id": "w-el-teclado",
+"es": "el teclado",
+"ru": "клавиатура",
+"cat": "Дом"
+},
+{
 "id": "w-la-ciudad",
 "es": "la ciudad",
 "ru": "город",
