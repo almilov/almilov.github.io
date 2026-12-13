@@ -64,10 +64,10 @@
 <script>
 const NEED=3, esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 let W,V,P,tab="words",flt="all";
-const ws=id=>{const it=P.words[id];if(!it)return"new";if(it.base)return"learned";const p=it.place||{};return("es"in p&&"ru"in p)?"progress":"placing";};
+const ws=id=>{const it=P.words[id];if(!it)return"new";if(it.base)return"learned";const p=it.place||{};return("es"in p&&"ru"in p&&"wr"in p)?"progress":"placing";};
 const vs=id=>{const it=P.verbs[id];return !it?"new":it.weeks.length>=NEED?"learned":it.weeks.length?"progress":"error";};
 const mark=v=>v===true?'<span class="ok">✓</span>':v===false?'<span class="bad">✗</span>':'<span class="ru">·</span>';
-const LEG={words:[["new","не проверено"],["placing","входной тест идёт"],["progress","учу: нужно 3 проверки за 30 дней"],["learned","в базе"]],
+const LEG={words:[["new","не проверено"],["placing","входной тест идёт"],["progress","учу: 3 проверки за 30 дней"],["learned","в базе"]],
            verbs:[["new","не проверено"],["error","ошибка, серия с нуля"],["progress","1–2 недели"],["learned","выучено (3 недели)"]]};
 const FL={words:{all:"Все",new:"Не проверено",placing:"Входной тест",progress:"Учу",learned:"В базе"},
           verbs:{all:"Все",new:"Не проверено",error:"Ошибки",progress:"В процессе",learned:"Выучено"}};
@@ -78,15 +78,15 @@ function render(){
   const q=document.getElementById("q").value.trim().toLowerCase();
   let h="";
   if(tab==="words"){
-    h="<tr><th>Испанский</th><th>Русский</th><th class='c'>ES→RU</th><th class='c'>RU→ES</th></tr>";
+    h="<tr><th>Испанский</th><th>Русский</th><th class='c'>ES→RU</th><th class='c'>RU→ES</th><th class='c'>✍︎</th></tr>";
     let cat=null;
     for(const w of W.words){
       if(q&&!(w.es.toLowerCase().includes(q)||w.ru.toLowerCase().includes(q)))continue;
       const s=ws(w.id); if(flt!=="all"&&s!==flt)continue;
       const it=P.words[w.id]||{},pl=it.place||{};
-      if(w.cat!==cat){cat=w.cat;h+=`<tr class="cat"><td colspan="4">${esc(cat)}</td></tr>`;}
+      if(w.cat!==cat){cat=w.cat;h+=`<tr class="cat"><td colspan="5">${esc(cat)}</td></tr>`;}
       const extra=s==="progress"?` <span class="wk">${(it.checks||[]).length}/${NEED}</span>`:"";
-      h+=`<tr><td class="es"><i class="dot ${COL[s]}"></i> ${esc(w.es)}${extra}</td><td class="ru">${esc(w.ru)}</td><td class="c">${mark(pl.es)}</td><td class="c">${mark(pl.ru)}</td></tr>`;
+      h+=`<tr><td class="es"><i class="dot ${COL[s]}"></i> ${esc(w.es)}${extra}</td><td class="ru">${esc(w.ru)}</td><td class="c">${mark(pl.es)}</td><td class="c">${mark(pl.ru)}</td><td class="c">${mark(pl.wr)}</td></tr>`;
     }
   }else{
     h="<tr><th>Глагол</th><th class='c'>наст.</th><th class='c'>прош.</th><th class='c'>буд.</th></tr>";

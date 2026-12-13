@@ -52,6 +52,8 @@ allí	там
 ¿por qué?	почему?
 porque	потому что
 ¿cuál?	какой (из)?
+¿para qué?	для чего?
+vuestro	ваш (вас несколько)
 # Числа
 cero	ноль
 uno	один
@@ -140,6 +142,8 @@ el invierno	зима
 el cumpleaños	день рождения
 la fecha	дата
 el reloj	часы
+la medianoche	полночь
+el mediodía	полдень
 # Семья и люди
 la familia	семья
 el padre	отец
@@ -210,6 +214,7 @@ el estómago	желудок, живот
 el cuello	шея
 la rodilla	колено
 el hombro	плечо
+la cita	встреча; запись (к врачу); свидание
 # Одежда
 la ropa	одежда
 la camisa	рубашка
@@ -312,6 +317,7 @@ el hambre	голод
 la sed	жажда
 el batido	смузи, молочный коктейль
 las gachas de avena	овсяная каша
+los frutos secos	орехи, сухофрукты
 # Дом
 la casa	дом
 el piso	квартира; этаж
@@ -471,6 +477,12 @@ el cliente	клиент
 el sueldo	зарплата
 la tarea	задание
 la guerra	война
+el error	ошибка
+la bolsa	пакет
+el cambio	сдача; обмен
+el kilo	килограмм
+la oferta	акция, скидка
+el efectivo	наличные
 # Профессии
 el enfermero	медбрат
 el abogado	юрист, адвокат
@@ -559,6 +571,20 @@ el grado	градус
 húmedo	влажный
 el loro	попугай
 el lobo	волк
+la vaca	корова
+el cerdo	свинья
+la gallina	курица (птица)
+el ratón	мышь
+el conejo	кролик
+el oso	медведь
+el león	лев
+el mono	обезьяна
+la oveja	овца
+el burro	осёл
+el bosque	лес
+la arena	песок
+la tierra	земля
+la piedra	камень
 # Прилагательные
 grande	большой
 pequeño	маленький
@@ -627,6 +653,10 @@ agradable	приятный
 redondo	круглый
 cuadrado	квадратный
 oscuro	тёмный
+enfadado	сердитый
+preocupado	обеспокоенный
+listo	готовый; умный
+caprichoso	капризный
 # Наречия, предлоги, связки
 muy	очень
 bastante	довольно
@@ -684,6 +714,10 @@ en el medio	посередине
 demasiado	слишком
 normalmente	обычно
 se trata de	речь идёт о
+en	в, на
+de	из, от; (чей-то)
+por	по, через; из-за
+a	в, к (куда)
 # Глаголы
 ser	быть (постоянное)
 estar	быть, находиться

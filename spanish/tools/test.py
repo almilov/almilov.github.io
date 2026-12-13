@@ -2,8 +2,8 @@
 """Тест A1: словарный запас и глаголы.
 
 СЛОВА (схема от 13.12.2026)
-1. Входной тест: сначала все слова исп.→рус., потом все рус.→исп.
-   Слово, переведённое верно в обе стороны, сразу попадает в «базу» (словарный запас).
+1. Входной тест в три стороны: устно исп.→рус., устно рус.→исп., письменно рус.→исп.
+   (письменно засчитывается только с артиклем). Верно во всех трёх = сразу в «базе».
 2. Остальные слова проверяются парой (в обе стороны за раз).
    3 успешные парные проверки в разные дни в пределах 30 дней → слово в базе.
    Ошибка в любую сторону обнуляет серию.
@@ -14,10 +14,11 @@
 выучено = 3 разные недели без ошибок, ошибка обнуляет серию.
 
   python3 tools/test.py next place-es 20    входной тест исп.→рус.
-  python3 tools/test.py next place-ru 20    входной тест рус.→исп.
+  python3 tools/test.py next place-ru 20    входной тест рус.→исп. устно
+  python3 tools/test.py next place-wr 20    входной тест рус.→исп. письменно, с артиклем
   python3 tools/test.py next pairs 20       парная проверка слов не из базы
   python3 tools/test.py next verbs 5
-  python3 tools/test.py place es|ru DATE --ok W-ID ... --fail W-ID ...
+  python3 tools/test.py place es|ru|wr DATE --ok W-ID ... --fail W-ID ...
   python3 tools/test.py pair DATE --ok W-ID ... --fail W-ID ...
   python3 tools/test.py verb DATE --ok V-ID:tense ... --fail V-ID:tense ...
   python3 tools/test.py stats
@@ -27,6 +28,7 @@ import datetime as dt, json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda f: os.path.join(ROOT, f)
 NEED, WINDOW, VNEED = 3, 30, 3
+DIRS = ("es", "ru", "wr")
 
 
 def load(f):
@@ -47,7 +49,7 @@ def prog():
     p.setdefault("verbs", {})
     p.setdefault("log", [])
     p["rules"] = {
-        "words": "Входной тест в обе стороны: верно в обе стороны = сразу в базе. Остальные: 3 успешные парные проверки в разные дни за 30 дней = в базе. Ошибка обнуляет серию.",
+        "words": "Входной тест в три стороны: устно исп.→рус., устно рус.→исп., письменно рус.→исп. (только с артиклем). Верно во всех трёх = сразу в базе и убирается из повторения. Остальные: 3 успешные проверки во всех трёх видах в разные дни за 30 дней = в базе. Ошибка обнуляет серию.",
         "verbs": "Глагол во времени: все 6 лиц верно в 3 разные недели. Ошибка обнуляет серию.",
     }
     return p
@@ -67,14 +69,14 @@ def wstate(it):
     if it.get("base"):
         return "base"
     pl = it.get("place", {})
-    if "es" in pl and "ru" in pl:
+    if all(d in pl for d in DIRS):
         return "learning"
     return "placing"
 
 
 def check_base(it, day):
     pl = it.get("place", {})
-    if pl.get("es") is True and pl.get("ru") is True and not it.get("base"):
+    if all(pl.get(d) is True for d in DIRS) and not it.get("base"):
         it["base"], it["via"] = day, "входной тест"
     d0 = dt.date.fromisoformat(day) - dt.timedelta(days=WINDOW)
     it["checks"] = sorted({c for c in it.get("checks", []) if dt.date.fromisoformat(c) > d0})
@@ -144,7 +146,7 @@ def nxt(kind, n, today):
                     out.append(u)
         print("\n".join(out[:n]))
         return
-    if kind in ("place-es", "place-ru"):
+    if kind in ("place-es", "place-ru", "place-wr"):
         d = kind[-2:]
         out = [w for w in W if d not in p["words"].get(w, {}).get("place", {})]
     else:
@@ -159,9 +161,9 @@ def stats():
     for w in W:
         c[wstate(p["words"].get(w))] += 1
     print("слова:", c, f'база {c["base"]}/{len(W)} = {round(100*c["base"]/len(W))}%')
-    pe = sum(1 for w in W if "es" in p["words"].get(w, {}).get("place", {}))
-    pr = sum(1 for w in W if "ru" in p["words"].get(w, {}).get("place", {}))
-    print(f"входной тест: исп→рус {pe}/{len(W)}, рус→исп {pr}/{len(W)}")
+    for d, n in (("es", "устно исп→рус"), ("ru", "устно рус→исп"), ("wr", "письменно рус→исп")):
+        k = sum(1 for w in W if d in p["words"].get(w, {}).get("place", {}))
+        print(f"входной тест {n}: {k}/{len(W)}")
 
 
 def args(a):
