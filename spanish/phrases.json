@@ -1,0 +1,204 @@
+{
+"phrases": [
+{
+"id": "p-te-espero",
+"es": "Te espero.",
+"ru": "Я тебя жду."
+},
+{
+"id": "p-te-espero-en-cinco-minutos",
+"es": "Te espero en cinco minutos.",
+"ru": "Жду тебя через пять минут."
+},
+{
+"id": "p-hoy-no-voy-a-ninguna-parte",
+"es": "Hoy no voy a ninguna parte.",
+"ru": "Сегодня я никуда не иду."
+},
+{
+"id": "p-nadie-sabe",
+"es": "Nadie sabe.",
+"ru": "Никто не знает."
+},
+{
+"id": "p-no-me-apetece-trabajar-hoy",
+"es": "No me apetece trabajar hoy.",
+"ru": "Мне сегодня не хочется работать."
+},
+{
+"id": "p-tengo-que-mirar-el-mapa",
+"es": "Tengo que mirar el mapa.",
+"ru": "Мне надо посмотреть карту."
+},
+{
+"id": "p-debes-descansar-más",
+"es": "Debes descansar más.",
+"ru": "Тебе следует больше отдыхать."
+},
+{
+"id": "p-estoy-cansado-de-preguntar",
+"es": "Estoy cansado de preguntar.",
+"ru": "Я устал спрашивать."
+},
+{
+"id": "p-me-siento-más-vivo",
+"es": "Me siento más vivo.",
+"ru": "Я чувствую себя более живым."
+},
+{
+"id": "p-sus-padres-siguen-viviendo-en-el-pueblo",
+"es": "Sus padres siguen viviendo en el pueblo.",
+"ru": "Его родители по-прежнему живут в деревне."
+},
+{
+"id": "p-me-lavo-las-manos",
+"es": "Me lavo las manos.",
+"ru": "Я мою руки."
+},
+{
+"id": "p-me-seco-las-manos-con-la-toalla",
+"es": "Me seco las manos con la toalla.",
+"ru": "Я вытираю руки полотенцем."
+},
+{
+"id": "p-en-el-desayuno-bebo-un-batido",
+"es": "En el desayuno bebo un batido.",
+"ru": "На завтрак я пью смузи."
+},
+{
+"id": "p-necesito-comprar-gel-de-ducha",
+"es": "Necesito comprar gel de ducha.",
+"ru": "Мне нужно купить гель для душа."
+},
+{
+"id": "p-nunca-bebo-café",
+"es": "Nunca bebo café.",
+"ru": "Я никогда не пью кофе."
+},
+{
+"id": "p-ya-no-bebo-café",
+"es": "Ya no bebo café.",
+"ru": "Я больше не пью кофе."
+},
+{
+"id": "p-no-conozco-a-nadie-en-esta-ciudad",
+"es": "No conozco a nadie en esta ciudad.",
+"ru": "Я никого не знаю в этом городе."
+},
+{
+"id": "p-hay-varias-formas-de-ir",
+"es": "Hay varias formas de ir.",
+"ru": "Есть несколько способов добраться."
+},
+{
+"id": "p-quiero-ir-de-excursión-el-sábado",
+"es": "Quiero ir de excursión el sábado.",
+"ru": "Я хочу поехать на экскурсию в субботу."
+},
+{
+"id": "p-al-final-me-cambio",
+"es": "Al final me cambio.",
+"ru": "В конце я переодеваюсь."
+},
+{
+"id": "p-tengo-que-sacar-el-carnet",
+"es": "Tengo que sacar el carnet.",
+"ru": "Мне надо получить права."
+},
+{
+"id": "p-hoy-he-trabajado-diez-horas",
+"es": "Hoy he trabajado diez horas.",
+"ru": "Сегодня я работал десять часов."
+},
+{
+"id": "p-has-leído-el-periódico-hoy",
+"es": "¿Has leído el periódico hoy?",
+"ru": "Ты читал газету сегодня?"
+},
+{
+"id": "p-quién-ha-roto-el-espejo",
+"es": "¿Quién ha roto el espejo?",
+"ru": "Кто разбил зеркало?"
+},
+{
+"id": "p-todavía-no-he-terminado-el-trabajo",
+"es": "Todavía no he terminado el trabajo.",
+"ru": "Я ещё не закончил работу."
+},
+{
+"id": "p-no-he-comido-nada",
+"es": "No he comido nada.",
+"ru": "Я ничего не ел."
+},
+{
+"id": "p-qué-has-hecho-hoy",
+"es": "¿Qué has hecho hoy?",
+"ru": "Что ты сегодня делал?"
+},
+{
+"id": "p-de-qué-se-trata",
+"es": "¿De qué se trata?",
+"ru": "О чём это?"
+},
+{
+"id": "p-se-trata-de-una-escuela-muy-antigua",
+"es": "Se trata de una escuela muy antigua.",
+"ru": "Речь идёт об очень старой школе."
+},
+{
+"id": "p-puede-ser",
+"es": "Puede ser.",
+"ru": "Может быть."
+},
+{
+"id": "p-no-me-acuerdo",
+"es": "No me acuerdo.",
+"ru": "Я не помню."
+},
+{
+"id": "p-ahora-son-las-diez",
+"es": "Ahora son las diez.",
+"ru": "Сейчас десять часов."
+},
+{
+"id": "p-normalmente-desayuno-a-las-once",
+"es": "Normalmente desayuno a las once.",
+"ru": "Обычно я завтракаю в одиннадцать."
+},
+{
+"id": "p-me-duele-la-cabeza",
+"es": "Me duele la cabeza.",
+"ru": "У меня болит голова."
+},
+{
+"id": "p-cuánto-cuesta",
+"es": "¿Cuánto cuesta?",
+"ru": "Сколько стоит?"
+},
+{
+"id": "p-pago-con-tarjeta",
+"es": "Pago con tarjeta.",
+"ru": "Я плачу картой."
+},
+{
+"id": "p-te-he-enviado-los-deberes",
+"es": "Te he enviado los deberes.",
+"ru": "Я отправил тебе домашку."
+},
+{
+"id": "p-está-en-mis-planes",
+"es": "Está en mis planes.",
+"ru": "Это в моих планах."
+},
+{
+"id": "p-alguna-vez-has-estado-en-españa",
+"es": "¿Alguna vez has estado en España?",
+"ru": "Ты когда-нибудь был в Испании?"
+},
+{
+"id": "p-voy-a-visitar-a-mis-familiares",
+"es": "Voy a visitar a mis familiares.",
+"ru": "Я собираюсь навестить родственников."
+}
+]
+}

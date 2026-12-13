@@ -17,6 +17,7 @@
   python3 tools/test.py next place-ru 20    входной тест рус.→исп. устно
   python3 tools/test.py next place-wr 20    входной тест рус.→исп. письменно, с артиклем
   python3 tools/test.py next pairs 20       парная проверка слов не из базы
+  python3 tools/test.py next place-es 10 phrases  то же для фраз (id p-...)
   python3 tools/test.py next verbs 5
   python3 tools/test.py place es|ru|wr DATE --ok W-ID ... --fail W-ID ...
   python3 tools/test.py pair DATE --ok W-ID ... --fail W-ID ...
@@ -59,8 +60,14 @@ def save(p):
     json.dump(p, open(P("progress.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
-def words():
-    return {w["id"]: w for w in load("words.json")["words"]}
+def words(kind=None):
+    """Слова (w-...) и фразы (p-...) живут по одним правилам трёх проверок."""
+    items = {}
+    if kind in (None, "words"):
+        items.update({w["id"]: w for w in load("words.json")["words"]})
+    if kind in (None, "phrases"):
+        items.update({p["id"]: p for p in load("phrases.json")["phrases"]})
+    return items
 
 
 def wstate(it):
@@ -134,8 +141,8 @@ def verb(day, ok, fail):
     save(p); stats()
 
 
-def nxt(kind, n, today):
-    W, p = words(), prog()
+def nxt(kind, n, today, which="words"):
+    W, p = words(which), prog()
     if kind == "verbs":
         out = []
         for v in load("verbs.json")["verbs"]:
@@ -156,7 +163,13 @@ def nxt(kind, n, today):
 
 
 def stats():
-    W, p = words(), prog()
+    for which in ("words", "phrases"):
+        print("ФРАЗЫ" if which == "phrases" else "СЛОВА")
+        stats1(which)
+
+
+def stats1(which):
+    W, p = words(which), prog()
     c = {"new": 0, "placing": 0, "learning": 0, "base": 0}
     for w in W:
         c[wstate(p["words"].get(w))] += 1
@@ -180,7 +193,7 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     today = dt.date.today().isoformat()
     if a[0] == "next":
-        nxt(a[1], int(a[2]) if len(a) > 2 else 20, today)
+        nxt(a[1], int(a[2]) if len(a) > 2 else 20, today, a[3] if len(a) > 3 else "words")
     elif a[0] == "place":
         place(a[1], a[2], *args(a[3:]))
     elif a[0] == "pair":

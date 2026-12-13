@@ -72,10 +72,10 @@
   </header>
 
   <section class="card">
-    <h2>Словарный запас и глаголы A1</h2>
+    <h2>Словарный запас, фразы и глаголы A1</h2>
     <p class="ru" style="margin-bottom:12px">Входной тест в три стороны: устно исп.→рус., устно рус.→исп., письменно рус.→исп. с артиклем. Верно во всех трёх = сразу в базе. Остальные слова: 3 проверки за 30 дней. Список пополняется словами с уроков.</p>
     <div id="a1test"></div>
-    <p style="margin-top:12px"><a href="a1.html" style="color:var(--olive);font-weight:700">Все слова и глаголы →</a></p>
+    <p style="margin-top:12px"><a href="a1.html" style="color:var(--olive);font-weight:700">Все слова, фразы и глаголы →</a></p>
   </section>
 
   <section class="card">
@@ -140,7 +140,7 @@ fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
 
   document.getElementById("vocab").innerHTML=d.vocab.map(g=>`<div class="vg"><b>${esc(g.group)}</b>${esc(g.words)}</div>`).join("");
 }).catch(()=>{document.getElementById("updated").textContent="Не удалось загрузить данные.";});
-Promise.all(["words.json","verbs.json","progress.json"].map(f=>fetch(f,{cache:"no-store"}).then(r=>r.json()))).then(([w,v,p])=>{
+Promise.all(["words.json","verbs.json","progress.json","phrases.json"].map(f=>fetch(f,{cache:"no-store"}).then(r=>r.json()))).then(([w,v,p,ph])=>{
   const N=w.words.length, it=id=>p.words[id]||{};
   const base=w.words.filter(x=>it(x.id).base).length;
   const cnt=d=>w.words.filter(x=>d in (it(x.id).place||{})).length, ok=d=>w.words.filter(x=>(it(x.id).place||{})[d]===true).length;
@@ -150,6 +150,8 @@ Promise.all(["words.json","verbs.json","progress.json"].map(f=>fetch(f,{cache:"n
   let h=`<div class="stat" style="margin-bottom:14px"><b>${base} из ${N} · ${Math.round(100*base/N)}%</b><span>словарный запас: слова в базе (верно во всех трёх проверках)</span></div>`;
   [["es","Входной тест: устно, испанский → русский"],["ru","Входной тест: устно, русский → испанский"],["wr","Входной тест: письменно, русский → испанский (с артиклем)"]].forEach(([d,n])=>{h+=bar(n,cnt(d),N,`пройдено ${cnt(d)} из ${N} · верно ${ok(d)}`);});
   h+=bar("Учу (не в базе после теста)",learning,N,`${learning} слов · нужно 3 проверки во всех трёх видах за 30 дней`);
+  const PN=ph.phrases.length, pb=ph.phrases.filter(x=>it(x.id).base).length, pt=ph.phrases.filter(x=>Object.keys(it(x.id).place||{}).length).length;
+  h+=bar("Фразы: в базе",pb,PN,`${pb} из ${PN} · начат тест у ${pt}`);
   [["presente","Глаголы: настоящее"],["perfecto","Глаголы: прошедшее (he hecho)"],["futuro","Глаголы: будущее (haré)"]].forEach(([t,n])=>{const [L,T]=vb(t);h+=bar(n,L,T,`выучено ${L} из ${T}`);});
   document.getElementById("a1test").innerHTML=h;
 }).catch(()=>{document.getElementById("a1test").textContent="Не удалось загрузить тест.";});

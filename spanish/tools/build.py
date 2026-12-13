@@ -148,7 +148,15 @@ def main():
     json.dump({"persons": PRON, "words": words}, open(os.path.join(OUT, "words.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     json.dump({"persons": PRON, "tenses": {"presente": "настоящее", "perfecto": "прошедшее (he hecho)", "futuro": "будущее (haré)"}, "verbs": verbs},
               open(os.path.join(OUT, "verbs.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    print(len(words), "слов,", len(verbs), "глаголов")
+    phrases = []
+    for line in open(os.path.join(HERE, "phrases.tsv"), encoding="utf-8"):
+        line = line.rstrip("\n")
+        if line and not line.startswith("#"):
+            es, ru = line.split("\t")
+            phrases.append({"id": "p-" + slug(es), "es": es, "ru": ru})
+    assert len({p["id"] for p in phrases}) == len(phrases), "повтор фразы"
+    json.dump({"phrases": phrases}, open(os.path.join(OUT, "phrases.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print(len(words), "слов,", len(verbs), "глаголов,", len(phrases), "фраз")
 
 
 if __name__ == "__main__":
