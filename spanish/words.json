@@ -2181,6 +2181,60 @@
 "cat": "Дом"
 },
 {
+"id": "w-la-contraseña",
+"es": "la contraseña",
+"ru": "пароль",
+"cat": "Дом"
+},
+{
+"id": "w-el-mensaje",
+"es": "el mensaje",
+"ru": "сообщение",
+"cat": "Дом"
+},
+{
+"id": "w-la-aplicación",
+"es": "la aplicación",
+"ru": "приложение",
+"cat": "Дом"
+},
+{
+"id": "w-el-cargador",
+"es": "el cargador",
+"ru": "зарядка",
+"cat": "Дом"
+},
+{
+"id": "w-la-red",
+"es": "la red",
+"ru": "сеть",
+"cat": "Дом"
+},
+{
+"id": "w-las-redes-sociales",
+"es": "las redes sociales",
+"ru": "соцсети",
+"cat": "Дом"
+},
+{
+"id": "w-el-vídeo",
+"es": "el vídeo",
+"ru": "видео",
+"cat": "Дом"
+},
+{
+"id": "w-el-portátil",
+"es": "el portátil",
+"ru": "ноутбук",
+"cat": "Дом"
+},
+{
+"id": "w-la-tableta",
+"es": "la tableta",
+"ru": "планшет",
+"cat": "Дом"
+},
+{
 "id": "w-la-ciudad",
 "es": "la ciudad",
 "ru": "город",
@@ -3449,7 +3503,7 @@
 {
 "id": "w-el-ratón",
 "es": "el ratón",
-"ru": "мышь",
+"ru": "мышь (и компьютерная)",
 "cat": "Природа и погода"
 },
 {
@@ -5010,6 +5064,12 @@
 "id": "w-dirigir",
 "es": "dirigir",
 "ru": "руководить, снимать (фильм)",
+"cat": "Глаголы"
+},
+{
+"id": "w-descargar",
+"es": "descargar",
+"ru": "скачивать",
 "cat": "Глаголы"
 }
 ]

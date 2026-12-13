@@ -3466,6 +3466,35 @@
 "dirigiréis",
 "dirigirán"
 ]
+},
+{
+"id": "v-descargar",
+"inf": "descargar",
+"ru": "скачивать",
+"presente": [
+"descargo",
+"descargas",
+"descarga",
+"descargamos",
+"descargáis",
+"descargan"
+],
+"perfecto": [
+"he descargado",
+"has descargado",
+"ha descargado",
+"hemos descargado",
+"habéis descargado",
+"han descargado"
+],
+"futuro": [
+"descargaré",
+"descargarás",
+"descargará",
+"descargaremos",
+"descargaréis",
+"descargarán"
+]
 }
 ]
 }
