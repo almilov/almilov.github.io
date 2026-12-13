@@ -2944,6 +2944,122 @@
 "usaréis",
 "usarán"
 ]
+},
+{
+"id": "v-dibujar",
+"inf": "dibujar",
+"ru": "рисовать",
+"presente": [
+"dibujo",
+"dibujas",
+"dibuja",
+"dibujamos",
+"dibujáis",
+"dibujan"
+],
+"perfecto": [
+"he dibujado",
+"has dibujado",
+"ha dibujado",
+"hemos dibujado",
+"habéis dibujado",
+"han dibujado"
+],
+"futuro": [
+"dibujaré",
+"dibujarás",
+"dibujará",
+"dibujaremos",
+"dibujaréis",
+"dibujarán"
+]
+},
+{
+"id": "v-cambiarse",
+"inf": "cambiarse",
+"ru": "переодеваться",
+"presente": [
+"me cambio",
+"te cambias",
+"se cambia",
+"nos cambiamos",
+"os cambiáis",
+"se cambian"
+],
+"perfecto": [
+"me he cambiado",
+"te has cambiado",
+"se ha cambiado",
+"nos hemos cambiado",
+"os habéis cambiado",
+"se han cambiado"
+],
+"futuro": [
+"me cambiaré",
+"te cambiarás",
+"se cambiará",
+"nos cambiaremos",
+"os cambiaréis",
+"se cambiarán"
+]
+},
+{
+"id": "v-secarse",
+"inf": "secarse",
+"ru": "вытираться",
+"presente": [
+"me seco",
+"te secas",
+"se seca",
+"nos secamos",
+"os secáis",
+"se secan"
+],
+"perfecto": [
+"me he secado",
+"te has secado",
+"se ha secado",
+"nos hemos secado",
+"os habéis secado",
+"se han secado"
+],
+"futuro": [
+"me secaré",
+"te secarás",
+"se secará",
+"nos secaremos",
+"os secaréis",
+"se secarán"
+]
+},
+{
+"id": "v-sacar",
+"inf": "sacar",
+"ru": "доставать; получать (права)",
+"presente": [
+"saco",
+"sacas",
+"saca",
+"sacamos",
+"sacáis",
+"sacan"
+],
+"perfecto": [
+"he sacado",
+"has sacado",
+"ha sacado",
+"hemos sacado",
+"habéis sacado",
+"han sacado"
+],
+"futuro": [
+"sacaré",
+"sacarás",
+"sacará",
+"sacaremos",
+"sacaréis",
+"sacarán"
+]
 }
 ]
 }

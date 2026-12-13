@@ -1,25 +1,32 @@
 #!/usr/bin/env python3
-"""Тест A1: выбор следующей порции и запись результатов.
+"""Тест A1: словарный запас и глаголы.
 
-Единицы теста:
-  w-<слово>:es        испанский → русский
-  w-<слово>:ru        русский → испанский
-  v-<глагол>:presente / :perfecto / :futuro   все 6 лиц без ошибок
+СЛОВА (схема от 13.12.2026)
+1. Входной тест: сначала все слова исп.→рус., потом все рус.→исп.
+   Слово, переведённое верно в обе стороны, сразу попадает в «базу» (словарный запас).
+2. Остальные слова проверяются парой (в обе стороны за раз).
+   3 успешные парные проверки в разные дни в пределах 30 дней → слово в базе.
+   Ошибка в любую сторону обнуляет серию.
+3. Список пополняется: новые слова добавляются в words.tsv (тема «Мои слова»),
+   потом python3 tools/build.py.
 
-Правило «выучено»: ответ без ошибок в 3 разные недели (ISO-неделя).
-Одна проверка в неделю засчитывается один раз. Ошибка обнуляет серию.
+ГЛАГОЛЫ: v-<глагол>:presente|perfecto|futuro, все 6 лиц без ошибок;
+выучено = 3 разные недели без ошибок, ошибка обнуляет серию.
 
-  python3 tools/test.py next words-es 20     следующие 20 слов исп.→рус.
-  python3 tools/test.py next words-ru 20     следующие 20 слов рус.→исп.
-  python3 tools/test.py next verbs 5         следующие 5 глаголо-времён
-  python3 tools/test.py record 2026-12-12 --ok ID ... --fail ID ...
+  python3 tools/test.py next place-es 20    входной тест исп.→рус.
+  python3 tools/test.py next place-ru 20    входной тест рус.→исп.
+  python3 tools/test.py next pairs 20       парная проверка слов не из базы
+  python3 tools/test.py next verbs 5
+  python3 tools/test.py place es|ru DATE --ok W-ID ... --fail W-ID ...
+  python3 tools/test.py pair DATE --ok W-ID ... --fail W-ID ...
+  python3 tools/test.py verb DATE --ok V-ID:tense ... --fail V-ID:tense ...
   python3 tools/test.py stats
 """
 import datetime as dt, json, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda f: os.path.join(ROOT, f)
-NEED = 3
+NEED, WINDOW, VNEED = 3, 30, 3
 
 
 def load(f):
@@ -31,74 +38,140 @@ def week(d):
     return f"{y}-W{w:02d}"
 
 
-def units():
-    words = load("words.json")["words"]
-    verbs = load("verbs.json")["verbs"]
-    u = {}
-    for w in words:
-        u[w["id"] + ":es"] = ("words-es", w["es"], w["ru"])
-        u[w["id"] + ":ru"] = ("words-ru", w["ru"], w["es"])
-    for v in verbs:
-        for t in ("presente", "perfecto", "futuro"):
-            u[f'{v["id"]}:{t}'] = ("verbs", f'{v["inf"]} ({v["ru"]}), {t}', " · ".join(v[t]))
-    return u
-
-
 def prog():
     try:
-        return load("progress.json")
+        p = load("progress.json")
     except FileNotFoundError:
-        return {"rule": "выучено = без ошибок в 3 разные недели; ошибка обнуляет серию", "items": {}, "log": []}
+        p = {}
+    p.setdefault("words", {})
+    p.setdefault("verbs", {})
+    p.setdefault("log", [])
+    p["rules"] = {
+        "words": "Входной тест в обе стороны: верно в обе стороны = сразу в базе. Остальные: 3 успешные парные проверки в разные дни за 30 дней = в базе. Ошибка обнуляет серию.",
+        "verbs": "Глагол во времени: все 6 лиц верно в 3 разные недели. Ошибка обнуляет серию.",
+    }
+    return p
 
 
 def save(p):
     json.dump(p, open(P("progress.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
-def nxt(kind, n, today):
-    u, p = units(), prog()
-    wk = week(today)
-    started, new = [], []
-    for uid, (k, q, a) in u.items():
-        if k != kind:
-            continue
-        it = p["items"].get(uid)
-        if it is None:
-            new.append(uid)
-        elif len(it["weeks"]) < NEED and wk not in it["weeks"]:
-            started.append(uid)
-    for uid in (started + new)[:n]:
-        print(f"{uid}\t{u[uid][1]}\t=> {u[uid][2]}")
+def words():
+    return {w["id"]: w for w in load("words.json")["words"]}
 
 
-def record(day, ok, fail):
-    u, p = units(), prog()
-    wk = week(day)
-    for uid in ok + fail:
-        if uid not in u:
-            sys.exit(f"нет такой единицы: {uid}")
-    for uid in ok:
-        it = p["items"].setdefault(uid, {"weeks": [], "errors": 0, "last": day})
+def wstate(it):
+    if not it:
+        return "new"
+    if it.get("base"):
+        return "base"
+    pl = it.get("place", {})
+    if "es" in pl and "ru" in pl:
+        return "learning"
+    return "placing"
+
+
+def check_base(it, day):
+    pl = it.get("place", {})
+    if pl.get("es") is True and pl.get("ru") is True and not it.get("base"):
+        it["base"], it["via"] = day, "входной тест"
+    d0 = dt.date.fromisoformat(day) - dt.timedelta(days=WINDOW)
+    it["checks"] = sorted({c for c in it.get("checks", []) if dt.date.fromisoformat(c) > d0})
+    if len(it["checks"]) >= NEED and not it.get("base"):
+        it["base"], it["via"] = day, "3 проверки за 30 дней"
+
+
+def new_item():
+    return {"place": {}, "checks": [], "base": None}
+
+
+def check_ids(ids, known, what):
+    for i in ids:
+        if i.split(":")[0] not in known:
+            sys.exit(f"нет {what}: {i}")
+
+
+def place(direction, day, ok, fail):
+    W, p = words(), prog()
+    check_ids(ok + fail, W, "слова")
+    for wid, val in [(w, True) for w in ok] + [(w, False) for w in fail]:
+        it = p["words"].setdefault(wid, new_item())
+        it["place"][direction] = val
+        check_base(it, day)
+    p["log"].append({"date": day, "kind": "place-" + direction, "ok": len(ok), "fail": len(fail)})
+    save(p); stats()
+
+
+def pair(day, ok, fail):
+    W, p = words(), prog()
+    check_ids(ok + fail, W, "слова")
+    for wid in ok:
+        it = p["words"].setdefault(wid, new_item())
+        if day not in it["checks"]:
+            it["checks"].append(day)
+        check_base(it, day)
+    for wid in fail:
+        p["words"].setdefault(wid, new_item())["checks"] = []
+    p["log"].append({"date": day, "kind": "pairs", "ok": len(ok), "fail": len(fail)})
+    save(p); stats()
+
+
+def verb(day, ok, fail):
+    V = {v["id"] for v in load("verbs.json")["verbs"]}
+    p, wk = prog(), week(day)
+    check_ids(ok + fail, V, "глагола")
+    for u in ok:
+        it = p["verbs"].setdefault(u, {"weeks": [], "errors": 0})
         if wk not in it["weeks"]:
             it["weeks"].append(wk)
-        it["last"] = day
-    for uid in fail:
-        it = p["items"].setdefault(uid, {"weeks": [], "errors": 0, "last": day})
-        it["weeks"], it["errors"], it["last"] = [], it["errors"] + 1, day
-    p["log"].append({"date": day, "ok": len(ok), "fail": len(fail)})
-    save(p)
-    stats()
+    for u in fail:
+        it = p["verbs"].setdefault(u, {"weeks": [], "errors": 0})
+        it["weeks"], it["errors"] = [], it["errors"] + 1
+    p["log"].append({"date": day, "kind": "verbs", "ok": len(ok), "fail": len(fail)})
+    save(p); stats()
+
+
+def nxt(kind, n, today):
+    W, p = words(), prog()
+    if kind == "verbs":
+        out = []
+        for v in load("verbs.json")["verbs"]:
+            for t in ("presente", "perfecto", "futuro"):
+                u = f'{v["id"]}:{t}'
+                it = p["verbs"].get(u)
+                if not it or (len(it["weeks"]) < VNEED and week(today) not in it["weeks"]):
+                    out.append(u)
+        print("\n".join(out[:n]))
+        return
+    if kind in ("place-es", "place-ru"):
+        d = kind[-2:]
+        out = [w for w in W if d not in p["words"].get(w, {}).get("place", {})]
+    else:
+        out = [w for w in W if wstate(p["words"].get(w)) == "learning" and today not in p["words"][w]["checks"]]
+    for w in out[:n]:
+        print(f'{w}\t{W[w]["es"]}\t{W[w]["ru"]}')
 
 
 def stats():
-    u, p = units(), prog()
-    out = {}
-    for uid, (k, *_) in u.items():
-        it = p["items"].get(uid)
-        s = "new" if it is None else "learned" if len(it["weeks"]) >= NEED else "progress" if it["weeks"] else "error"
-        out.setdefault(k, {"new": 0, "error": 0, "progress": 0, "learned": 0})[s] += 1
-    for k, v in out.items():
-        print(k, v)
+    W, p = words(), prog()
+    c = {"new": 0, "placing": 0, "learning": 0, "base": 0}
+    for w in W:
+        c[wstate(p["words"].get(w))] += 1
+    print("слова:", c, f'база {c["base"]}/{len(W)} = {round(100*c["base"]/len(W))}%')
+    pe = sum(1 for w in W if "es" in p["words"].get(w, {}).get("place", {}))
+    pr = sum(1 for w in W if "ru" in p["words"].get(w, {}).get("place", {}))
+    print(f"входной тест: исп→рус {pe}/{len(W)}, рус→исп {pr}/{len(W)}")
+
+
+def args(a):
+    ok, fail, cur = [], [], None
+    for x in a:
+        if x in ("--ok", "--fail"):
+            cur = ok if x == "--ok" else fail
+        else:
+            cur.append(x)
+    return ok, fail
 
 
 if __name__ == "__main__":
@@ -106,13 +179,11 @@ if __name__ == "__main__":
     today = dt.date.today().isoformat()
     if a[0] == "next":
         nxt(a[1], int(a[2]) if len(a) > 2 else 20, today)
-    elif a[0] == "record":
-        day, ok, fail, cur = a[1], [], [], None
-        for x in a[2:]:
-            if x in ("--ok", "--fail"):
-                cur = ok if x == "--ok" else fail
-            else:
-                cur.append(x)
-        record(day, ok, fail)
+    elif a[0] == "place":
+        place(a[1], a[2], *args(a[3:]))
+    elif a[0] == "pair":
+        pair(a[1], *args(a[2:]))
+    elif a[0] == "verb":
+        verb(a[1], *args(a[2:]))
     elif a[0] == "stats":
         stats()

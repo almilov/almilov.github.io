@@ -1,1380 +1,1690 @@
 {
- "rule": "выучено = без ошибок в 3 разные недели; ошибка обнуляет серию",
- "items": {
-  "w-hola:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-adiós:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-buenos-días:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-buenas-tardes:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-buenas-noches:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-hasta-luego:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-hasta-mañana:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-por-favor:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-gracias:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-muchas-gracias:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-de-nada:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-perdón:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-lo-siento:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-sí:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-no:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-vale:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-claro:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-qué-tal:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-uno:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-cinco:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-once:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-quince:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-veinte:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-treinta:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-cien:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-mil:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-doce:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-ocho:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-cincuenta:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-diez:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-sesenta:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-seis:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-cuatro:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-padre:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-madre:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-hermano:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-hermana:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-hijo:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-hija:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-marido:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-tía:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-los-padres:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-novio:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-familia:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-abuelo:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-abuela:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-cabeza:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-mano:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-pie:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-ojo:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-boca:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-pelo:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-corazón:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-los-pantalones:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-los-zapatos:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-falda:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-camisa:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-sombrero:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-ropa:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-los-pantalones-cortos:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-jersey:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-bolso:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-agua:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-carne:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-pollo:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-arroz:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-fruta:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-verdura:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-naranja:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-azúcar:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-sal:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-sopa:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-ensalada:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-té:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-pasta:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-tomate:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-casa:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-puerta:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-ventana:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-cama:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-silla:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-mesa:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-baño:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-llave:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-lámpara:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-jardín:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-nevera:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-ducha:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-sofá:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-armario:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-cocina:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-dormitorio:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-calle:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-plaza:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-banco:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-tienda:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-parque:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-hospital:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-farmacia:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-supermercado:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-estación:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-barrio:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-quiosco:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-ciudad:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-pueblo:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-museo:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-biblioteca:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-restaurante:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-parada:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-centro-comercial:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-coche:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-tren:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-avión:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-barco:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-bicicleta:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-metro:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-taxi:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-aeropuerto:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-billete:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-moto:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-viaje:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-a-pie:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-pasaporte:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-trabajo:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-oficina:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-jefe:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-ordenador:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-profesor:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-reunión:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-dinero:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-compañero:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-bombero:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-estudiante:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-teléfono:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-horario:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-abogado:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-cine:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-película:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-leer:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-cantar:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-nadar:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-correr:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-playa:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-deporte:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-música:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-los-pasatiempos:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-libro:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-las-vacaciones:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-fiesta:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-concierto:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-jugar:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-hace-calor:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-hace-frío:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-llueve:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-sol:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-invierno:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-primavera:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-el-otoño:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-la-temperatura:es": {
-   "weeks": [
-    "2026-W50"
-   ],
-   "errors": 0,
-   "last": "2026-12-13"
-  },
-  "w-bienvenido:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-regular:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-siete:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-nueve:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-cuarenta:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-catorce:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-tío:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-primo:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-niño:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-espalda:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-pierna:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-brazo:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-nariz:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-oreja:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-dedo:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-cuerpo:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-cara:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-diente:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-camiseta:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-las-zapatillas:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-chaqueta:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-vestido:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-los-calcetines:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-abrigo:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-las-gafas:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-pan:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-manzana:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-plátano:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-zumo:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-patata:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-cebolla:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-suelo:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-techo:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-espejo:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-escalera:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-maleta:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-conductor:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-empresa:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-médico:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-camarero:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-correo:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-bailar:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-viajar:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-partido:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-pasear:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-tiempo:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-viento:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-nube:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-el-verano:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-lluvia:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
-  },
-  "w-la-nieve:es": {
-   "weeks": [],
-   "errors": 1,
-   "last": "2026-12-13"
+ "words": {
+  "w-hola": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-adiós": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-buenos-días": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-buenas-tardes": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-buenas-noches": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-hasta-luego": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-hasta-mañana": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-por-favor": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-gracias": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-muchas-gracias": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-de-nada": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-perdón": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-lo-siento": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-sí": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-no": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-vale": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-claro": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-qué-tal": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-uno": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-cinco": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-once": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-quince": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-veinte": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-treinta": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-cien": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-mil": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-doce": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-ocho": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-cincuenta": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-diez": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-sesenta": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-seis": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-cuatro": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-padre": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-madre": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-hermano": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-hermana": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-hijo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-hija": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-marido": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-tía": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-los-padres": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-novio": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-familia": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-abuelo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-abuela": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-cabeza": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-mano": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-pie": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-ojo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-boca": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-pelo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-corazón": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-los-pantalones": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-los-zapatos": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-falda": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-camisa": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-sombrero": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-ropa": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-los-pantalones-cortos": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-jersey": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-bolso": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-agua": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-carne": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-pollo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-arroz": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-fruta": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-verdura": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-naranja": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-azúcar": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-sal": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-sopa": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-ensalada": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-té": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-pasta": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-tomate": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-casa": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-puerta": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-ventana": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-cama": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-silla": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-mesa": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-baño": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-llave": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-lámpara": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-jardín": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-nevera": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-ducha": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-sofá": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-armario": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-cocina": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-dormitorio": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-calle": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-plaza": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-banco": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-tienda": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-parque": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-hospital": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-farmacia": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-supermercado": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-estación": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-barrio": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-quiosco": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-ciudad": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-pueblo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-museo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-biblioteca": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-restaurante": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-parada": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-centro-comercial": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-coche": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-tren": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-avión": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-barco": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-bicicleta": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-metro": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-taxi": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-aeropuerto": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-billete": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-moto": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-viaje": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-a-pie": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-pasaporte": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-trabajo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-oficina": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-jefe": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-ordenador": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-profesor": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-reunión": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-dinero": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-compañero": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-bombero": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-estudiante": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-teléfono": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-horario": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-abogado": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-cine": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-película": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-leer": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-cantar": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-nadar": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-correr": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-playa": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-deporte": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-música": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-los-pasatiempos": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-libro": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-las-vacaciones": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-fiesta": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-concierto": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-jugar": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-hace-calor": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-hace-frío": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-llueve": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-sol": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-invierno": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-primavera": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-otoño": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-temperatura": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-dieciséis": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-esposa": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-nieto": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-cinturón": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-iglesia": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-semáforo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-ayuntamiento": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-carretera": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-cliente": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-hace-buen-tiempo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-grado": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-hace-sol": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-bienvenido": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-regular": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-siete": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-nueve": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-cuarenta": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-catorce": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-tío": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-primo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-niño": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-espalda": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-pierna": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-brazo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-nariz": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-oreja": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-dedo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-cuerpo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-cara": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-diente": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-camiseta": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-las-zapatillas": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-chaqueta": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-vestido": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-los-calcetines": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-abrigo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-las-gafas": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-pan": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-manzana": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-plátano": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-zumo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-patata": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-cebolla": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-suelo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-techo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-espejo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-escalera": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-maleta": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-conductor": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-empresa": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-médico": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-camarero": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-correo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-bailar": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-viajar": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-partido": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-pasear": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-tiempo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-viento": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-nube": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-verano": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-lluvia": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-nieve": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-estómago": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-cuello": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-rodilla": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-gorra": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-bufanda": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-los-guantes": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-puerto": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-sobrino": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-hombro": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-aparcamiento": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-camión": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-sueldo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-tarea": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-dibujar": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-nieva": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-está-nublado": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-húmedo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
   }
  },
+ "verbs": {},
  "log": [
   {
    "date": "2026-12-13",
-   "ok": 159,
-   "fail": 51
+   "kind": "place-es",
+   "ok": 171,
+   "fail": 68
   }
- ]
+ ],
+ "rules": {
+  "words": "Входной тест в обе стороны: верно в обе стороны = сразу в базе. Остальные: 3 успешные парные проверки в разные дни за 30 дней = в базе. Ошибка обнуляет серию.",
+  "verbs": "Глагол во времени: все 6 лиц верно в 3 разные недели. Ошибка обнуляет серию."
+ }
 }

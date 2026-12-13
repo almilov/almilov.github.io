@@ -72,8 +72,8 @@
   </header>
 
   <section class="card">
-    <h2>Тест A1: 700 слов и глаголы</h2>
-    <p class="ru" style="margin-bottom:12px">Выучено = без ошибок в 3 разные недели. Ошибка обнуляет серию.</p>
+    <h2>Словарный запас и глаголы A1</h2>
+    <p class="ru" style="margin-bottom:12px">Сначала входной тест в обе стороны: верно в обе стороны = сразу в базе. Остальные слова: 3 проверки в обе стороны за 30 дней. Список пополняется словами с уроков.</p>
     <div id="a1test"></div>
     <p style="margin-top:12px"><a href="a1.html" style="color:var(--olive);font-weight:700">Все слова и глаголы →</a></p>
   </section>
@@ -141,14 +141,19 @@ fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   document.getElementById("vocab").innerHTML=d.vocab.map(g=>`<div class="vg"><b>${esc(g.group)}</b>${esc(g.words)}</div>`).join("");
 }).catch(()=>{document.getElementById("updated").textContent="Не удалось загрузить данные.";});
 Promise.all(["words.json","verbs.json","progress.json"].map(f=>fetch(f,{cache:"no-store"}).then(r=>r.json()))).then(([w,v,p])=>{
-  const st=id=>{const it=p.items[id];return !it?0:it.weeks.length>=3?2:it.weeks.length?1:3;};
-  const rows=[["Испанский → русский",w.words.map(x=>x.id+":es")],["Русский → испанский",w.words.map(x=>x.id+":ru")],
-    ["Глаголы: настоящее",v.verbs.map(x=>x.id+":presente")],["Глаголы: прошедшее (he hecho)",v.verbs.map(x=>x.id+":perfecto")],["Глаголы: будущее (haré)",v.verbs.map(x=>x.id+":futuro")]];
-  document.getElementById("a1test").innerHTML=rows.map(([name,ids])=>{
-    const c=[0,0,0,0];ids.forEach(i=>c[st(i)]++);const n=ids.length,pl=100*c[2]/n,pp=100*c[1]/n;
-    return `<div class="lvl" style="margin-bottom:12px"><div class="lvl-head">${name}<small>выучено ${c[2]} из ${n} · в процессе ${c[1]} · с ошибкой ${c[3]}</small></div>
-      <div class="bar" style="display:flex"><i style="width:${pl}%;border-radius:0"></i><i style="width:${pp}%;background:var(--s1);border-radius:0"></i></div></div>`;
-  }).join("");
+  const N=w.words.length, it=id=>p.words[id]||{};
+  const base=w.words.filter(x=>it(x.id).base).length;
+  const pes=w.words.filter(x=>"es" in (it(x.id).place||{})).length, pru=w.words.filter(x=>"ru" in (it(x.id).place||{})).length;
+  const okes=w.words.filter(x=>(it(x.id).place||{}).es===true).length, okru=w.words.filter(x=>(it(x.id).place||{}).ru===true).length;
+  const learning=w.words.filter(x=>{const t=it(x.id),q=t.place||{};return !t.base&&"es" in q&&"ru" in q;}).length;
+  const bar=(name,n,of,sub)=>`<div class="lvl" style="margin-bottom:12px"><div class="lvl-head">${name}<small>${sub}</small></div><div class="bar"><i style="width:${100*n/of}%"></i></div></div>`;
+  const vb=t=>{const ids=v.verbs.map(x=>x.id+":"+t);const L=ids.filter(i=>(p.verbs[i]||{weeks:[]}).weeks.length>=3).length;return [L,ids.length];};
+  let h=`<div class="stat" style="margin-bottom:14px"><b>${base} из ${N} · ${Math.round(100*base/N)}%</b><span>словарный запас: слова в базе (верно в обе стороны)</span></div>`;
+  h+=bar("Входной тест: испанский → русский",pes,N,`пройдено ${pes} из ${N} · верно ${okes}`);
+  h+=bar("Входной тест: русский → испанский",pru,N,`пройдено ${pru} из ${N} · верно ${okru}`);
+  h+=bar("Учу (не в базе после теста)",learning,N,`${learning} слов · нужно 3 проверки в обе стороны за 30 дней`);
+  [["presente","Глаголы: настоящее"],["perfecto","Глаголы: прошедшее (he hecho)"],["futuro","Глаголы: будущее (haré)"]].forEach(([t,n])=>{const [L,T]=vb(t);h+=bar(n,L,T,`выучено ${L} из ${T}`);});
+  document.getElementById("a1test").innerHTML=h;
 }).catch(()=>{document.getElementById("a1test").textContent="Не удалось загрузить тест.";});
 </script>
 </body>

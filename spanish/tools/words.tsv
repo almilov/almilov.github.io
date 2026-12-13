@@ -86,6 +86,7 @@ tercero	третий
 último	последний
 la mitad	половина
 el número	номер, число
+dieciséis	шестнадцать
 # Время и календарь
 el día	день
 la semana	неделя
@@ -172,6 +173,9 @@ el señor	господин
 la señora	госпожа, дама
 el vecino	сосед
 el compañero	коллега, товарищ
+la esposa	супруга, жена
+el nieto	внук
+el sobrino	племянник
 # Тело и здоровье
 el cuerpo	тело
 la cabeza	голова
@@ -199,6 +203,10 @@ enfermo	больной
 sano	здоровый
 cansado	усталый
 la fiebre	температура, жар
+el estómago	желудок, живот
+el cuello	шея
+la rodilla	колено
+el hombro	плечо
 # Одежда
 la ropa	одежда
 la camisa	рубашка
@@ -218,6 +226,10 @@ las gafas	очки
 el bolso	сумка
 la mochila	рюкзак
 la talla	размер
+la gorra	кепка
+el cinturón	ремень
+la bufanda	шарф
+los guantes	перчатки
 # Цвета
 el color	цвет
 rojo	красный
@@ -230,6 +242,8 @@ gris	серый
 marrón	коричневый
 naranja	оранжевый
 rosa	розовый
+de piel	кожаный
+de madera	деревянный
 # Еда и напитки
 la comida	еда; обед
 el desayuno	завтрак
@@ -338,6 +352,7 @@ el móvil	мобильный телефон
 el calentador	обогреватель, бойлер
 el despertador	будильник
 la planta	растение
+el gel de ducha	гель для душа
 # Город и места
 la ciudad	город
 el pueblo	деревня, посёлок
@@ -378,6 +393,11 @@ el edificio	здание
 la esquina	угол (улицы)
 el mapa	карта
 la dirección	адрес; направление
+la iglesia	церковь
+el semáforo	светофор
+el puerto	порт
+el ayuntamiento	мэрия
+el aparcamiento	парковка
 # Транспорт и поездки
 el coche	машина
 el autobús	автобус
@@ -406,6 +426,8 @@ rápido	быстрый
 lento	медленный
 cerca	близко
 lejos	далеко
+el camión	грузовик
+la carretera	шоссе
 # Работа и учёба
 el trabajo	работа
 la empresa	компания, фирма
@@ -442,6 +464,10 @@ la página	страница
 el papel	бумага; роль
 el problema	проблема
 la idea	идея
+el cliente	клиент
+el sueldo	зарплата
+la tarea	задание
+la guerra	война
 # Профессии
 el enfermero	медбрат
 el abogado	юрист, адвокат
@@ -478,6 +504,13 @@ internet	интернет
 el partido	матч
 el equipo	команда
 el regalo	подарок
+el espectáculo	спектакль, шоу
+la temporada	сезон (сериала)
+el dibujo animado	мультфильм
+el documental	документальный фильм
+la comedia	комедия
+ir de compras	ходить по магазинам
+navegar por internet	сидеть в интернете
 # Природа и погода
 el tiempo	погода; время
 el sol	солнце
@@ -502,6 +535,14 @@ el gato	кошка, кот
 el pájaro	птица
 el caballo	лошадь
 el pez	рыба (живая)
+nieva	идёт снег
+hace buen tiempo	хорошая погода
+hace sol	солнечно
+está nublado	облачно
+el grado	градус
+húmedo	влажный
+el loro	попугай
+el lobo	волк
 # Прилагательные
 grande	большой
 pequeño	маленький
@@ -615,6 +656,9 @@ casi	почти
 otra vez	снова
 juntos	вместе
 hay	есть, имеется
+al mismo tiempo	одновременно
+a ninguna parte	никуда
+chulo	классный, крутой
 # Глаголы
 ser	быть (постоянное)
 estar	быть, находиться
@@ -717,3 +761,7 @@ sentir	чувствовать
 mostrar	показывать
 romper	разбивать, ломать
 usar	использовать
+dibujar	рисовать
+cambiarse	переодеваться
+secarse	вытираться
+sacar	доставать; получать (права)

@@ -519,6 +519,12 @@
 "cat": "Числа"
 },
 {
+"id": "w-dieciséis",
+"es": "dieciséis",
+"ru": "шестнадцать",
+"cat": "Числа"
+},
+{
 "id": "w-el-día",
 "es": "el día",
 "ru": "день",
@@ -1023,6 +1029,24 @@
 "cat": "Семья и люди"
 },
 {
+"id": "w-la-esposa",
+"es": "la esposa",
+"ru": "супруга, жена",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-nieto",
+"es": "el nieto",
+"ru": "внук",
+"cat": "Семья и люди"
+},
+{
+"id": "w-el-sobrino",
+"es": "el sobrino",
+"ru": "племянник",
+"cat": "Семья и люди"
+},
+{
 "id": "w-el-cuerpo",
 "es": "el cuerpo",
 "ru": "тело",
@@ -1179,6 +1203,30 @@
 "cat": "Тело и здоровье"
 },
 {
+"id": "w-el-estómago",
+"es": "el estómago",
+"ru": "желудок, живот",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-el-cuello",
+"es": "el cuello",
+"ru": "шея",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-la-rodilla",
+"es": "la rodilla",
+"ru": "колено",
+"cat": "Тело и здоровье"
+},
+{
+"id": "w-el-hombro",
+"es": "el hombro",
+"ru": "плечо",
+"cat": "Тело и здоровье"
+},
+{
 "id": "w-la-ropa",
 "es": "la ropa",
 "ru": "одежда",
@@ -1287,6 +1335,30 @@
 "cat": "Одежда"
 },
 {
+"id": "w-la-gorra",
+"es": "la gorra",
+"ru": "кепка",
+"cat": "Одежда"
+},
+{
+"id": "w-el-cinturón",
+"es": "el cinturón",
+"ru": "ремень",
+"cat": "Одежда"
+},
+{
+"id": "w-la-bufanda",
+"es": "la bufanda",
+"ru": "шарф",
+"cat": "Одежда"
+},
+{
+"id": "w-los-guantes",
+"es": "los guantes",
+"ru": "перчатки",
+"cat": "Одежда"
+},
+{
 "id": "w-el-color",
 "es": "el color",
 "ru": "цвет",
@@ -1350,6 +1422,18 @@
 "id": "w-rosa",
 "es": "rosa",
 "ru": "розовый",
+"cat": "Цвета"
+},
+{
+"id": "w-de-piel",
+"es": "de piel",
+"ru": "кожаный",
+"cat": "Цвета"
+},
+{
+"id": "w-de-madera",
+"es": "de madera",
+"ru": "деревянный",
 "cat": "Цвета"
 },
 {
@@ -1989,6 +2073,12 @@
 "cat": "Дом"
 },
 {
+"id": "w-el-gel-de-ducha",
+"es": "el gel de ducha",
+"ru": "гель для душа",
+"cat": "Дом"
+},
+{
 "id": "w-la-ciudad",
 "es": "la ciudad",
 "ru": "город",
@@ -2223,6 +2313,36 @@
 "cat": "Город и места"
 },
 {
+"id": "w-la-iglesia",
+"es": "la iglesia",
+"ru": "церковь",
+"cat": "Город и места"
+},
+{
+"id": "w-el-semáforo",
+"es": "el semáforo",
+"ru": "светофор",
+"cat": "Город и места"
+},
+{
+"id": "w-el-puerto",
+"es": "el puerto",
+"ru": "порт",
+"cat": "Город и места"
+},
+{
+"id": "w-el-ayuntamiento",
+"es": "el ayuntamiento",
+"ru": "мэрия",
+"cat": "Город и места"
+},
+{
+"id": "w-el-aparcamiento",
+"es": "el aparcamiento",
+"ru": "парковка",
+"cat": "Город и места"
+},
+{
 "id": "w-el-coche",
 "es": "el coche",
 "ru": "машина",
@@ -2382,6 +2502,18 @@
 "id": "w-lejos",
 "es": "lejos",
 "ru": "далеко",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-el-camión",
+"es": "el camión",
+"ru": "грузовик",
+"cat": "Транспорт и поездки"
+},
+{
+"id": "w-la-carretera",
+"es": "la carretera",
+"ru": "шоссе",
 "cat": "Транспорт и поездки"
 },
 {
@@ -2595,6 +2727,30 @@
 "cat": "Работа и учёба"
 },
 {
+"id": "w-el-cliente",
+"es": "el cliente",
+"ru": "клиент",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-el-sueldo",
+"es": "el sueldo",
+"ru": "зарплата",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-la-tarea",
+"es": "la tarea",
+"ru": "задание",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-la-guerra",
+"es": "la guerra",
+"ru": "война",
+"cat": "Работа и учёба"
+},
+{
 "id": "w-el-enfermero",
 "es": "el enfermero",
 "ru": "медбрат",
@@ -2799,6 +2955,48 @@
 "cat": "Досуг"
 },
 {
+"id": "w-el-espectáculo",
+"es": "el espectáculo",
+"ru": "спектакль, шоу",
+"cat": "Досуг"
+},
+{
+"id": "w-la-temporada",
+"es": "la temporada",
+"ru": "сезон (сериала)",
+"cat": "Досуг"
+},
+{
+"id": "w-el-dibujo-animado",
+"es": "el dibujo animado",
+"ru": "мультфильм",
+"cat": "Досуг"
+},
+{
+"id": "w-el-documental",
+"es": "el documental",
+"ru": "документальный фильм",
+"cat": "Досуг"
+},
+{
+"id": "w-la-comedia",
+"es": "la comedia",
+"ru": "комедия",
+"cat": "Досуг"
+},
+{
+"id": "w-ir-de-compras",
+"es": "ir de compras",
+"ru": "ходить по магазинам",
+"cat": "Досуг"
+},
+{
+"id": "w-navegar-por-internet",
+"es": "navegar por internet",
+"ru": "сидеть в интернете",
+"cat": "Досуг"
+},
+{
 "id": "w-el-tiempo",
 "es": "el tiempo",
 "ru": "погода; время",
@@ -2934,6 +3132,54 @@
 "id": "w-el-pez",
 "es": "el pez",
 "ru": "рыба (живая)",
+"cat": "Природа и погода"
+},
+{
+"id": "w-nieva",
+"es": "nieva",
+"ru": "идёт снег",
+"cat": "Природа и погода"
+},
+{
+"id": "w-hace-buen-tiempo",
+"es": "hace buen tiempo",
+"ru": "хорошая погода",
+"cat": "Природа и погода"
+},
+{
+"id": "w-hace-sol",
+"es": "hace sol",
+"ru": "солнечно",
+"cat": "Природа и погода"
+},
+{
+"id": "w-está-nublado",
+"es": "está nublado",
+"ru": "облачно",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-grado",
+"es": "el grado",
+"ru": "градус",
+"cat": "Природа и погода"
+},
+{
+"id": "w-húmedo",
+"es": "húmedo",
+"ru": "влажный",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-loro",
+"es": "el loro",
+"ru": "попугай",
+"cat": "Природа и погода"
+},
+{
+"id": "w-el-lobo",
+"es": "el lobo",
+"ru": "волк",
 "cat": "Природа и погода"
 },
 {
@@ -3603,6 +3849,24 @@
 "cat": "Наречия, предлоги, связки"
 },
 {
+"id": "w-al-mismo-tiempo",
+"es": "al mismo tiempo",
+"ru": "одновременно",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-a-ninguna-parte",
+"es": "a ninguna parte",
+"ru": "никуда",
+"cat": "Наречия, предлоги, связки"
+},
+{
+"id": "w-chulo",
+"es": "chulo",
+"ru": "классный, крутой",
+"cat": "Наречия, предлоги, связки"
+},
+{
 "id": "w-ser",
 "es": "ser",
 "ru": "быть (постоянное)",
@@ -4206,6 +4470,30 @@
 "id": "w-usar",
 "es": "usar",
 "ru": "использовать",
+"cat": "Глаголы"
+},
+{
+"id": "w-dibujar",
+"es": "dibujar",
+"ru": "рисовать",
+"cat": "Глаголы"
+},
+{
+"id": "w-cambiarse",
+"es": "cambiarse",
+"ru": "переодеваться",
+"cat": "Глаголы"
+},
+{
+"id": "w-secarse",
+"es": "secarse",
+"ru": "вытираться",
+"cat": "Глаголы"
+},
+{
+"id": "w-sacar",
+"es": "sacar",
+"ru": "доставать; получать (права)",
 "cat": "Глаголы"
 }
 ]
