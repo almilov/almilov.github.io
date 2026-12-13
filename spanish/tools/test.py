@@ -16,6 +16,7 @@
   python3 tools/test.py next place-es 20    входной тест исп.→рус.
   python3 tools/test.py next place-ru 20    входной тест рус.→исп. устно
   python3 tools/test.py next place-wr 20    входной тест рус.→исп. письменно, с артиклем
+  python3 tools/test.py next place-ruwr 20  объединённый: говорит и пишет одновременно (запись: place ru и place wr)
   python3 tools/test.py next pairs 20       парная проверка слов не из базы
   python3 tools/test.py next place-es 10 phrases  то же для фраз (id p-...)
   python3 tools/test.py next verbs 5
@@ -153,6 +154,12 @@ def nxt(kind, n, today, which="words"):
                     out.append(u)
         print("\n".join(out[:n]))
         return
+    if kind == "place-ruwr":
+        # объединённый тест: рус→исп устно и письменно одновременно
+        out = [w for w in W if not {"ru", "wr"} <= set(p["words"].get(w, {}).get("place", {}))]
+        for w in out[:n]:
+            print(f'{w}\t{W[w]["es"]}\t{W[w]["ru"]}')
+        return
     if kind in ("place-es", "place-ru", "place-wr"):
         d = kind[-2:]
         out = [w for w in W if d not in p["words"].get(w, {}).get("place", {})]
@@ -177,6 +184,19 @@ def stats1(which):
     for d, n in (("es", "устно исп→рус"), ("ru", "устно рус→исп"), ("wr", "письменно рус→исп")):
         k = sum(1 for w in W if d in p["words"].get(w, {}).get("place", {}))
         print(f"входной тест {n}: {k}/{len(W)}")
+    L = {"green": 0, "yellow": 0, "red": 0, "grey": 0}
+    for w in W:
+        L[light(p["words"].get(w))] += 1
+    print(f'светофор: зелёный {L["green"]}, жёлтый {L["yellow"]}, красный {L["red"]}, не проверено {L["grey"]}')
+
+
+def light(it):
+    """зелёный: верно все 3; жёлтый: верно 1-2; красный: проверено, верных нет."""
+    pl = (it or {}).get("place", {})
+    if not pl:
+        return "grey"
+    k = sum(1 for d in DIRS if pl.get(d) is True)
+    return "green" if k == 3 else "yellow" if k else "red"
 
 
 def args(a):

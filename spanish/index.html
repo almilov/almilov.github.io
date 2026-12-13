@@ -73,7 +73,7 @@
 
   <section class="card">
     <h2>Словарный запас, фразы и глаголы A1</h2>
-    <p class="ru" style="margin-bottom:12px">Входной тест в три стороны: устно исп.→рус., устно рус.→исп., письменно рус.→исп. с артиклем. Верно во всех трёх = сразу в базе. Остальные слова: 3 проверки за 30 дней. Список пополняется словами с уроков.</p>
+    <p class="ru" style="margin-bottom:12px">Входной тест в три стороны: устно исп.→рус., затем рус.→исп. устно и письменно одновременно (письменно засчитывается только с артиклем). Верно во всех трёх = сразу в базе. Остальные слова: 3 проверки за 30 дней. Список пополняется словами с уроков.</p>
     <div id="a1test"></div>
     <p style="margin-top:12px"><a href="a1.html" style="color:var(--olive);font-weight:700">Все слова, фразы и глаголы →</a></p>
   </section>
@@ -149,6 +149,13 @@ Promise.all(["words.json","verbs.json","progress.json","phrases.json"].map(f=>fe
   const vb=t=>{const ids=v.verbs.map(x=>x.id+":"+t);const L=ids.filter(i=>(p.verbs[i]||{weeks:[]}).weeks.length>=3).length;return [L,ids.length];};
   let h=`<div class="stat" style="margin-bottom:14px"><b>${base} из ${N} · ${Math.round(100*base/N)}%</b><span>словарный запас: слова в базе (верно во всех трёх проверках)</span></div>`;
   [["es","Входной тест: устно, испанский → русский"],["ru","Входной тест: устно, русский → испанский"],["wr","Входной тест: письменно, русский → испанский (с артиклем)"]].forEach(([d,n])=>{h+=bar(n,cnt(d),N,`пройдено ${cnt(d)} из ${N} · верно ${ok(d)}`);});
+  const LC={green:"#5E8C3A",yellow:"#D9A62E",red:"#C0533A",grey:"#BDB8A6"};
+  const light=t=>{const q=t.place||{};if(!Object.keys(q).length)return"grey";const k=["es","ru","wr"].filter(d=>q[d]===true).length;return k===3?"green":k?"yellow":"red";};
+  const lights=L=>{const c={green:0,yellow:0,red:0,grey:0};L.forEach(x=>c[light(it(x.id))]++);const n=L.length;
+    return `<div class="bar" style="display:flex;overflow:hidden">${["green","yellow","red","grey"].map(k=>`<i style="width:${100*c[k]/n}%;background:${LC[k]};border-radius:0"></i>`).join("")}</div>
+    <div class="ru" style="margin:6px 0 14px;font-size:14px">🟢 все три верно: ${c.green} · 🟡 верно 1 или 2 из 3: ${c.yellow} · 🔴 ни одного верного: ${c.red} · ⚪ не проверено: ${c.grey}</div>`;};
+  h+=`<div class="lvl-head" style="margin-top:4px">Светофор: слова</div>`+lights(w.words);
+  h+=`<div class="lvl-head">Светофор: фразы</div>`+lights(ph.phrases);
   h+=bar("Учу (не в базе после теста)",learning,N,`${learning} слов · нужно 3 проверки во всех трёх видах за 30 дней`);
   const PN=ph.phrases.length, pb=ph.phrases.filter(x=>it(x.id).base).length, pt=ph.phrases.filter(x=>Object.keys(it(x.id).place||{}).length).length;
   h+=bar("Фразы: в базе",pb,PN,`${pb} из ${PN} · начат тест у ${pt}`);

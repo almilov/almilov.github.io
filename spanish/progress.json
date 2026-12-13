@@ -4507,6 +4507,888 @@
    },
    "checks": [],
    "base": null
+  },
+  "w-ella": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-ustedes": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-ochenta": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-noventa": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-último": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-reloj": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-gente": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-salud": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-caliente": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-dulce": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-salado": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-despertador": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-pared": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-país": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-dirección": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-frase": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-ejemplo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-página": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-papel": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-escritor": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-espectáculo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-personaje": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-calor": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-divertido": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-cuando": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-cada": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-tú": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-él": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-para-qué": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-cero": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-trece": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-un-millón": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-número": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-los-hijos": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-novia": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-hombre": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-niña": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-bebé": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-persona": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-señor": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-relación": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-amor": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-limón": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-menú": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-frío": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-habitación": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-terraza": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-balcón": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-fregadero": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-escuela": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-piscina": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-edificio": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-problema": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-idea": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-guitarra": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-documental": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-comedia": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-bueno": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-malo": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-inteligente": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-importante": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-posible": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-igual": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-diferente": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-famoso": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-bastante": {
+   "place": {
+    "es": true
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-encantado": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-buen-provecho": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-salud": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-setenta": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-a-menudo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-fecha": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-mochila": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-talla": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-helado": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-botella": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-sed": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-almohada": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-toalla": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-planta": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-esquina": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-camino": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-empleado": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-guerra": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-cantante": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-noticia": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-temporada": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-lleno": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-vacío": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-peligroso": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-mismo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-mejor": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-peor": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-seguro": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-tampoco": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-casi": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-otra-vez": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-demasiado": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-oír": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-costar": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-doler": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-sentarse": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-nacer": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-deber": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-sacar": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-soñar": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-vuestro": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-segundo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-tercero": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-color": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-almuerzo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-pera": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-pastel": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-bocadillo": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-taza": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-lavadora": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-gimnasio": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-la-gasolina": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-lápiz": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-vendedor": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-periodista": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-juego": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-ir-de-compras": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-el-tráiler": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-abierto": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-cerrado": {
+   "place": {
+    "es": false
+   },
+   "checks": [],
+   "base": null
   }
  },
  "verbs": {},
@@ -4558,6 +5440,12 @@
    "kind": "place-es",
    "ok": 29,
    "fail": 31
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "place-es",
+   "ok": 66,
+   "fail": 60
   }
  ],
  "rules": {
