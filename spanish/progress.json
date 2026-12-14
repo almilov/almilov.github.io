@@ -6281,13 +6281,6 @@
    "checks": [],
    "base": null
   },
-  "w-la-cartelera": {
-   "place": {
-    "es": false
-   },
-   "checks": [],
-   "base": null
-  },
   "w-el-género": {
    "place": {
     "es": false
