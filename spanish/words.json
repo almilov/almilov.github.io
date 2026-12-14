@@ -2187,6 +2187,12 @@
 "cat": "Дом"
 },
 {
+"id": "w-el-aire-acondicionado",
+"es": "el aire acondicionado",
+"ru": "кондиционер",
+"cat": "Дом"
+},
+{
 "id": "w-el-despertador",
 "es": "el despertador",
 "ru": "будильник",
