@@ -2793,6 +2793,18 @@
 "cat": "Работа и учёба"
 },
 {
+"id": "w-la-cartera",
+"es": "la cartera",
+"ru": "кошелёк",
+"cat": "Работа и учёба"
+},
+{
+"id": "w-la-moneda",
+"es": "la moneda",
+"ru": "монета",
+"cat": "Работа и учёба"
+},
+{
 "id": "w-el-precio",
 "es": "el precio",
 "ru": "цена",
