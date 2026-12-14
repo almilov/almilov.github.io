@@ -1419,6 +1419,12 @@
 "cat": "Одежда"
 },
 {
+"id": "w-la-esterilla-de-pilates",
+"es": "la esterilla de pilates",
+"ru": "коврик для пилатеса",
+"cat": "Одежда"
+},
+{
 "id": "w-los-calcetines",
 "es": "los calcetines",
 "ru": "носки",
