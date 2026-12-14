@@ -842,12 +842,11 @@
   "w-el-coche": {
    "place": {
     "es": true,
-    "ru": true,
-    "wr": true
+    "ru": false,
+    "wr": false
    },
    "checks": [],
-   "base": "2026-12-14",
-   "via": "входной тест"
+   "base": null
   },
   "w-el-tren": {
    "place": {
@@ -6742,6 +6741,18 @@
    "kind": "place-wr",
    "ok": 59,
    "fail": 49
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "place-ru",
+   "ok": 0,
+   "fail": 1
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "place-wr",
+   "ok": 0,
+   "fail": 1
   }
  ],
  "rules": {
