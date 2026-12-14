@@ -2253,6 +2253,12 @@
 "cat": "Дом"
 },
 {
+"id": "w-el-secador-de-pelo",
+"es": "el secador de pelo",
+"ru": "фен",
+"cat": "Дом"
+},
+{
 "id": "w-el-cepillo-de-dientes",
 "es": "el cepillo de dientes",
 "ru": "зубная щётка",
