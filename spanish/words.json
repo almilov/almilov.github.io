@@ -2145,6 +2145,12 @@
 "cat": "Дом"
 },
 {
+"id": "w-el-detergente",
+"es": "el detergente",
+"ru": "стиральный порошок",
+"cat": "Дом"
+},
+{
 "id": "w-el-microondas",
 "es": "el microondas",
 "ru": "микроволновка",
