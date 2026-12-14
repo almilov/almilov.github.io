@@ -2247,6 +2247,12 @@
 "cat": "Дом"
 },
 {
+"id": "w-la-esponja",
+"es": "la esponja",
+"ru": "мочалка, губка",
+"cat": "Дом"
+},
+{
 "id": "w-el-cepillo-de-dientes",
 "es": "el cepillo de dientes",
 "ru": "зубная щётка",
