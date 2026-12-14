@@ -1783,6 +1783,35 @@
 ]
 },
 {
+"id": "v-ponerse",
+"inf": "ponerse",
+"ru": "становиться (каким-то); надевать",
+"presente": [
+"me pongo",
+"te pones",
+"se pone",
+"nos ponemos",
+"os ponéis",
+"se ponen"
+],
+"perfecto": [
+"me he puesto",
+"te has puesto",
+"se ha puesto",
+"nos hemos puesto",
+"os habéis puesto",
+"se han puesto"
+],
+"futuro": [
+"me pondré",
+"te pondrás",
+"se pondrá",
+"nos pondremos",
+"os pondréis",
+"se pondrán"
+]
+},
+{
 "id": "v-dar",
 "inf": "dar",
 "ru": "давать",

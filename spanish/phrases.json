@@ -204,6 +204,11 @@
 "id": "p-puedo-verla",
 "es": "¿Puedo verla?",
 "ru": "Можно мне её посмотреть?"
+},
+{
+"id": "p-se-pone-enfermo",
+"es": "Se pone enfermo.",
+"ru": "Он заболевает."
 }
 ]
 }
