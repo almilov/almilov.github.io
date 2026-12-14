@@ -2205,6 +2205,12 @@
 "cat": "Дом"
 },
 {
+"id": "w-el-cepillo-de-dientes",
+"es": "el cepillo de dientes",
+"ru": "зубная щётка",
+"cat": "Дом"
+},
+{
 "id": "w-la-contraseña",
 "es": "la contraseña",
 "ru": "пароль",
