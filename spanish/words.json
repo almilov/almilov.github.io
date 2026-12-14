@@ -2151,6 +2151,18 @@
 "cat": "Дом"
 },
 {
+"id": "w-la-olla",
+"es": "la olla",
+"ru": "кастрюля",
+"cat": "Дом"
+},
+{
+"id": "w-el-hervidor",
+"es": "el hervidor",
+"ru": "чайник (электрический)",
+"cat": "Дом"
+},
+{
 "id": "w-el-fregadero",
 "es": "el fregadero",
 "ru": "кухонная раковина",
