@@ -247,10 +247,13 @@
   },
   "w-el-hermano": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-la-hermana": {
    "place": {
@@ -289,10 +292,13 @@
   },
   "w-los-padres": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-el-novio": {
    "place": {
@@ -317,10 +323,13 @@
   },
   "w-la-abuela": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-la-cabeza": {
    "place": {
@@ -450,7 +459,9 @@
   },
   "w-el-pollo": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -478,7 +489,9 @@
   },
   "w-la-naranja": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -548,10 +561,13 @@
   },
   "w-la-ventana": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-la-cama": {
    "place": {
@@ -583,7 +599,9 @@
   },
   "w-la-llave": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -604,10 +622,13 @@
   },
   "w-la-nevera": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-la-ducha": {
    "place": {
@@ -828,7 +849,9 @@
   },
   "w-el-billete": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -891,7 +914,9 @@
   },
   "w-el-profesor": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -1227,7 +1252,9 @@
   },
   "w-cuarenta": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
    "base": null
@@ -1416,7 +1443,9 @@
   },
   "w-el-suelo": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -1437,7 +1466,9 @@
   },
   "w-la-escalera": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -1815,10 +1846,13 @@
   },
   "w-pobre": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-delgado": {
    "place": {
@@ -1920,10 +1954,13 @@
   },
   "w-a-veces": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-nunca": {
    "place": {
@@ -2739,10 +2776,13 @@
   },
   "w-la-semana": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-el-mes": {
    "place": {
@@ -2795,10 +2835,13 @@
   },
   "w-el-lunes": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-el-martes": {
    "place": {
@@ -2914,10 +2957,13 @@
   },
   "w-noviembre": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-diciembre": {
    "place": {
@@ -2963,10 +3009,13 @@
   },
   "w-rojo": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-azul": {
    "place": {
@@ -2977,10 +3026,13 @@
   },
   "w-verde": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-amarillo": {
    "place": {
@@ -3033,17 +3085,23 @@
   },
   "w-el-gato": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-el-caballo": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-el-pájaro": {
    "place": {
@@ -3138,10 +3196,13 @@
   },
   "w-la-isla": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-la-luna": {
    "place": {
@@ -3383,10 +3444,13 @@
   },
   "w-juntos": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-el-precio": {
    "place": {
@@ -3418,10 +3482,13 @@
   },
   "w-el-mercado": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-la-bolsa": {
    "place": {
@@ -3495,7 +3562,9 @@
   },
   "w-el-error": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -3530,7 +3599,9 @@
   },
   "w-el-queso": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -3572,7 +3643,9 @@
   },
   "w-el-desayuno": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -3586,7 +3659,9 @@
   },
   "w-el-pescado": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -3607,14 +3682,18 @@
   },
   "w-el-vaso": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-la-cuchara": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -3656,7 +3735,9 @@
   },
   "w-pronto": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -3670,7 +3751,9 @@
   },
   "w-el-perro": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
    "base": null
@@ -3691,42 +3774,54 @@
   },
   "w-el-lobo": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-el-oso": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
    "base": null
   },
   "w-el-bosque": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-el-lago": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-el-cielo": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-la-estrella": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -3740,7 +3835,9 @@
   },
   "w-la-arena": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -3761,7 +3858,9 @@
   },
   "w-por-qué": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
    "base": null
@@ -3810,7 +3909,9 @@
   },
   "w-fuera": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -3824,7 +3925,9 @@
   },
   "w-el-cambio": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -3887,7 +3990,9 @@
   },
   "w-triste": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
    "base": null
@@ -3957,7 +4062,9 @@
   },
   "w-el-mediodía": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -3985,14 +4092,19 @@
   },
   "w-la-mujer": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-el-vecino": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -4041,14 +4153,18 @@
   },
   "w-la-boda": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
    "base": null
   },
   "w-quinientos": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -4076,7 +4192,9 @@
   },
   "w-la-contraseña": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -4097,7 +4215,9 @@
   },
   "w-el-cargador": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -4188,7 +4308,9 @@
   },
   "w-abrazar": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -4328,14 +4450,18 @@
   },
   "w-gritar": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-sonreír": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -4349,7 +4475,9 @@
   },
   "w-odiar": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -4363,7 +4491,9 @@
   },
   "w-enamorarse": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -4412,28 +4542,36 @@
   },
   "w-la-frontera": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-el-equipaje": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-la-salida": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-la-llegada": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -4447,14 +4585,18 @@
   },
   "w-la-canción": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-las-palomitas": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -4573,7 +4715,9 @@
   },
   "w-dulce": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -4664,7 +4808,9 @@
   },
   "w-el-calor": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -4720,10 +4866,13 @@
   },
   "w-trece": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-un-millón": {
    "place": {
@@ -4762,7 +4911,9 @@
   },
   "w-la-niña": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -4804,7 +4955,9 @@
   },
   "w-el-limón": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -4867,10 +5020,13 @@
   },
   "w-el-edificio": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-el-problema": {
    "place": {
@@ -5000,7 +5156,9 @@
   },
   "w-a-menudo": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -5014,7 +5172,9 @@
   },
   "w-la-mochila": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -5028,56 +5188,72 @@
   },
   "w-el-helado": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-la-botella": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-la-sed": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-la-almohada": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-la-toalla": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-la-planta": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-la-esquina": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-el-camino": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -5105,7 +5281,9 @@
   },
   "w-la-noticia": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -5119,21 +5297,27 @@
   },
   "w-lleno": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-vacío": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-peligroso": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -5161,7 +5345,9 @@
   },
   "w-seguro": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -5175,7 +5361,9 @@
   },
   "w-casi": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -5189,7 +5377,9 @@
   },
   "w-demasiado": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -5315,14 +5505,18 @@
   },
   "w-la-lavadora": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
   },
   "w-el-gimnasio": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -5336,7 +5530,9 @@
   },
   "w-el-lápiz": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -5385,7 +5581,9 @@
   },
   "w-cerrado": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -5448,7 +5646,9 @@
   },
   "w-el-chocolate": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -5476,10 +5676,13 @@
   },
   "w-el-piso": {
    "place": {
-    "es": true
+    "es": true,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
-   "base": null
+   "base": "2026-12-14",
+   "via": "входной тест"
   },
   "w-el-apartamento": {
    "place": {
@@ -5833,7 +6036,9 @@
   },
   "w-la-luna-de-miel": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -6008,7 +6213,9 @@
   },
   "w-enfrente-de": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -6050,7 +6257,9 @@
   },
   "w-todavía-no": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -6078,7 +6287,9 @@
   },
   "w-normalmente": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": true,
+    "wr": true
    },
    "checks": [],
    "base": null
@@ -6127,7 +6338,9 @@
   },
   "w-secarse": {
    "place": {
-    "es": false
+    "es": false,
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -6156,6 +6369,14 @@
   "w-dirigir": {
    "place": {
     "es": false
+   },
+   "checks": [],
+   "base": null
+  },
+  "w-morado": {
+   "place": {
+    "ru": false,
+    "wr": false
    },
    "checks": [],
    "base": null
@@ -6228,6 +6449,18 @@
    "kind": "place-es",
    "ok": 19,
    "fail": 25
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "place-ru",
+   "ok": 32,
+   "fail": 65
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "place-wr",
+   "ok": 28,
+   "fail": 69
   }
  ],
  "rules": {
