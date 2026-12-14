@@ -3410,35 +3410,6 @@
 ]
 },
 {
-"id": "v-actuar",
-"inf": "actuar",
-"ru": "играть (роль)",
-"presente": [
-"actúo",
-"actúas",
-"actúa",
-"actuamos",
-"actuáis",
-"actúan"
-],
-"perfecto": [
-"he actuado",
-"has actuado",
-"ha actuado",
-"hemos actuado",
-"habéis actuado",
-"han actuado"
-],
-"futuro": [
-"actuaré",
-"actuarás",
-"actuará",
-"actuaremos",
-"actuaréis",
-"actuarán"
-]
-},
-{
 "id": "v-besarse",
 "inf": "besarse",
 "ru": "целоваться",
