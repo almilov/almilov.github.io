@@ -2301,6 +2301,12 @@
 "cat": "Дом"
 },
 {
+"id": "w-los-auriculares",
+"es": "los auriculares",
+"ru": "наушники",
+"cat": "Дом"
+},
+{
 "id": "w-la-red",
 "es": "la red",
 "ru": "сеть",
