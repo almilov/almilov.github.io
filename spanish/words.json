@@ -2565,6 +2565,12 @@
 "cat": "Город и места"
 },
 {
+"id": "w-el-paquete",
+"es": "el paquete",
+"ru": "посылка",
+"cat": "Город и места"
+},
+{
 "id": "w-el-edificio",
 "es": "el edificio",
 "ru": "здание",
