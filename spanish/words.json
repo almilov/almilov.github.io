@@ -1413,6 +1413,12 @@
 "cat": "Одежда"
 },
 {
+"id": "w-las-mancuernas",
+"es": "las mancuernas",
+"ru": "гантели",
+"cat": "Одежда"
+},
+{
 "id": "w-los-calcetines",
 "es": "los calcetines",
 "ru": "носки",
