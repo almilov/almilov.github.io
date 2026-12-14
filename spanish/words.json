@@ -2277,6 +2277,12 @@
 "cat": "Дом"
 },
 {
+"id": "w-la-pasta-de-dientes",
+"es": "la pasta de dientes",
+"ru": "зубная паста",
+"cat": "Дом"
+},
+{
 "id": "w-la-contraseña",
 "es": "la contraseña",
 "ru": "пароль",
