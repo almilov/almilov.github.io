@@ -2265,6 +2265,12 @@
 "cat": "Дом"
 },
 {
+"id": "w-la-barba",
+"es": "la barba",
+"ru": "борода; щетина",
+"cat": "Дом"
+},
+{
 "id": "w-el-cepillo-de-dientes",
 "es": "el cepillo de dientes",
 "ru": "зубная щётка",
@@ -5190,6 +5196,12 @@
 "id": "w-secarse",
 "es": "secarse",
 "ru": "вытираться",
+"cat": "Глаголы"
+},
+{
+"id": "w-afeitarse",
+"es": "afeitarse",
+"ru": "бриться",
 "cat": "Глаголы"
 },
 {

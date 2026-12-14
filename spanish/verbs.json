@@ -3062,6 +3062,35 @@
 ]
 },
 {
+"id": "v-afeitarse",
+"inf": "afeitarse",
+"ru": "бриться",
+"presente": [
+"me afeito",
+"te afeitas",
+"se afeita",
+"nos afeitamos",
+"os afeitáis",
+"se afeitan"
+],
+"perfecto": [
+"me he afeitado",
+"te has afeitado",
+"se ha afeitado",
+"nos hemos afeitado",
+"os habéis afeitado",
+"se han afeitado"
+],
+"futuro": [
+"me afeitaré",
+"te afeitarás",
+"se afeitará",
+"nos afeitaremos",
+"os afeitaréis",
+"se afeitarán"
+]
+},
+{
 "id": "v-sacar",
 "inf": "sacar",
 "ru": "доставать; получать (права)",
