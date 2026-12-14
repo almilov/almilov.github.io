@@ -2139,6 +2139,18 @@
 "cat": "Дом"
 },
 {
+"id": "w-el-microondas",
+"es": "el microondas",
+"ru": "микроволновка",
+"cat": "Дом"
+},
+{
+"id": "w-la-batidora",
+"es": "la batidora",
+"ru": "блендер",
+"cat": "Дом"
+},
+{
 "id": "w-el-fregadero",
 "es": "el fregadero",
 "ru": "кухонная раковина",
