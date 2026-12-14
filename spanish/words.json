@@ -2319,12 +2319,6 @@
 "cat": "Дом"
 },
 {
-"id": "w-la-batería-externa",
-"es": "la batería externa",
-"ru": "пауэрбанк (внешний аккумулятор)",
-"cat": "Дом"
-},
-{
 "id": "w-la-red",
 "es": "la red",
 "ru": "сеть",
