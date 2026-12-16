@@ -148,6 +148,11 @@ def main():
     ids = [w["id"] for w in words]
     assert len(ids) == len(set(ids)), "повтор id"
     json.dump({"persons": PRON, "words": words}, open(os.path.join(OUT, "words.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    ESSENTIAL = ("ser estar tener hacer ir poder querer decir saber venir ver dar poner salir llegar deber llevar "
+                 "hablar comer vivir trabajar necesitar gustar conocer pensar empezar volver dormir tomar buscar "
+                 "encontrar beber comprar escribir leer abrir entender jugar pagar preferir").split()
+    for v in verbs:
+        v["essential"] = v["inf"] in ESSENTIAL
     json.dump({"persons": PRON, "tenses": {"presente": "настоящее", "perfecto": "прошедшее (he hecho)", "futuro": "будущее (haré)"}, "verbs": verbs},
               open(os.path.join(OUT, "verbs.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     phrases = []

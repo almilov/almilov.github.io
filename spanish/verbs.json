@@ -40,7 +40,8 @@
 "seremos",
 "seréis",
 "serán"
-]
+],
+"essential": true
 },
 {
 "id": "v-estar",
@@ -69,7 +70,8 @@
 "estaremos",
 "estaréis",
 "estarán"
-]
+],
+"essential": true
 },
 {
 "id": "v-tener",
@@ -98,7 +100,8 @@
 "tendremos",
 "tendréis",
 "tendrán"
-]
+],
+"essential": true
 },
 {
 "id": "v-hacer",
@@ -127,7 +130,8 @@
 "haremos",
 "haréis",
 "harán"
-]
+],
+"essential": true
 },
 {
 "id": "v-ir",
@@ -156,7 +160,8 @@
 "iremos",
 "iréis",
 "irán"
-]
+],
+"essential": true
 },
 {
 "id": "v-venir",
@@ -185,7 +190,8 @@
 "vendremos",
 "vendréis",
 "vendrán"
-]
+],
+"essential": true
 },
 {
 "id": "v-poder",
@@ -214,7 +220,8 @@
 "podremos",
 "podréis",
 "podrán"
-]
+],
+"essential": true
 },
 {
 "id": "v-querer",
@@ -243,7 +250,8 @@
 "querremos",
 "querréis",
 "querrán"
-]
+],
+"essential": true
 },
 {
 "id": "v-saber",
@@ -272,7 +280,8 @@
 "sabremos",
 "sabréis",
 "sabrán"
-]
+],
+"essential": true
 },
 {
 "id": "v-conocer",
@@ -301,7 +310,8 @@
 "conoceremos",
 "conoceréis",
 "conocerán"
-]
+],
+"essential": true
 },
 {
 "id": "v-decir",
@@ -330,7 +340,8 @@
 "diremos",
 "diréis",
 "dirán"
-]
+],
+"essential": true
 },
 {
 "id": "v-hablar",
@@ -359,7 +370,8 @@
 "hablaremos",
 "hablaréis",
 "hablarán"
-]
+],
+"essential": true
 },
 {
 "id": "v-comer",
@@ -388,7 +400,8 @@
 "comeremos",
 "comeréis",
 "comerán"
-]
+],
+"essential": true
 },
 {
 "id": "v-beber",
@@ -417,7 +430,8 @@
 "beberemos",
 "beberéis",
 "beberán"
-]
+],
+"essential": true
 },
 {
 "id": "v-vivir",
@@ -446,7 +460,8 @@
 "viviremos",
 "viviréis",
 "vivirán"
-]
+],
+"essential": true
 },
 {
 "id": "v-trabajar",
@@ -475,7 +490,8 @@
 "trabajaremos",
 "trabajaréis",
 "trabajarán"
-]
+],
+"essential": true
 },
 {
 "id": "v-estudiar",
@@ -504,7 +520,8 @@
 "estudiaremos",
 "estudiaréis",
 "estudiarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-aprender",
@@ -533,7 +550,8 @@
 "aprenderemos",
 "aprenderéis",
 "aprenderán"
-]
+],
+"essential": false
 },
 {
 "id": "v-leer",
@@ -562,7 +580,8 @@
 "leeremos",
 "leeréis",
 "leerán"
-]
+],
+"essential": true
 },
 {
 "id": "v-escribir",
@@ -591,7 +610,8 @@
 "escribiremos",
 "escribiréis",
 "escribirán"
-]
+],
+"essential": true
 },
 {
 "id": "v-escuchar",
@@ -620,7 +640,8 @@
 "escucharemos",
 "escucharéis",
 "escucharán"
-]
+],
+"essential": false
 },
 {
 "id": "v-ver",
@@ -649,7 +670,8 @@
 "veremos",
 "veréis",
 "verán"
-]
+],
+"essential": true
 },
 {
 "id": "v-mirar",
@@ -678,7 +700,8 @@
 "miraremos",
 "miraréis",
 "mirarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-oír",
@@ -707,7 +730,8 @@
 "oiremos",
 "oiréis",
 "oirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-comprar",
@@ -736,7 +760,8 @@
 "compraremos",
 "compraréis",
 "comprarán"
-]
+],
+"essential": true
 },
 {
 "id": "v-vender",
@@ -765,7 +790,8 @@
 "venderemos",
 "venderéis",
 "venderán"
-]
+],
+"essential": false
 },
 {
 "id": "v-pagar",
@@ -794,7 +820,8 @@
 "pagaremos",
 "pagaréis",
 "pagarán"
-]
+],
+"essential": true
 },
 {
 "id": "v-costar",
@@ -823,7 +850,8 @@
 "costaremos",
 "costaréis",
 "costarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-abrir",
@@ -852,7 +880,8 @@
 "abriremos",
 "abriréis",
 "abrirán"
-]
+],
+"essential": true
 },
 {
 "id": "v-cerrar",
@@ -881,7 +910,8 @@
 "cerraremos",
 "cerraréis",
 "cerrarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-empezar",
@@ -910,7 +940,8 @@
 "empezaremos",
 "empezaréis",
 "empezarán"
-]
+],
+"essential": true
 },
 {
 "id": "v-terminar",
@@ -939,7 +970,8 @@
 "terminaremos",
 "terminaréis",
 "terminarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-llegar",
@@ -968,7 +1000,8 @@
 "llegaremos",
 "llegaréis",
 "llegarán"
-]
+],
+"essential": true
 },
 {
 "id": "v-salir",
@@ -997,7 +1030,8 @@
 "saldremos",
 "saldréis",
 "saldrán"
-]
+],
+"essential": true
 },
 {
 "id": "v-entrar",
@@ -1026,7 +1060,8 @@
 "entraremos",
 "entraréis",
 "entrarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-volver",
@@ -1055,7 +1090,8 @@
 "volveremos",
 "volveréis",
 "volverán"
-]
+],
+"essential": true
 },
 {
 "id": "v-llamar",
@@ -1084,7 +1120,8 @@
 "llamaremos",
 "llamaréis",
 "llamarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-llamarse",
@@ -1113,7 +1150,8 @@
 "nos llamaremos",
 "os llamaréis",
 "se llamarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-levantarse",
@@ -1142,7 +1180,8 @@
 "nos levantaremos",
 "os levantaréis",
 "se levantarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-acostarse",
@@ -1171,7 +1210,8 @@
 "nos acostaremos",
 "os acostaréis",
 "se acostarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-ducharse",
@@ -1200,7 +1240,8 @@
 "nos ducharemos",
 "os ducharéis",
 "se ducharán"
-]
+],
+"essential": false
 },
 {
 "id": "v-lavarse",
@@ -1229,7 +1270,8 @@
 "nos lavaremos",
 "os lavaréis",
 "se lavarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-vestirse",
@@ -1258,7 +1300,8 @@
 "nos vestiremos",
 "os vestiréis",
 "se vestirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-despertarse",
@@ -1287,7 +1330,8 @@
 "nos despertaremos",
 "os despertaréis",
 "se despertarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-sentarse",
@@ -1316,7 +1360,8 @@
 "nos sentaremos",
 "os sentaréis",
 "se sentarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-dormir",
@@ -1345,7 +1390,8 @@
 "dormiremos",
 "dormiréis",
 "dormirán"
-]
+],
+"essential": true
 },
 {
 "id": "v-desayunar",
@@ -1374,7 +1420,8 @@
 "desayunaremos",
 "desayunaréis",
 "desayunarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-cenar",
@@ -1403,7 +1450,8 @@
 "cenaremos",
 "cenaréis",
 "cenarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-cocinar",
@@ -1432,7 +1480,8 @@
 "cocinaremos",
 "cocinaréis",
 "cocinarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-limpiar",
@@ -1461,7 +1510,8 @@
 "limpiaremos",
 "limpiaréis",
 "limpiarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-jugar",
@@ -1490,7 +1540,8 @@
 "jugaremos",
 "jugaréis",
 "jugarán"
-]
+],
+"essential": true
 },
 {
 "id": "v-correr",
@@ -1519,7 +1570,8 @@
 "correremos",
 "correréis",
 "correrán"
-]
+],
+"essential": false
 },
 {
 "id": "v-nadar",
@@ -1548,7 +1600,8 @@
 "nadaremos",
 "nadaréis",
 "nadarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-bailar",
@@ -1577,7 +1630,8 @@
 "bailaremos",
 "bailaréis",
 "bailarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-cantar",
@@ -1606,7 +1660,8 @@
 "cantaremos",
 "cantaréis",
 "cantarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-viajar",
@@ -1635,7 +1690,8 @@
 "viajaremos",
 "viajaréis",
 "viajarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-caminar",
@@ -1664,7 +1720,8 @@
 "caminaremos",
 "caminaréis",
 "caminarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-pasear",
@@ -1693,7 +1750,8 @@
 "pasearemos",
 "pasearéis",
 "pasearán"
-]
+],
+"essential": false
 },
 {
 "id": "v-conducir",
@@ -1722,7 +1780,8 @@
 "conduciremos",
 "conduciréis",
 "conducirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-tomar",
@@ -1751,7 +1810,8 @@
 "tomaremos",
 "tomaréis",
 "tomarán"
-]
+],
+"essential": true
 },
 {
 "id": "v-poner",
@@ -1780,7 +1840,8 @@
 "pondremos",
 "pondréis",
 "pondrán"
-]
+],
+"essential": true
 },
 {
 "id": "v-ponerse",
@@ -1809,7 +1870,8 @@
 "nos pondremos",
 "os pondréis",
 "se pondrán"
-]
+],
+"essential": false
 },
 {
 "id": "v-dar",
@@ -1838,7 +1900,8 @@
 "daremos",
 "daréis",
 "darán"
-]
+],
+"essential": true
 },
 {
 "id": "v-traer",
@@ -1867,7 +1930,8 @@
 "traeremos",
 "traeréis",
 "traerán"
-]
+],
+"essential": false
 },
 {
 "id": "v-llevar",
@@ -1896,7 +1960,8 @@
 "llevaremos",
 "llevaréis",
 "llevarán"
-]
+],
+"essential": true
 },
 {
 "id": "v-buscar",
@@ -1925,7 +1990,8 @@
 "buscaremos",
 "buscaréis",
 "buscarán"
-]
+],
+"essential": true
 },
 {
 "id": "v-encontrar",
@@ -1954,7 +2020,8 @@
 "encontraremos",
 "encontraréis",
 "encontrarán"
-]
+],
+"essential": true
 },
 {
 "id": "v-perder",
@@ -1983,7 +2050,8 @@
 "perderemos",
 "perderéis",
 "perderán"
-]
+],
+"essential": false
 },
 {
 "id": "v-ganar",
@@ -2012,7 +2080,8 @@
 "ganaremos",
 "ganaréis",
 "ganarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-necesitar",
@@ -2041,7 +2110,8 @@
 "necesitaremos",
 "necesitaréis",
 "necesitarán"
-]
+],
+"essential": true
 },
 {
 "id": "v-esperar",
@@ -2070,7 +2140,8 @@
 "esperaremos",
 "esperaréis",
 "esperarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-ayudar",
@@ -2099,7 +2170,8 @@
 "ayudaremos",
 "ayudaréis",
 "ayudarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-preguntar",
@@ -2128,7 +2200,8 @@
 "preguntaremos",
 "preguntaréis",
 "preguntarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-contestar",
@@ -2157,7 +2230,8 @@
 "contestaremos",
 "contestaréis",
 "contestarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-entender",
@@ -2186,7 +2260,8 @@
 "entenderemos",
 "entenderéis",
 "entenderán"
-]
+],
+"essential": true
 },
 {
 "id": "v-pensar",
@@ -2215,7 +2290,8 @@
 "pensaremos",
 "pensaréis",
 "pensarán"
-]
+],
+"essential": true
 },
 {
 "id": "v-creer",
@@ -2244,7 +2320,8 @@
 "creeremos",
 "creeréis",
 "creerán"
-]
+],
+"essential": false
 },
 {
 "id": "v-preferir",
@@ -2273,7 +2350,8 @@
 "preferiremos",
 "preferiréis",
 "preferirán"
-]
+],
+"essential": true
 },
 {
 "id": "v-gustar",
@@ -2303,7 +2381,8 @@
 "os gustará",
 "les gustará"
 ],
-"note": "нравится (кому): форма для одного предмета; для нескольких: gustan, han gustado, gustarán"
+"note": "нравится (кому): форма для одного предмета; для нескольких: gustan, han gustado, gustarán",
+"essential": true
 },
 {
 "id": "v-encantar",
@@ -2333,7 +2412,8 @@
 "os encantará",
 "les encantará"
 ],
-"note": "нравится (кому): форма для одного предмета; для нескольких: gustan, han gustado, gustarán"
+"note": "нравится (кому): форма для одного предмета; для нескольких: gustan, han gustado, gustarán",
+"essential": false
 },
 {
 "id": "v-doler",
@@ -2363,7 +2443,8 @@
 "os dolerá",
 "les dolerá"
 ],
-"note": "нравится (кому): форма для одного предмета; для нескольких: gustan, han gustado, gustarán"
+"note": "нравится (кому): форма для одного предмета; для нескольких: gustan, han gustado, gustarán",
+"essential": false
 },
 {
 "id": "v-pedir",
@@ -2392,7 +2473,8 @@
 "pediremos",
 "pediréis",
 "pedirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-repetir",
@@ -2421,7 +2503,8 @@
 "repetiremos",
 "repetiréis",
 "repetirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-seguir",
@@ -2450,7 +2533,8 @@
 "seguiremos",
 "seguiréis",
 "seguirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-descansar",
@@ -2479,7 +2563,8 @@
 "descansaremos",
 "descansaréis",
 "descansarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-visitar",
@@ -2508,7 +2593,8 @@
 "visitaremos",
 "visitaréis",
 "visitarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-enseñar",
@@ -2537,7 +2623,8 @@
 "enseñaremos",
 "enseñaréis",
 "enseñarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-cambiar",
@@ -2566,7 +2653,8 @@
 "cambiaremos",
 "cambiaréis",
 "cambiarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-preparar",
@@ -2595,7 +2683,8 @@
 "prepararemos",
 "prepararéis",
 "prepararán"
-]
+],
+"essential": false
 },
 {
 "id": "v-recordar",
@@ -2624,7 +2713,8 @@
 "recordaremos",
 "recordaréis",
 "recordarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-olvidar",
@@ -2653,7 +2743,8 @@
 "olvidaremos",
 "olvidaréis",
 "olvidarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-morir",
@@ -2682,7 +2773,8 @@
 "moriremos",
 "moriréis",
 "morirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-nacer",
@@ -2711,7 +2803,8 @@
 "naceremos",
 "naceréis",
 "nacerán"
-]
+],
+"essential": false
 },
 {
 "id": "v-invitar",
@@ -2740,7 +2833,8 @@
 "invitaremos",
 "invitaréis",
 "invitarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-subir",
@@ -2769,7 +2863,8 @@
 "subiremos",
 "subiréis",
 "subirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-bajar",
@@ -2798,7 +2893,8 @@
 "bajaremos",
 "bajaréis",
 "bajarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-deber",
@@ -2827,7 +2923,8 @@
 "deberemos",
 "deberéis",
 "deberán"
-]
+],
+"essential": true
 },
 {
 "id": "v-elegir",
@@ -2856,7 +2953,8 @@
 "elegiremos",
 "elegiréis",
 "elegirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-sentir",
@@ -2885,7 +2983,8 @@
 "sentiremos",
 "sentiréis",
 "sentirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-mostrar",
@@ -2914,7 +3013,8 @@
 "mostraremos",
 "mostraréis",
 "mostrarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-romper",
@@ -2943,7 +3043,8 @@
 "romperemos",
 "romperéis",
 "romperán"
-]
+],
+"essential": false
 },
 {
 "id": "v-usar",
@@ -2972,7 +3073,8 @@
 "usaremos",
 "usaréis",
 "usarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-dibujar",
@@ -3001,7 +3103,8 @@
 "dibujaremos",
 "dibujaréis",
 "dibujarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-cambiarse",
@@ -3030,7 +3133,8 @@
 "nos cambiaremos",
 "os cambiaréis",
 "se cambiarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-secarse",
@@ -3059,7 +3163,8 @@
 "nos secaremos",
 "os secaréis",
 "se secarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-afeitarse",
@@ -3088,7 +3193,8 @@
 "nos afeitaremos",
 "os afeitaréis",
 "se afeitarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-sacar",
@@ -3117,7 +3223,8 @@
 "sacaremos",
 "sacaréis",
 "sacarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-lavar",
@@ -3146,7 +3253,8 @@
 "lavaremos",
 "lavaréis",
 "lavarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-gastar",
@@ -3175,7 +3283,8 @@
 "gastaremos",
 "gastaréis",
 "gastarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-ahorrar",
@@ -3204,7 +3313,8 @@
 "ahorraremos",
 "ahorraréis",
 "ahorrarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-montar",
@@ -3233,7 +3343,8 @@
 "montaremos",
 "montaréis",
 "montarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-celebrar",
@@ -3262,7 +3373,8 @@
 "celebraremos",
 "celebraréis",
 "celebrarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-mandar",
@@ -3291,7 +3403,8 @@
 "mandaremos",
 "mandaréis",
 "mandarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-enviar",
@@ -3320,7 +3433,8 @@
 "enviaremos",
 "enviaréis",
 "enviarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-construir",
@@ -3349,7 +3463,8 @@
 "construiremos",
 "construiréis",
 "construirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-crecer",
@@ -3378,7 +3493,8 @@
 "creceremos",
 "creceréis",
 "crecerán"
-]
+],
+"essential": false
 },
 {
 "id": "v-incluir",
@@ -3407,7 +3523,8 @@
 "incluiremos",
 "incluiréis",
 "incluirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-intentar",
@@ -3436,7 +3553,8 @@
 "intentaremos",
 "intentaréis",
 "intentarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-besarse",
@@ -3465,7 +3583,8 @@
 "nos besaremos",
 "os besaréis",
 "se besarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-dirigir",
@@ -3494,7 +3613,8 @@
 "dirigiremos",
 "dirigiréis",
 "dirigirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-descargar",
@@ -3523,7 +3643,8 @@
 "descargaremos",
 "descargaréis",
 "descargarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-reír",
@@ -3552,7 +3673,8 @@
 "reiremos",
 "reiréis",
 "reirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-llorar",
@@ -3581,7 +3703,8 @@
 "lloraremos",
 "lloraréis",
 "llorarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-gritar",
@@ -3610,7 +3733,8 @@
 "gritaremos",
 "gritaréis",
 "gritarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-sonreír",
@@ -3639,7 +3763,8 @@
 "sonreiremos",
 "sonreiréis",
 "sonreirán"
-]
+],
+"essential": false
 },
 {
 "id": "v-besar",
@@ -3668,7 +3793,8 @@
 "besaremos",
 "besaréis",
 "besarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-abrazar",
@@ -3697,7 +3823,8 @@
 "abrazaremos",
 "abrazaréis",
 "abrazarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-odiar",
@@ -3726,7 +3853,8 @@
 "odiaremos",
 "odiaréis",
 "odiarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-amar",
@@ -3755,7 +3883,8 @@
 "amaremos",
 "amaréis",
 "amarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-soñar",
@@ -3784,7 +3913,8 @@
 "soñaremos",
 "soñaréis",
 "soñarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-preocuparse",
@@ -3813,7 +3943,8 @@
 "nos preocuparemos",
 "os preocuparéis",
 "se preocuparán"
-]
+],
+"essential": false
 },
 {
 "id": "v-enamorarse",
@@ -3842,7 +3973,8 @@
 "nos enamoraremos",
 "os enamoraréis",
 "se enamorarán"
-]
+],
+"essential": false
 },
 {
 "id": "v-faltar",
@@ -3871,7 +4003,8 @@
 "faltaremos",
 "faltaréis",
 "faltarán"
-]
+],
+"essential": false
 }
 ]
 }

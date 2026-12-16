@@ -167,9 +167,13 @@ Promise.all(["words.json","verbs.json","progress.json","phrases.json"].map(f=>fe
   h+=bar("Учу (не в базе после теста)",learning,N,`${learning} слов · нужно 3 проверки во всех трёх видах за 30 дней`);
   const PN=ph.phrases.length, pb=ph.phrases.filter(x=>it(x.id).base).length, pt=ph.phrases.filter(x=>Object.keys(it(x.id).place||{}).length).length;
   h+=bar("Фразы: в базе",pb,PN,`${pb} из ${PN} · начат тест у ${pt}`);
-  const VF=p.vforms||{}, vst=k=>{const x=VF[k];if(!x)return"grey";if(x.last==="fail")return"red";return (x.checks||[]).length>=3?"green":"yellow";};
-  [["presente","Глаголы: настоящее"],["perfecto","Глаголы: прошедшее (he hecho)"],["futuro","Глаголы: будущее (haré)"]].forEach(([t,n])=>{const c={green:0,yellow:0,red:0,grey:0};v.verbs.forEach(x=>{for(let i=0;i<6;i++)c[vst(x.id+":"+t+":"+i)]++;});const T=v.verbs.length*6;
-    h+=`<div class="lvl" style="margin-bottom:12px"><div class="lvl-head">${n}<small>формы по лицам, подробно во вкладке «Глаголы»</small></div><div class="bar" style="display:flex;overflow:hidden">${["green","yellow","red"].map(k=>`<i style="width:${100*c[k]/T}%;background:${LC[k]};border-radius:0"></i>`).join("")}</div><div class="ru" style="font-size:14px">🟢 освоено ${c.green} · 🟡 учу ${c.yellow} · 🔴 ошибка ${c.red} · из ${T} форм</div></div>`;});
+  const VF=p.vforms||{}, fst=k=>{const x=VF[k];if(!x)return"";if(x.last==="fail")return"r";return (x.checks||[]).length>=3?"g":"y";};
+  const vt=(x,t)=>{const c=[0,1,2,3,4,5].map(i=>fst(x.id+":"+t+":"+i));if(c.includes("r"))return"red";if(c.every(y=>y==="g"))return"green";return c.some(y=>y)?"yellow":"grey";};
+  [["Основные глаголы",v.verbs.filter(x=>x.essential)],["Остальные глаголы",v.verbs.filter(x=>!x.essential)]].forEach(([gname,G])=>{
+    h+=`<div class="lvl-head" style="margin-top:4px">${gname} <small>${G.length}</small></div>`;
+    [["presente","настоящее"],["perfecto","прошедшее"],["futuro","будущее"]].forEach(([t,n])=>{const c={green:0,yellow:0,red:0,grey:0};G.forEach(x=>c[vt(x,t)]++);
+      h+=`<div style="font-size:14px;margin:4px 0"><b>${n}</b> <span class="ru">🟢 ${c.green} · 🟡 ${c.yellow} · 🔴 ${c.red} · ⚪ ${c.grey}</span></div>`;});
+    h+=`<div style="height:10px"></div>`;});
   document.getElementById("a1test").innerHTML=h;
 }).catch(()=>{document.getElementById("a1test").textContent="Не удалось загрузить тест.";});
 </script>
