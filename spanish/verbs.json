@@ -74,6 +74,36 @@
 "essential": false
 },
 {
+"id": "v-mejorar",
+"inf": "mejorar",
+"ru": "улучшать(ся)",
+"presente": [
+"mejoro",
+"mejoras",
+"mejora",
+"mejoramos",
+"mejoráis",
+"mejoran"
+],
+"perfecto": [
+"he mejorado",
+"has mejorado",
+"ha mejorado",
+"hemos mejorado",
+"habéis mejorado",
+"han mejorado"
+],
+"futuro": [
+"mejoraré",
+"mejorarás",
+"mejorará",
+"mejoraremos",
+"mejoraréis",
+"mejorarán"
+],
+"essential": false
+},
+{
 "id": "v-ser",
 "inf": "ser",
 "ru": "быть (постоянное)",
