@@ -44,6 +44,36 @@
 "essential": false
 },
 {
+"id": "v-funcionar",
+"inf": "funcionar",
+"ru": "работать (о технике), функционировать",
+"presente": [
+"funciono",
+"funcionas",
+"funciona",
+"funcionamos",
+"funcionáis",
+"funcionan"
+],
+"perfecto": [
+"he funcionado",
+"has funcionado",
+"ha funcionado",
+"hemos funcionado",
+"habéis funcionado",
+"han funcionado"
+],
+"futuro": [
+"funcionaré",
+"funcionarás",
+"funcionará",
+"funcionaremos",
+"funcionaréis",
+"funcionarán"
+],
+"essential": false
+},
+{
 "id": "v-ser",
 "inf": "ser",
 "ru": "быть (постоянное)",
