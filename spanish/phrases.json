@@ -244,6 +244,11 @@
 "id": "p-tengo-sueño",
 "es": "Tengo sueño.",
 "ru": "Я хочу спать."
+},
+{
+"id": "p-tengo-un-truco",
+"es": "Tengo un truco.",
+"ru": "У меня есть хитрость (трюк)."
 }
 ]
 }
