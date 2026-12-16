@@ -131,7 +131,7 @@ function vst(v,t){const c=[0,1,2,3,4,5].map(i=>cell(v,t,i));if(c.includes("r"))r
 function sum(){
   let h="";
   for(const [name,G] of [["Основные глаголы",V.filter(v=>v.essential)],["Остальные глаголы",V.filter(v=>!v.essential)]]){
-    const k=G===V.filter(v=>v.essential)?"ess":"rest";
+    const k=name.startsWith("Основные")?"ess":"rest";
     h+=`<h3 style="font-size:17px;margin:10px 0 4px">${name}: ${G.length} <a href="#list" data-f="${k}" class="glink" style="font-size:14px;font-weight:600;color:var(--olive)">список ↓</a></h3>`;
     if(k==="ess")h+=`<p class="ru" style="font-size:14px;margin-bottom:8px">${G.map(v=>v.inf).join(", ")}</p>`;
     for(const t of T){const c={g:0,y:0,r:0,"":0};for(const v of G)c[vst(v,t)]++;
