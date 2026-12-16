@@ -14,6 +14,36 @@
 },
 "verbs": [
 {
+"id": "v-parar",
+"inf": "parar",
+"ru": "останавливать(ся)",
+"presente": [
+"paro",
+"paras",
+"para",
+"paramos",
+"paráis",
+"paran"
+],
+"perfecto": [
+"he parado",
+"has parado",
+"ha parado",
+"hemos parado",
+"habéis parado",
+"han parado"
+],
+"futuro": [
+"pararé",
+"pararás",
+"parará",
+"pararemos",
+"pararéis",
+"pararán"
+],
+"essential": false
+},
+{
 "id": "v-ser",
 "inf": "ser",
 "ru": "быть (постоянное)",
