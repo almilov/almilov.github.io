@@ -1,6 +1,6 @@
 // Сеть в приоритете (свежие данные), кэш как запасной вариант без интернета.
-const C = "spanish-v1";
-const CORE = ["./", "index.html", "a1.html", "data.json", "words.json", "verbs.json", "phrases.json", "progress.json", "icon-192.png"];
+const C = "spanish-v2";
+const CORE = ["./", "index.html", "a1.html", "verbs.html", "data.json", "words.json", "verbs.json", "phrases.json", "progress.json", "icon-192.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(C).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => { e.waitUntil(self.clients.claim()); });
 self.addEventListener("fetch", e => {

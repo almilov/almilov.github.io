@@ -7553,10 +7553,307 @@
    "kind": "place-wr",
    "ok": 40,
    "fail": 78
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "vforms",
+   "ok": 30,
+   "fail": 15
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "vforms",
+   "ok": 0,
+   "fail": 1
   }
  ],
  "rules": {
   "words": "Входной тест в три стороны: устно исп.→рус., устно рус.→исп., письменно рус.→исп. (только с артиклем). Верно во всех трёх = сразу в базе и убирается из повторения. Остальные: 3 успешные проверки во всех трёх видах в разные дни за 30 дней = в базе. Ошибка обнуляет серию.",
   "verbs": "Глагол во времени: все 6 лиц верно в 3 разные недели. Ошибка обнуляет серию."
+ },
+ "vforms": {
+  "v-comer:presente:0": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-comer:presente:1": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-comer:presente:2": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-comer:presente:3": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-comer:perfecto:5": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-comer:futuro:1": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-comer:futuro:2": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-comer:futuro:3": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-comer:futuro:5": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-vivir:presente:0": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-vivir:presente:2": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-vivir:presente:3": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-vivir:presente:5": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-vivir:perfecto:1": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-vivir:perfecto:3": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-vivir:perfecto:5": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-vivir:futuro:1": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-vivir:futuro:2": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-vivir:futuro:3": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-hablar:presente:0": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-hablar:presente:1": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-hablar:presente:2": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-hablar:presente:3": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-hablar:presente:5": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-hablar:perfecto:1": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-hablar:perfecto:2": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-hablar:perfecto:3": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-hablar:futuro:1": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-hablar:futuro:2": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-hablar:futuro:5": {
+   "checks": [
+    "2026-12-15"
+   ],
+   "fails": 0,
+   "last": "ok"
+  },
+  "v-comer:presente:5": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-comer:perfecto:0": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-comer:perfecto:1": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-comer:perfecto:2": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-comer:perfecto:3": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-comer:futuro:0": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-vivir:presente:1": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-vivir:perfecto:0": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-vivir:perfecto:2": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-vivir:futuro:0": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-vivir:futuro:5": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-hablar:perfecto:0": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-hablar:perfecto:5": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-hablar:futuro:0": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  },
+  "v-hablar:futuro:3": {
+   "checks": [],
+   "fails": 1,
+   "last": "fail"
+  }
  }
 }

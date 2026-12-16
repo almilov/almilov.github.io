@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Испанский: глаголы</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" sizes="180x180" href="/spanish/icon-180.png?v=2">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Español">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#C3C4B1">
+<style>
+  body{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom);-webkit-tap-highlight-color:transparent}
+  :root{
+    --bg:#C3C4B1; --card:#F3EEDD; --text:#1E2A1F; --muted:#5E6656;
+    --line:rgba(30,42,31,.12); --pill:#D6DCC3; --olive:#46502F; --warm:#C8743A;
+    --s0:#D9D4C3; --s1:#E9C79A; --s2:#B9C58E; --s3:#46502F;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:var(--bg);color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto;padding:0 20px}
+  header{padding:36px 0 20px}
+  header a{color:var(--muted);text-decoration:none;font-size:14px;letter-spacing:.12em;font-weight:700}
+  h1{font-size:clamp(30px,6vw,42px);line-height:1.1;font-weight:800;letter-spacing:-.02em;margin-top:14px}
+  .sub{color:var(--muted);margin-top:8px;font-size:16px}
+  h2{font-size:21px;font-weight:800;margin:0 0 14px}
+  .card{background:var(--card);border-radius:20px;padding:22px;margin-bottom:18px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+  .stat{background:var(--card);border-radius:16px;padding:14px}
+  .stat b{display:block;font-size:26px;font-weight:800;line-height:1.1}
+  .stat span{font-size:13px;color:var(--muted)}
+  .bar{height:12px;background:var(--s0);border-radius:8px;overflow:hidden;margin:8px 0 4px}
+  .bar i{display:block;height:100%;background:var(--olive);border-radius:8px}
+  .lvl{margin-bottom:18px}
+  .lvl-head{display:flex;justify-content:space-between;font-weight:700}
+  .lvl-head small{color:var(--muted);font-weight:400}
+  .legend{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--muted);margin:6px 0 14px}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+  .topic{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;padding:12px 0;border-top:1px solid var(--line)}
+  .topic:first-of-type{border-top:none}
+  .topic .dot{margin-top:6px;width:12px;height:12px;grid-row:1 / span 3}
+  .topic .t{font-weight:700}
+  .topic .ex{font-style:italic;color:var(--olive);font-size:15px}
+  .topic .n{color:var(--muted);font-size:14px}
+  .topic .st{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  td,th{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);border-top:none}
+  .wrong{color:#9A4A2A;text-decoration:line-through}
+  .right{color:var(--olive);font-weight:600}
+  .es{font-weight:600}
+  .ru{color:var(--muted)}
+  .vg{padding:10px 0;border-top:1px solid var(--line)}
+  .vg:first-of-type{border-top:none}
+  .vg b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  .sess{padding:12px 0;border-top:1px solid var(--line)}
+  .sess:first-of-type{border-top:none}
+  .sess .d{font-weight:700}
+  .sess .ty{display:inline-block;background:var(--pill);border-radius:999px;padding:1px 10px;font-size:12px;margin-left:8px;color:var(--olive)}
+  .sess p{margin-top:4px}
+  footer{color:var(--muted);font-size:13px;padding:10px 0 40px}
+  #a1test .lvl-head{display:block} #a1test small{display:block}
+  @media (max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+  .tabs{display:flex;gap:8px;margin-top:18px}
+  .tabs a{padding:8px 16px;border-radius:999px;background:var(--card);color:var(--olive);text-decoration:none;font-weight:700;font-size:15px;letter-spacing:0}
+  .tabs a.on{background:var(--olive);color:var(--card)}
+  .vrow{border-top:1px solid var(--line);padding:10px 0;cursor:pointer}
+  .vrow:first-child{border-top:none}
+  .vtop{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .vname{min-width:120px;flex:1}
+  .vname b{font-size:16px}
+  .vname span{display:block;font-size:13px;color:var(--muted)}
+  .grid3{display:flex;gap:10px}
+  .tg{display:flex;gap:3px;padding:4px 6px;background:rgba(30,42,31,.05);border-radius:8px}
+  .c{width:10px;height:10px;border-radius:3px;background:#D9D4C3}
+  .c.g{background:#5E8C3A}.c.y{background:#D9A62E}.c.r{background:#C0533A}
+  .forms{display:none;margin-top:10px;font-size:14px}
+  .vrow.open .forms{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .forms h4{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:4px}
+  .forms div p{display:flex;align-items:center;gap:6px;line-height:1.6}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .filters button{border:0;border-radius:999px;padding:6px 12px;background:var(--pill);color:var(--olive);font-weight:600;font-size:14px}
+  .filters button.on{background:var(--olive);color:var(--card)}
+  input[type=search]{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;font-size:16px;margin-bottom:12px}
+  .tense{margin-bottom:14px}
+  @media (max-width:560px){.vrow.open .forms{grid-template-columns:1fr}.grid3{gap:6px}.c{width:9px;height:9px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="/">ALMILOV</a>
+    <h1>Глаголы: 3 времени, все лица</h1>
+    <nav class="tabs"><a href="./">Прогресс</a><a class="on" href="verbs.html">Глаголы</a></nav>
+  </header>
+
+  <section class="card">
+    <h2>Освоение форм</h2>
+    <p class="ru" style="margin-bottom:12px">Каждая форма это глагол в одном времени и одном лице. Освоена, когда верно в 3 разных дня за 30 дней. Ошибка обнуляет серию.</p>
+    <div class="legend">
+      <span><i class="c g"></i>освоено</span><span><i class="c y"></i>учу (было верно)</span><span><i class="c r"></i>последний раз ошибка</span><span><i class="c"></i>не проверено</span>
+    </div>
+    <div id="sum"></div>
+  </section>
+
+  <section class="card">
+    <h2>По глаголам</h2>
+    <p class="ru" style="margin-bottom:12px">В каждом времени 6 квадратиков: yo, tú, él, nosotros, vosotros, ellos. Нажми на глагол, чтобы увидеть формы.</p>
+    <div class="filters" id="flt"></div>
+    <input type="search" id="q" placeholder="Поиск: comer, есть…">
+    <div id="list"></div>
+  </section>
+  <footer>Обновляется после каждого занятия с Claude.</footer>
+</div>
+<script>
+const T=["presente","perfecto","futuro"], TN={presente:"настоящее",perfecto:"прошедшее (he hecho)",futuro:"будущее (haré)"};
+const PN=["yo","tú","él/ella/usted","nosotros","vosotros","ellos/ustedes"];
+let V=[],F={},flt="started",q="";
+function st(it){if(!it)return"";if(it.last==="fail")return"r";return (it.checks||[]).length>=3?"g":"y";}
+function cell(v,t,i){return st(F[v.id+":"+t+":"+i]);}
+function started(v){return T.some(t=>[0,1,2,3,4,5].some(i=>F[v.id+":"+t+":"+i]));}
+function sum(){
+  let h="";
+  for(const t of T){const c={g:0,y:0,r:0,"":0};for(const v of V)for(let i=0;i<6;i++)c[cell(v,t,i)]++;
+    const n=V.length*6,w=k=>100*c[k]/n;
+    h+=`<div class="tense"><div class="lvl-head">${t} <small>${TN[t]}</small></div>
+    <div class="bar" style="display:flex">${["g","y","r"].map(k=>`<i style="width:${w(k)}%;border-radius:0;background:${{g:"#5E8C3A",y:"#D9A62E",r:"#C0533A"}[k]}"></i>`).join("")}</div>
+    <div class="ru" style="font-size:14px">🟢 ${c.g} · 🟡 ${c.y} · 🔴 ${c.r} · ⚪ ${c[""]} из ${n} форм</div></div>`;}
+  const vs=V.filter(started).length;
+  h+=`<p class="ru" style="font-size:14px">Глаголов начато: ${vs} из ${V.length}</p>`;
+  document.getElementById("sum").innerHTML=h;
+}
+function list(){
+  const L=V.filter(v=>(flt==="all"||(flt==="started"?started(v):flt==="err"?T.some(t=>[0,1,2,3,4,5].some(i=>cell(v,t,i)==="r")):!started(v)))&&(!q||(v.inf+" "+v.ru).toLowerCase().includes(q)));
+  document.getElementById("list").innerHTML=L.length?L.map(v=>`<div class="vrow"><div class="vtop"><div class="vname"><b>${v.inf}</b><span>${v.ru}</span></div>
+   <div class="grid3">${T.map(t=>`<div class="tg">${[0,1,2,3,4,5].map(i=>`<i class="c ${cell(v,t,i)}"></i>`).join("")}</div>`).join("")}</div></div>
+   <div class="forms">${T.map(t=>`<div><h4>${TN[t]}</h4>${v[t].map((f,i)=>`<p><i class="c ${cell(v,t,i)}"></i>${f}</p>`).join("")}</div>`).join("")}</div></div>`).join(""):'<p class="ru">Пока пусто.</p>';
+  document.querySelectorAll(".vrow").forEach(r=>r.onclick=()=>r.classList.toggle("open"));
+}
+function filters(){
+  const B=[["started","Начатые"],["err","С ошибками"],["new","Не начатые"],["all","Все"]];
+  document.getElementById("flt").innerHTML=B.map(([k,n])=>`<button data-k="${k}" class="${k===flt?"on":""}">${n}</button>`).join("");
+  document.querySelectorAll("#flt button").forEach(b=>b.onclick=()=>{flt=b.dataset.k;filters();list();});
+}
+document.getElementById("q").oninput=e=>{q=e.target.value.trim().toLowerCase();list();};
+Promise.all([fetch("verbs.json").then(r=>r.json()),fetch("progress.json").then(r=>r.json())]).then(([v,p])=>{V=v.verbs;F=p.vforms||{};sum();filters();list();});
+if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>

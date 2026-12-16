@@ -23,6 +23,7 @@
   python3 tools/test.py place es|ru|wr DATE --ok W-ID ... --fail W-ID ...
   python3 tools/test.py pair DATE --ok W-ID ... --fail W-ID ...
   python3 tools/test.py verb DATE --ok V-ID:tense ... --fail V-ID:tense ...
+  python3 tools/test.py vform DATE --ok v-comer:presente:0 ... --fail ...   отдельная форма (лицо 0-5)
   python3 tools/test.py stats
 """
 import datetime as dt, json, os, sys
@@ -50,6 +51,7 @@ def prog():
     p.setdefault("words", {})
     p.setdefault("verbs", {})
     p.setdefault("log", [])
+    p.setdefault("vforms", {})
     p["rules"] = {
         "words": "Входной тест в три стороны: устно исп.→рус., устно рус.→исп., письменно рус.→исп. (только с артиклем). Верно во всех трёх = сразу в базе и убирается из повторения. Остальные: 3 успешные проверки во всех трёх видах в разные дни за 30 дней = в базе. Ошибка обнуляет серию.",
         "verbs": "Глагол во времени: все 6 лиц верно в 3 разные недели. Ошибка обнуляет серию.",
@@ -142,6 +144,27 @@ def verb(day, ok, fail):
     save(p); stats()
 
 
+def vform(day, ok, fail):
+    """Форма глагола: v-id:tense:лицо. Освоена = верно в 3 разные дня за 30 дней без ошибки после."""
+    V = {v["id"] for v in load("verbs.json")["verbs"]}
+    for u in ok + fail:
+        vid, t, i = u.split(":")
+        if vid not in V or t not in ("presente", "perfecto", "futuro") or not 0 <= int(i) <= 5:
+            sys.exit(f"неизвестная форма: {u}")
+    p = prog()
+    for u in ok:
+        it = p["vforms"].setdefault(u, {"checks": [], "fails": 0})
+        if day not in it["checks"]:
+            it["checks"].append(day)
+        it["last"] = "ok"
+    for u in fail:
+        it = p["vforms"].setdefault(u, {"checks": [], "fails": 0})
+        it["checks"], it["fails"], it["last"] = [], it["fails"] + 1, "fail"
+    p["log"].append({"date": day, "kind": "vforms", "ok": len(ok), "fail": len(fail)})
+    save(p)
+    print(f"форм отмечено: верно {len(ok)}, ошибок {len(fail)}")
+
+
 def nxt(kind, n, today, which="words"):
     W, p = words(which), prog()
     if kind == "verbs":
@@ -220,5 +243,7 @@ if __name__ == "__main__":
         pair(a[1], *args(a[2:]))
     elif a[0] == "verb":
         verb(a[1], *args(a[2:]))
+    elif a[0] == "vform":
+        vform(a[1], *args(a[2:]))
     elif a[0] == "stats":
         stats()
