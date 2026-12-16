@@ -169,8 +169,8 @@ Promise.all(["words.json","verbs.json","progress.json","phrases.json"].map(f=>fe
   h+=bar("Фразы: в базе",pb,PN,`${pb} из ${PN} · начат тест у ${pt}`);
   const VF=p.vforms||{}, fst=k=>{const x=VF[k];if(!x)return"";if(x.last==="fail")return"r";return (x.checks||[]).length>=3?"g":"y";};
   const vt=(x,t)=>{const c=[0,1,2,3,4,5].map(i=>fst(x.id+":"+t+":"+i));if(c.includes("r"))return"red";if(c.every(y=>y==="g"))return"green";return c.some(y=>y)?"yellow":"grey";};
-  [["Основные глаголы",v.verbs.filter(x=>x.essential)],["Остальные глаголы",v.verbs.filter(x=>!x.essential)]].forEach(([gname,G])=>{
-    h+=`<div class="lvl-head" style="margin-top:4px">${gname} <small>${G.length}</small></div>`;
+  (()=>{const ESS=new Set(["ser","estar","tener","hacer","ir","poder","querer","decir","saber","venir","ver","dar","poner","salir","llegar","deber","llevar","hablar","comer","vivir","trabajar","necesitar","gustar","conocer","pensar","empezar","volver","dormir","tomar","buscar","encontrar","beber","comprar","escribir","leer","abrir","entender","jugar","pagar","preferir"]);return [["Основные глаголы",v.verbs.filter(x=>ESS.has(x.inf))],["Остальные глаголы",v.verbs.filter(x=>!ESS.has(x.inf))]];})().forEach(([gname,G])=>{
+    h+=`<div class="lvl-head" style="margin-top:4px">${gname}: ${G.length} <a href="verbs.html" style="font-size:14px;color:var(--olive)">список →</a></div>`;
     [["presente","настоящее"],["perfecto","прошедшее"],["futuro","будущее"]].forEach(([t,n])=>{const c={green:0,yellow:0,red:0,grey:0};G.forEach(x=>c[vt(x,t)]++);
       h+=`<div style="font-size:14px;margin:4px 0"><b>${n}</b> <span class="ru">🟢 ${c.green} · 🟡 ${c.yellow} · 🔴 ${c.red} · ⚪ ${c.grey}</span></div>`;});
     h+=`<div style="height:10px"></div>`;});

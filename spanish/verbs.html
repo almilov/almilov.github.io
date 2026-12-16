@@ -122,6 +122,7 @@
 <script>
 const T=["presente","perfecto","futuro"], TN={presente:"настоящее",perfecto:"прошедшее (he hecho)",futuro:"будущее (haré)"};
 const PN=["yo","tú","él/ella/usted","nosotros","vosotros","ellos/ustedes"];
+const ESS=new Set(["ser","estar","tener","hacer","ir","poder","querer","decir","saber","venir","ver","dar","poner","salir","llegar","deber","llevar","hablar","comer","vivir","trabajar","necesitar","gustar","conocer","pensar","empezar","volver","dormir","tomar","buscar","encontrar","beber","comprar","escribir","leer","abrir","entender","jugar","pagar","preferir"]);
 let V=[],F={},flt="ess",q="";
 function st(it){if(!it)return"";if(it.last==="fail")return"r";return (it.checks||[]).length>=3?"g":"y";}
 function cell(v,t,i){return st(F[v.id+":"+t+":"+i]);}
@@ -130,7 +131,9 @@ function vst(v,t){const c=[0,1,2,3,4,5].map(i=>cell(v,t,i));if(c.includes("r"))r
 function sum(){
   let h="";
   for(const [name,G] of [["Основные глаголы",V.filter(v=>v.essential)],["Остальные глаголы",V.filter(v=>!v.essential)]]){
-    h+=`<h3 style="font-size:17px;margin:6px 0 8px">${name} <small class="ru" style="font-weight:400">${G.length}</small></h3>`;
+    const k=G===V.filter(v=>v.essential)?"ess":"rest";
+    h+=`<h3 style="font-size:17px;margin:10px 0 4px">${name}: ${G.length} <a href="#list" data-f="${k}" class="glink" style="font-size:14px;font-weight:600;color:var(--olive)">список ↓</a></h3>`;
+    if(k==="ess")h+=`<p class="ru" style="font-size:14px;margin-bottom:8px">${G.map(v=>v.inf).join(", ")}</p>`;
     for(const t of T){const c={g:0,y:0,r:0,"":0};for(const v of G)c[vst(v,t)]++;
       const n=G.length,w=k=>100*c[k]/n;
       h+=`<div class="tense"><div class="lvl-head">${t} <small>${TN[t]}</small></div>
@@ -138,21 +141,22 @@ function sum(){
       <div class="ru" style="font-size:14px">🟢 ${c.g} · 🟡 ${c.y} · 🔴 ${c.r} · ⚪ ${c[""]}</div></div>`;}
   }
   document.getElementById("sum").innerHTML=h;
+  document.querySelectorAll(".glink").forEach(a=>a.onclick=()=>{flt=a.dataset.f;filters();list();});
 }
 function list(){
-  const L=V.filter(v=>(flt==="all"||(flt==="ess"?v.essential:flt==="started"?started(v):flt==="err"?T.some(t=>[0,1,2,3,4,5].some(i=>cell(v,t,i)==="r")):!started(v)))&&(!q||(v.inf+" "+v.ru).toLowerCase().includes(q)));
+  const L=V.filter(v=>(flt==="all"||(flt==="ess"?v.essential:flt==="rest"?!v.essential:flt==="started"?started(v):flt==="err"?T.some(t=>[0,1,2,3,4,5].some(i=>cell(v,t,i)==="r")):!started(v)))&&(!q||(v.inf+" "+v.ru).toLowerCase().includes(q)));
   document.getElementById("list").innerHTML=L.length?L.map(v=>`<div class="vrow"><div class="vtop"><div class="vname"><b>${v.inf}</b><span>${v.ru}</span></div>
    <div class="grid3">${T.map(t=>`<div class="tg">${[0,1,2,3,4,5].map(i=>`<i class="c ${cell(v,t,i)}"></i>`).join("")}</div>`).join("")}</div></div>
    <div class="forms">${T.map(t=>`<div><h4>${TN[t]}</h4>${v[t].map((f,i)=>`<p><i class="c ${cell(v,t,i)}"></i>${f}</p>`).join("")}</div>`).join("")}</div></div>`).join(""):'<p class="ru">Пока пусто.</p>';
   document.querySelectorAll(".vrow").forEach(r=>r.onclick=()=>r.classList.toggle("open"));
 }
 function filters(){
-  const B=[["ess","Основные"],["started","Начатые"],["err","С ошибками"],["new","Не начатые"],["all","Все"]];
+  const B=[["ess","Основные"],["rest","Остальные"],["started","Начатые"],["err","С ошибками"],["new","Не начатые"],["all","Все"]];
   document.getElementById("flt").innerHTML=B.map(([k,n])=>`<button data-k="${k}" class="${k===flt?"on":""}">${n}</button>`).join("");
   document.querySelectorAll("#flt button").forEach(b=>b.onclick=()=>{flt=b.dataset.k;filters();list();});
 }
 document.getElementById("q").oninput=e=>{q=e.target.value.trim().toLowerCase();list();};
-Promise.all([fetch("verbs.json").then(r=>r.json()),fetch("progress.json").then(r=>r.json())]).then(([v,p])=>{V=v.verbs;F=p.vforms||{};sum();filters();list();});
+Promise.all([fetch("verbs.json",{cache:"no-store"}).then(r=>r.json()),fetch("progress.json",{cache:"no-store"}).then(r=>r.json())]).then(([v,p])=>{V=v.verbs.map(x=>({...x,essential:ESS.has(x.inf)}));F=p.vforms||{};sum();filters();list();});
 if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>
 </body>
