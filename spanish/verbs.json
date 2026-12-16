@@ -4005,6 +4005,216 @@
 "faltarán"
 ],
 "essential": false
+},
+{
+"id": "v-explicar",
+"inf": "explicar",
+"ru": "объяснять",
+"presente": [
+"explico",
+"explicas",
+"explica",
+"explicamos",
+"explicáis",
+"explican"
+],
+"perfecto": [
+"he explicado",
+"has explicado",
+"ha explicado",
+"hemos explicado",
+"habéis explicado",
+"han explicado"
+],
+"futuro": [
+"explicaré",
+"explicarás",
+"explicará",
+"explicaremos",
+"explicaréis",
+"explicarán"
+],
+"essential": false
+},
+{
+"id": "v-recibir",
+"inf": "recibir",
+"ru": "получать",
+"presente": [
+"recibo",
+"recibes",
+"recibe",
+"recibimos",
+"recibís",
+"reciben"
+],
+"perfecto": [
+"he recibido",
+"has recibido",
+"ha recibido",
+"hemos recibido",
+"habéis recibido",
+"han recibido"
+],
+"futuro": [
+"recibiré",
+"recibirás",
+"recibirá",
+"recibiremos",
+"recibiréis",
+"recibirán"
+],
+"essential": false
+},
+{
+"id": "v-decidir",
+"inf": "decidir",
+"ru": "решать",
+"presente": [
+"decido",
+"decides",
+"decide",
+"decidimos",
+"decidís",
+"deciden"
+],
+"perfecto": [
+"he decidido",
+"has decidido",
+"ha decidido",
+"hemos decidido",
+"habéis decidido",
+"han decidido"
+],
+"futuro": [
+"decidiré",
+"decidirás",
+"decidirá",
+"decidiremos",
+"decidiréis",
+"decidirán"
+],
+"essential": false
+},
+{
+"id": "v-quedar",
+"inf": "quedar",
+"ru": "встречаться, договориться (quedamos a las 8); оставаться",
+"presente": [
+"quedo",
+"quedas",
+"queda",
+"quedamos",
+"quedáis",
+"quedan"
+],
+"perfecto": [
+"he quedado",
+"has quedado",
+"ha quedado",
+"hemos quedado",
+"habéis quedado",
+"han quedado"
+],
+"futuro": [
+"quedaré",
+"quedarás",
+"quedará",
+"quedaremos",
+"quedaréis",
+"quedarán"
+],
+"essential": false
+},
+{
+"id": "v-quedarse",
+"inf": "quedarse",
+"ru": "оставаться (где-то)",
+"presente": [
+"me quedo",
+"te quedas",
+"se queda",
+"nos quedamos",
+"os quedáis",
+"se quedan"
+],
+"perfecto": [
+"me he quedado",
+"te has quedado",
+"se ha quedado",
+"nos hemos quedado",
+"os habéis quedado",
+"se han quedado"
+],
+"futuro": [
+"me quedaré",
+"te quedarás",
+"se quedará",
+"nos quedaremos",
+"os quedaréis",
+"se quedarán"
+],
+"essential": false
+},
+{
+"id": "v-irse",
+"inf": "irse",
+"ru": "уходить, уезжать",
+"presente": [
+"me voy",
+"te vas",
+"se va",
+"nos vamos",
+"os vais",
+"se van"
+],
+"perfecto": [
+"me he ido",
+"te has ido",
+"se ha ido",
+"nos hemos ido",
+"os habéis ido",
+"se han ido"
+],
+"futuro": [
+"me iré",
+"te irás",
+"se irá",
+"nos iremos",
+"os iréis",
+"se irán"
+],
+"essential": false
+},
+{
+"id": "v-acabar",
+"inf": "acabar",
+"ru": "заканчивать; acabar de + inf: только что сделать",
+"presente": [
+"acabo",
+"acabas",
+"acaba",
+"acabamos",
+"acabáis",
+"acaban"
+],
+"perfecto": [
+"he acabado",
+"has acabado",
+"ha acabado",
+"hemos acabado",
+"habéis acabado",
+"han acabado"
+],
+"futuro": [
+"acabaré",
+"acabarás",
+"acabará",
+"acabaremos",
+"acabaréis",
+"acabarán"
+],
+"essential": false
 }
 ]
 }

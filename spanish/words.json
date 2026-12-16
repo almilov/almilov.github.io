@@ -5389,6 +5389,48 @@
 "es": "faltar",
 "ru": "не хватать; оставаться (faltan 5 minutos: осталось 5 минут)",
 "cat": "Глаголы"
+},
+{
+"id": "w-explicar",
+"es": "explicar",
+"ru": "объяснять",
+"cat": "Глаголы"
+},
+{
+"id": "w-recibir",
+"es": "recibir",
+"ru": "получать",
+"cat": "Глаголы"
+},
+{
+"id": "w-decidir",
+"es": "decidir",
+"ru": "решать",
+"cat": "Глаголы"
+},
+{
+"id": "w-quedar",
+"es": "quedar",
+"ru": "встречаться, договориться (quedamos a las 8); оставаться",
+"cat": "Глаголы"
+},
+{
+"id": "w-quedarse",
+"es": "quedarse",
+"ru": "оставаться (где-то)",
+"cat": "Глаголы"
+},
+{
+"id": "w-irse",
+"es": "irse",
+"ru": "уходить, уезжать",
+"cat": "Глаголы"
+},
+{
+"id": "w-acabar",
+"es": "acabar",
+"ru": "заканчивать; acabar de + inf: только что сделать",
+"cat": "Глаголы"
 }
 ]
 }
