@@ -147,6 +147,13 @@
       "example": "habla, come, mira",
       "status": 0,
       "note": ""
+    },
+    {
+      "level": "A1",
+      "name": "Косвенные местоимения: me, te, le, nos, os, les",
+      "example": "Me dice, Te escribo, Le doy el libro, Les compro un regalo",
+      "status": 1,
+      "note": "В отработке с 16.12.2026"
     }
   ],
   "phrases": [
@@ -185,6 +192,10 @@
     {
       "es": "Me siento más vivo.",
       "ru": "Я чувствую себя более живым."
+    },
+    {
+      "es": "me, te, le, nos, os, les",
+      "ru": "мне, тебе, ему/ей/Вам, нам, вам, им (перед глаголом: Le doy el libro)"
     }
   ],
   "errors": [

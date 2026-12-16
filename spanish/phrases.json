@@ -209,6 +209,36 @@
 "id": "p-se-pone-enfermo",
 "es": "Se pone enfermo.",
 "ru": "Он заболевает."
+},
+{
+"id": "p-me-dice",
+"es": "Me dice.",
+"ru": "Он мне говорит."
+},
+{
+"id": "p-te-escribo",
+"es": "Te escribo.",
+"ru": "Я тебе пишу."
+},
+{
+"id": "p-le-doy-el-libro",
+"es": "Le doy el libro.",
+"ru": "Я даю ему (ей) книгу."
+},
+{
+"id": "p-nos-explica-la-tarea",
+"es": "Nos explica la tarea.",
+"ru": "Она нам объясняет задание."
+},
+{
+"id": "p-os-llamo-mañana",
+"es": "Os llamo mañana.",
+"ru": "Я вам позвоню завтра."
+},
+{
+"id": "p-les-compro-un-regalo",
+"es": "Les compro un regalo.",
+"ru": "Я покупаю им подарок."
 }
 ]
 }
