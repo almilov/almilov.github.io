@@ -239,6 +239,11 @@
 "id": "p-les-compro-un-regalo",
 "es": "Les compro un regalo.",
 "ru": "Я покупаю им подарок."
+},
+{
+"id": "p-tengo-sueño",
+"es": "Tengo sueño.",
+"ru": "Я хочу спать."
 }
 ]
 }
