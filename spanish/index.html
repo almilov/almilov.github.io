@@ -167,7 +167,9 @@ Promise.all(["words.json","verbs.json","progress.json","phrases.json"].map(f=>fe
   h+=bar("Учу (не в базе после теста)",learning,N,`${learning} слов · нужно 3 проверки во всех трёх видах за 30 дней`);
   const PN=ph.phrases.length, pb=ph.phrases.filter(x=>it(x.id).base).length, pt=ph.phrases.filter(x=>Object.keys(it(x.id).place||{}).length).length;
   h+=bar("Фразы: в базе",pb,PN,`${pb} из ${PN} · начат тест у ${pt}`);
-  [["presente","Глаголы: настоящее"],["perfecto","Глаголы: прошедшее (he hecho)"],["futuro","Глаголы: будущее (haré)"]].forEach(([t,n])=>{const [L,T]=vb(t);h+=bar(n,L,T,`выучено ${L} из ${T}`);});
+  const VF=p.vforms||{}, vst=k=>{const x=VF[k];if(!x)return"grey";if(x.last==="fail")return"red";return (x.checks||[]).length>=3?"green":"yellow";};
+  [["presente","Глаголы: настоящее"],["perfecto","Глаголы: прошедшее (he hecho)"],["futuro","Глаголы: будущее (haré)"]].forEach(([t,n])=>{const c={green:0,yellow:0,red:0,grey:0};v.verbs.forEach(x=>{for(let i=0;i<6;i++)c[vst(x.id+":"+t+":"+i)]++;});const T=v.verbs.length*6;
+    h+=`<div class="lvl" style="margin-bottom:12px"><div class="lvl-head">${n}<small>формы по лицам, подробно во вкладке «Глаголы»</small></div><div class="bar" style="display:flex;overflow:hidden">${["green","yellow","red"].map(k=>`<i style="width:${100*c[k]/T}%;background:${LC[k]};border-radius:0"></i>`).join("")}</div><div class="ru" style="font-size:14px">🟢 освоено ${c.green} · 🟡 учу ${c.yellow} · 🔴 ошибка ${c.red} · из ${T} форм</div></div>`;});
   document.getElementById("a1test").innerHTML=h;
 }).catch(()=>{document.getElementById("a1test").textContent="Не удалось загрузить тест.";});
 </script>
