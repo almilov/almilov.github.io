@@ -249,6 +249,11 @@
 "id": "p-tengo-un-truco",
 "es": "Tengo un truco.",
 "ru": "У меня есть хитрость (трюк)."
+},
+{
+"id": "p-cuento-ovejas-para-dormir",
+"es": "Cuento ovejas para dormir.",
+"ru": "Я считаю овец, чтобы уснуть."
 }
 ]
 }

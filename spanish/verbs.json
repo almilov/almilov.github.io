@@ -44,6 +44,36 @@
 "essential": false
 },
 {
+"id": "v-contar",
+"inf": "contar",
+"ru": "считать; рассказывать",
+"presente": [
+"conto",
+"contas",
+"conta",
+"contamos",
+"contáis",
+"contan"
+],
+"perfecto": [
+"he contado",
+"has contado",
+"ha contado",
+"hemos contado",
+"habéis contado",
+"han contado"
+],
+"futuro": [
+"contaré",
+"contarás",
+"contará",
+"contaremos",
+"contaréis",
+"contarán"
+],
+"essential": false
+},
+{
 "id": "v-funcionar",
 "inf": "funcionar",
 "ru": "работать (о технике), функционировать",

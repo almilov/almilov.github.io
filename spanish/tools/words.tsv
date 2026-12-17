@@ -25,6 +25,7 @@ encantado	очень приятно
 ¡buen provecho!	приятного аппетита
 ¡salud!	будьте здоровы; за здоровье
 de acuerdo	согласен, договорились
+es una pena	это жаль, очень жаль
 estar en contra de	быть против (чего-то)
 por supuesto	конечно
 ojalá	дай бог, надеюсь
@@ -111,9 +112,11 @@ el minuto	минута
 la mañana	утро
 la tarde	вторая половина дня, вечер
 la noche	ночь, поздний вечер
+toda la noche	всю ночь
 hoy	сегодня
 ayer	вчера
 mañana	завтра
+al día siguiente	на следующий день
 ahora	сейчас
 después	потом, после
 antes	раньше, до
@@ -407,6 +410,7 @@ la luz	свет
 la ciudad	город
 el pueblo	деревня, посёлок
 el país	страна
+en todo el mundo	во всём мире
 el estado	состояние; штат; государство
 la calle	улица
 la plaza	площадь
@@ -555,6 +559,7 @@ el jubilado	пенсионер
 el peluquero	парикмахер
 # Досуг
 el deporte	спорт
+hacer deporte	заниматься спортом
 el fútbol	футбол
 el tenis	теннис
 la música	музыка
@@ -790,6 +795,7 @@ por	по, через; из-за
 a	в, к (куда)
 # Глаголы
 parar	останавливать(ся)
+contar	считать; рассказывать
 funcionar	работать (о технике), функционировать
 mejorar	улучшать(ся)
 ser	быть (постоянное)
