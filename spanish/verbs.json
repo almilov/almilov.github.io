@@ -74,6 +74,36 @@
 "essential": false
 },
 {
+"id": "v-relatar",
+"inf": "relatar",
+"ru": "рассказывать, повествовать",
+"presente": [
+"relato",
+"relatas",
+"relata",
+"relatamos",
+"relatáis",
+"relatan"
+],
+"perfecto": [
+"he relatado",
+"has relatado",
+"ha relatado",
+"hemos relatado",
+"habéis relatado",
+"han relatado"
+],
+"futuro": [
+"relataré",
+"relatarás",
+"relatará",
+"relataremos",
+"relataréis",
+"relatarán"
+],
+"essential": false
+},
+{
 "id": "v-funcionar",
 "inf": "funcionar",
 "ru": "работать (о технике), функционировать",
