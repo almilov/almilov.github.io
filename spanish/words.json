@@ -177,6 +177,12 @@
 "cat": "Приветствия и выражения"
 },
 {
+"id": "w-quedarse-dormido",
+"es": "quedarse dormido",
+"ru": "заснуть; проспать",
+"cat": "Приветствия и выражения"
+},
+{
 "id": "w-estar-en-contra-de",
 "es": "estar en contra de",
 "ru": "быть против (чего-то)",
@@ -5370,6 +5376,30 @@
 "id": "w-afeitarse",
 "es": "afeitarse",
 "ru": "бриться",
+"cat": "Глаголы"
+},
+{
+"id": "w-peinarse",
+"es": "peinarse",
+"ru": "причёсываться",
+"cat": "Глаголы"
+},
+{
+"id": "w-almorzar",
+"es": "almorzar",
+"ru": "обедать",
+"cat": "Глаголы"
+},
+{
+"id": "w-responder",
+"es": "responder",
+"ru": "отвечать",
+"cat": "Глаголы"
+},
+{
+"id": "w-alimentar",
+"es": "alimentar",
+"ru": "кормить",
 "cat": "Глаголы"
 },
 {

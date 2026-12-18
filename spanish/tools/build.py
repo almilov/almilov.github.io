@@ -53,7 +53,7 @@ YO = {
 # Смена корня (не действует для nosotros и vosotros)
 STEM = {
     "o>ue": ["poder", "volver", "dormir", "costar", "encontrar", "recordar",
-             "acostar", "morir", "mostrar", "doler", "soñar", "contar"],
+             "acostar", "morir", "mostrar", "doler", "soñar", "contar", "almorzar"],
     "e>ie": ["querer", "empezar", "cerrar", "pensar", "entender", "preferir",
              "despertar", "sentar", "sentir", "perder"],
     "e>i": ["pedir", "repetir", "vestir"],

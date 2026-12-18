@@ -3347,6 +3347,126 @@
 "essential": false
 },
 {
+"id": "v-peinarse",
+"inf": "peinarse",
+"ru": "причёсываться",
+"presente": [
+"me peino",
+"te peinas",
+"se peina",
+"nos peinamos",
+"os peináis",
+"se peinan"
+],
+"perfecto": [
+"me he peinado",
+"te has peinado",
+"se ha peinado",
+"nos hemos peinado",
+"os habéis peinado",
+"se han peinado"
+],
+"futuro": [
+"me peinaré",
+"te peinarás",
+"se peinará",
+"nos peinaremos",
+"os peinaréis",
+"se peinarán"
+],
+"essential": false
+},
+{
+"id": "v-almorzar",
+"inf": "almorzar",
+"ru": "обедать",
+"presente": [
+"almuerzo",
+"almuerzas",
+"almuerza",
+"almorzamos",
+"almorzáis",
+"almuerzan"
+],
+"perfecto": [
+"he almorzado",
+"has almorzado",
+"ha almorzado",
+"hemos almorzado",
+"habéis almorzado",
+"han almorzado"
+],
+"futuro": [
+"almorzaré",
+"almorzarás",
+"almorzará",
+"almorzaremos",
+"almorzaréis",
+"almorzarán"
+],
+"essential": false
+},
+{
+"id": "v-responder",
+"inf": "responder",
+"ru": "отвечать",
+"presente": [
+"respondo",
+"respondes",
+"responde",
+"respondemos",
+"respondéis",
+"responden"
+],
+"perfecto": [
+"he respondido",
+"has respondido",
+"ha respondido",
+"hemos respondido",
+"habéis respondido",
+"han respondido"
+],
+"futuro": [
+"responderé",
+"responderás",
+"responderá",
+"responderemos",
+"responderéis",
+"responderán"
+],
+"essential": false
+},
+{
+"id": "v-alimentar",
+"inf": "alimentar",
+"ru": "кормить",
+"presente": [
+"alimento",
+"alimentas",
+"alimenta",
+"alimentamos",
+"alimentáis",
+"alimentan"
+],
+"perfecto": [
+"he alimentado",
+"has alimentado",
+"ha alimentado",
+"hemos alimentado",
+"habéis alimentado",
+"han alimentado"
+],
+"futuro": [
+"alimentaré",
+"alimentarás",
+"alimentará",
+"alimentaremos",
+"alimentaréis",
+"alimentarán"
+],
+"essential": false
+},
+{
 "id": "v-sacar",
 "inf": "sacar",
 "ru": "доставать; получать (права)",
